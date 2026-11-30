@@ -1,0 +1,753 @@
+{
+ "date": "2026-12-01",
+ "theme": "Good businesses & good news · 버핏의 '좋은 사업'과 출산 후 엄마들의 마음 건강",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Warren Buffett: Why Berkshire bought into Alphabet (11 min)",
+    "show": "CNBC · Squawk Box, with Becky Quick (Jul 15, 2026)",
+    "url": "https://www.youtube.com/watch?v=vaHbb3-tHQA",
+    "minutes": 11,
+    "episodeUrl": "https://www.youtube.com/watch?v=vaHbb3-tHQA",
+    "transcript": [
+     {
+      "t0": 0,
+      "t1": 4.67,
+      "speaker": "Becky Quick",
+      "text": "A Berkshire Hathaway now holds a more than $31 billion stake in Alphabet."
+     },
+     {
+      "t0": 4.87,
+      "t1": 13.77,
+      "speaker": "Becky Quick",
+      "text": "That's a position that the conglomerate started to build in the third quarter of 2025, but it really ramped up this year after Greg Abel took over as CEO of Berkshire."
+     },
+     {
+      "t0": 14.13,
+      "t1": 20.57,
+      "speaker": "Becky Quick",
+      "text": "In fact, just last month, it added $10 billion as part of a private stock purchase of those Alphabet shares."
+     },
+     {
+      "t0": 21.03,
+      "t1": 31.67,
+      "speaker": "Becky Quick",
+      "text": "Now, there's been a lot of speculation as to who decided to purchase those shares with many pointing to the stake as a sign of how Greg Abel will be putting his mark on the Berkshire portfolio."
+     },
+     {
+      "t0": 32.31,
+      "t1": 35.25,
+      "speaker": "Becky Quick",
+      "text": "I asked Buffett whose idea it was to buy the tech giant."
+     },
+     {
+      "t0": 37.3,
+      "t1": 51.74,
+      "speaker": "Warren Buffett",
+      "text": "I don't know if he had, I mean I normally wouldn't give you an answer or something like that, but I will because, but we, I'm not doing anything that he doesn't approve of, he's not doing anything I don't approve of."
+     },
+     {
+      "t0": 51.74,
+      "t1": 53.24,
+      "speaker": "Warren Buffett",
+      "text": "We talk all the time."
+     },
+     {
+      "t0": 53.52,
+      "t1": 63.5,
+      "speaker": "Warren Buffett",
+      "text": "He's, you know, he's, well every day, I mean, and, but he is the decider."
+     },
+     {
+      "t0": 64.48,
+      "t1": 77.41,
+      "speaker": "Warren Buffett",
+      "text": "And getting back to Alphabet or Google, it's probably number five or six."
+     },
+     {
+      "t0": 77.55,
+      "t1": 88.22,
+      "speaker": "Becky Quick",
+      "text": "Well, I thought it was number three, if you consider the $10 billion private placement that would go along with that, because that would put it north of $31 billion."
+     },
+     {
+      "t0": 88.17,
+      "t1": 88.71,
+      "speaker": "Becky Quick",
+      "text": "dollars."
+     },
+     {
+      "t0": 88.71,
+      "t1": 95.71,
+      "speaker": "Warren Buffett",
+      "text": "Yeah, but we've got the Burlington Northern Railroad, which is certainly worth far more money."
+     },
+     {
+      "t0": 95.71,
+      "t1": 98.91,
+      "speaker": "Becky Quick",
+      "text": "Okay, so you're counting fully owned companies as well."
+     },
+     {
+      "t0": 99.13,
+      "t1": 106.49,
+      "speaker": "Warren Buffett",
+      "text": "I mean, we are always making the choice between whether we'll buy marketable securities or the company."
+     },
+     {
+      "t0": 106.49,
+      "t1": 107.93,
+      "speaker": "Warren Buffett",
+      "text": "We look at it the same way."
+     },
+     {
+      "t0": 108.31,
+      "t1": 112.03,
+      "speaker": "Warren Buffett",
+      "text": "There are some minor exceptions to that."
+     },
+     {
+      "t0": 112.03,
+      "t1": 123.7,
+      "speaker": "Warren Buffett",
+      "text": "We can't set dividend policy, for For example, if we don't own it, but the chances of those being material, the important thing is to buy a good business and to buy it on the right terms and they get the right person to run it."
+     },
+     {
+      "t0": 123.65,
+      "t1": 129.37,
+      "speaker": "Becky Quick",
+      "text": "Okay, but you've quickly grown a north of $30 billion investment in Alphabet."
+     },
+     {
+      "t0": 129.83,
+      "t1": 137.12,
+      "speaker": "Becky Quick",
+      "text": "That puts it in terms of those companies that you own pieces of behind only Apple and..."
+     },
+     {
+      "t0": 137.07,
+      "t1": 137.59,
+      "speaker": "Becky Quick",
+      "text": "American Express."
+     },
+     {
+      "t0": 137.75,
+      "t1": 138.49,
+      "speaker": "Becky Quick",
+      "text": "American Express."
+     },
+     {
+      "t0": 139.05,
+      "t1": 142.15,
+      "speaker": "Becky Quick",
+      "text": "So Coca-Cola would be smaller, Bank of America would be smaller."
+     },
+     {
+      "t0": 146.07,
+      "t1": 162.73,
+      "speaker": "Warren Buffett",
+      "text": "But if you take Coca-Cola, which we've owned 45 years, whatever it may be, we don't have a thing to do with running that business."
+     },
+     {
+      "t0": 163.07,
+      "t1": 175.87,
+      "speaker": "Warren Buffett",
+      "text": "But it's a very good business, and I would say a very good business, I mean something thing that you can expect to earn high returns on capital over a long period of time."
+     },
+     {
+      "t0": 175.87,
+      "t1": 184.65,
+      "speaker": "Warren Buffett",
+      "text": "Now the question is, when you get into Google or any of the AI companies, you're putting out huge amounts of money."
+     },
+     {
+      "t0": 185.07,
+      "t1": 194.78,
+      "speaker": "Warren Buffett",
+      "text": "And I can put huge amounts of money into government bonds and get, you know, $20 or $30 or $40 billion a year in terms of payments from them."
+     },
+     {
+      "t0": 194.73,
+      "t1": 215.81,
+      "speaker": "Warren Buffett",
+      "text": "So, a good business is one that earns a lot more than – and has prospects of continuing to earn a lot more than the returns on essentially riskless investments, which you could define as treasuries."
+     },
+     {
+      "t0": 216.03,
+      "t1": 227.61,
+      "speaker": "Warren Buffett",
+      "text": "But if you take something like American Express, you know, there are – most of the banks banks earn 13, 14 percent on capital."
+     },
+     {
+      "t0": 228.73,
+      "t1": 249.04,
+      "speaker": "Warren Buffett",
+      "text": "If I asked everybody to guess what American Express would do, they would come up with some figure similar, but it's so different that it earns 30 percent plus on capital and does not incur more risk in doing so than the banks that earn 13% or 14%,"
+     },
+     {
+      "t0": 248.99,
+      "t1": 259.87,
+      "speaker": "Warren Buffett",
+      "text": "and the trick in life is to find, I mean, investing is to find businesses that are going to earn high returns on capital for an extended period of time."
+     },
+     {
+      "t0": 260.09,
+      "t1": 265.51,
+      "speaker": "Warren Buffett",
+      "text": "And that's what happened with Berkshire for a long period of time."
+     },
+     {
+      "t0": 265.93,
+      "t1": 271.66,
+      "speaker": "Warren Buffett",
+      "text": "A long period of time gets to be very important because it doubles later on to very big numbers."
+     },
+     {
+      "t0": 271.61,
+      "t1": 288.63,
+      "speaker": "Warren Buffett",
+      "text": "But Charlie, Charlie Munger, my partner for many, for decades, he just, he just pounded the idea that it wasn't a good business just because it was doing sexy things or whatever it might be."
+     },
+     {
+      "t0": 288.77,
+      "t1": 308.35,
+      "speaker": "Warren Buffett",
+      "text": "But if it wasn't earning real cash that it would, or be expected to do it in a very able to distribute it if it wanted to, better yet if it could re-employ it as a business, it was even better than one that had the ability to earn high returns."
+     },
+     {
+      "t0": 309.03,
+      "t1": 313.17,
+      "speaker": "Warren Buffett",
+      "text": "But you couldn't deploy the excess capital of those returns."
+     },
+     {
+      "t0": 313.55,
+      "t1": 313.89,
+      "speaker": "Becky Quick",
+      "text": "OK."
+     },
+     {
+      "t0": 313.89,
+      "t1": 321.33,
+      "speaker": "Becky Quick",
+      "text": "Let me ask you though, forever people have thought of you as somebody who doesn't invest in technology."
+     },
+     {
+      "t0": 321.35,
+      "t1": 324.82,
+      "speaker": "Becky Quick",
+      "text": "And by the way, you've described yourself as somebody who doesn't invest in technology."
+     },
+     {
+      "t0": 324.77,
+      "t1": 333.25,
+      "speaker": "Becky Quick",
+      "text": "Obviously, the biggest position in the Berkshire portfolio is Apple, a position that you put on, but at the time, you called that a consumer company."
+     },
+     {
+      "t0": 333.89,
+      "t1": 336.51,
+      "speaker": "Becky Quick",
+      "text": "Google, you just called an AI company."
+     },
+     {
+      "t0": 336.63,
+      "t1": 337.45,
+      "speaker": "Becky Quick",
+      "text": "So what happened?"
+     },
+     {
+      "t0": 337.77,
+      "t1": 345.29,
+      "speaker": "Warren Buffett",
+      "text": "Well, the real question with Google and all of its competitors now, they're all laying out hundreds of billions."
+     },
+     {
+      "t0": 345.97,
+      "t1": 347.89,
+      "speaker": "Becky Quick",
+      "text": "They're big capex spenders, the biggest."
+     },
+     {
+      "t0": 347.89,
+      "t1": 348.25,
+      "speaker": "Becky Quick",
+      "text": "Yeah."
+     },
+     {
+      "t0": 348.29,
+      "t1": 349.54,
+      "speaker": "Warren Buffett",
+      "text": "And that's real money."
+     },
+     {
+      "t0": 349.49,
+      "t1": 361.73,
+      "speaker": "Warren Buffett",
+      "text": "I mean, if our railroad were to lay out $300 million or $200 billion, you know, that kind of money wasn't even put in the railroad business, you know, in terms of development."
+     },
+     {
+      "t0": 362.19,
+      "t1": 367.45,
+      "speaker": "Warren Buffett",
+      "text": "And that's the game they're playing now."
+     },
+     {
+      "t0": 367.73,
+      "t1": 372.67,
+      "speaker": "Warren Buffett",
+      "text": "They weren't playing that game with computer software."
+     },
+     {
+      "t0": 372.71,
+      "t1": 376.57,
+      "speaker": "Becky Quick",
+      "text": "No, so when they were asset light, you didn't like them, and the markets loved them."
+     },
+     {
+      "t0": 376.67,
+      "t1": 379.3,
+      "speaker": "Becky Quick",
+      "text": "Now that they are spending heavily."
+     },
+     {
+      "t0": 379.25,
+      "t1": 383.88,
+      "speaker": "Becky Quick",
+      "text": "on CapEx, a lot of shareholders don't like them as much because I don't think"
+     },
+     {
+      "t0": 383.83,
+      "t1": 398.65,
+      "speaker": "Warren Buffett",
+      "text": "they're more likely to be a winner based on the record than probably 90 percent or 95 percent will get merchandised through Wall Street, because Wall Street is just a way they can sell something."
+     },
+     {
+      "t0": 399.23,
+      "t1": 410.69,
+      "speaker": "Warren Buffett",
+      "text": "And I can't recall a report on Wall Street that really gets into the internal rates of return that a business is actually earning."
+     },
+     {
+      "t0": 410.89,
+      "t1": 416.01,
+      "speaker": "Warren Buffett",
+      "text": "What's more important than what a business is earning, but they ask all these questions about what will happen next quarter."
+     },
+     {
+      "t0": 418.67,
+      "t1": 432.57,
+      "speaker": "Warren Buffett",
+      "text": "It's ridiculous, but investing is coming up with, well, probably as close to the most successful long-term investor was Roger Fuller."
+     },
+     {
+      "t0": 433.35,
+      "t1": 439.57,
+      "speaker": "Warren Buffett",
+      "text": "But look at what oil and gas has done over 150 for a couple of hundred years."
+     },
+     {
+      "t0": 439.59,
+      "t1": 444.15,
+      "speaker": "Warren Buffett",
+      "text": "So he kept compounding at a very good rate."
+     },
+     {
+      "t0": 444.35,
+      "t1": 452.05,
+      "speaker": "Warren Buffett",
+      "text": "Now it was good to rate as Geico would have achieved in his early years because it's easier to do when you're small."
+     },
+     {
+      "t0": 453.05,
+      "t1": 461.14,
+      "speaker": "Warren Buffett",
+      "text": "Getting to do it with your large is, you've got the whole world looking at you trying to figure out, you know, how come those guys are doing it, we're not doing it."
+     },
+     {
+      "t0": 461.09,
+      "t1": 466.03,
+      "speaker": "Becky Quick",
+      "text": "Why do you like Alphabet above all others, and what made you initiate this position?"
+     },
+     {
+      "t0": 466.09,
+      "t1": 467.11,
+      "speaker": "Becky Quick",
+      "text": "What was the recommend?"
+     },
+     {
+      "t0": 467.27,
+      "t1": 476.85,
+      "speaker": "Warren Buffett",
+      "text": "I would say that I don't like it as well as at least four or five other businesses that we own."
+     },
+     {
+      "t0": 479.16,
+      "t1": 482.98,
+      "speaker": "Becky Quick",
+      "text": "Other than Apple, the railroad, American Express?"
+     },
+     {
+      "t0": 483.06,
+      "t1": 485.22,
+      "speaker": "Warren Buffett",
+      "text": "Yeah, I'm going to get the whole report on it."
+     },
+     {
+      "t0": 485.58,
+      "t1": 489.79,
+      "speaker": "Warren Buffett",
+      "text": "But you like it enough to make it a huge position."
+     },
+     {
+      "t0": 489.74,
+      "t1": 490.97,
+      "speaker": "Warren Buffett",
+      "text": "I like Berkshire that way."
+     },
+     {
+      "t0": 490.92,
+      "t1": 499.65,
+      "speaker": "Warren Buffett",
+      "text": "I mean Berkshire earned high returns on capital without without I'm not talking about using the tricks of leveraging your that sort of thing I'm and all that"
+     },
+     {
+      "t0": 499.6,
+      "t1": 515.67,
+      "speaker": "Becky Quick",
+      "text": "but I'm talking about why alphabet versus the other Magnificent seven or the other, you know hyperscalers who are doing the same thing spending a lot of money Amazon Microsoft whoever it may be To try and win in this position of AI."
+     },
+     {
+      "t0": 515.62,
+      "t1": 519.13,
+      "speaker": "Warren Buffett",
+      "text": "Well, I don't want to sit around knocking the others."
+     },
+     {
+      "t0": 519.08,
+      "t1": 520.32,
+      "speaker": "Warren Buffett",
+      "text": "They don't have any choice"
+     },
+     {
+      "t0": 521.24,
+      "t1": 522.94,
+      "speaker": "Becky Quick",
+      "text": "Did you just spend like this?"
+     },
+     {
+      "t0": 522.94,
+      "t1": 531.18,
+      "speaker": "Warren Buffett",
+      "text": "Yeah, they're now playing a game in many cases where they, or in some cases, where they're playing a game they don't want to play."
+     },
+     {
+      "t0": 531.94,
+      "t1": 540.3,
+      "speaker": "Warren Buffett",
+      "text": "IBM would have loved it if they just kept playing the game that IBM was playing in the 30s or the 40s or the 50s or the 60s."
+     },
+     {
+      "t0": 540.4,
+      "t1": 555.28,
+      "speaker": "Warren Buffett",
+      "text": "And then somebody came along with and said, we'll get a better result for you, achieving the objective of all the customers you have, because that's all you're going to have is either have happy customers or you don't have customers over time."
+     },
+     {
+      "t0": 557.46,
+      "t1": 559.92,
+      "speaker": "Warren Buffett",
+      "text": "The customer is not dumb."
+     },
+     {
+      "t0": 560.52,
+      "t1": 564.98,
+      "speaker": "Warren Buffett",
+      "text": "Wall Street can be very dumb in terms of they can dream."
+     },
+     {
+      "t0": 565.54,
+      "t1": 567.56,
+      "speaker": "Warren Buffett",
+      "text": "But a guy with a grocery store can't dream."
+     },
+     {
+      "t0": 567.58,
+      "t1": 590.44,
+      "speaker": "Warren Buffett",
+      "text": "I mean, I worked at my grandfather's grocery store and we saw – well, Well, we had one store in 1869, and we had one store in 1969, and other people were earning high returns on capital, some on a national scale, A&P, which people don't associate with anymore."
+     },
+     {
+      "t0": 590.96,
+      "t1": 605.78,
+      "speaker": "Warren Buffett",
+      "text": "In the 1930s, I mean, they were number one, enemy number one of trust busters in Washington, And they had a very, very, very good hand."
+     },
+     {
+      "t0": 606.24,
+      "t1": 607.64,
+      "speaker": "Warren Buffett",
+      "text": "And that hand disappeared."
+     },
+     {
+      "t0": 608.52,
+      "t1": 609.84,
+      "speaker": "Becky Quick",
+      "text": "So it's a different game."
+     },
+     {
+      "t0": 610.98,
+      "t1": 612.4,
+      "speaker": "Becky Quick",
+      "text": "And you like this game."
+     },
+     {
+      "t0": 612.4,
+      "t1": 615.54,
+      "speaker": "Becky Quick",
+      "text": "You understand this game more than you understood the game they were playing before?"
+     },
+     {
+      "t0": 615.54,
+      "t1": 616.15,
+      "speaker": "Becky Quick",
+      "text": "Is that what they're saying?"
+     },
+     {
+      "t0": 616.14,
+      "t1": 616.19,
+      "speaker": "Becky Quick",
+      "text": "Yeah, well, there's"
+     },
+     {
+      "t0": 616.14,
+      "t1": 618.06,
+      "speaker": "Warren Buffett",
+      "text": "all kinds of games that don't understand, sure."
+     },
+     {
+      "t0": 618.96,
+      "t1": 619.67,
+      "speaker": "Warren Buffett",
+      "text": "But this game?"
+     },
+     {
+      "t0": 619.62,
+      "t1": 624.82,
+      "speaker": "Warren Buffett",
+      "text": "Why should I expect to make money in all kinds of things that I don't understand?"
+     },
+     {
+      "t0": 625.06,
+      "t1": 625.54,
+      "speaker": "Warren Buffett",
+      "text": "Mm-hmm."
+     },
+     {
+      "t0": 625.8,
+      "t1": 626.24,
+      "speaker": "Warren Buffett",
+      "text": "And."
+     },
+     {
+      "t0": 627.18,
+      "t1": 628.33,
+      "speaker": "Becky Quick",
+      "text": "But that's what I'm getting at."
+     },
+     {
+      "t0": 628.28,
+      "t1": 630.34,
+      "speaker": "Becky Quick",
+      "text": "What do you understand about this game at this point?"
+     },
+     {
+      "t0": 630.34,
+      "t1": 634.12,
+      "speaker": "Becky Quick",
+      "text": "Because most people would say he's never going to buy any technology stocks."
+     },
+     {
+      "t0": 634.12,
+      "t1": 636.2,
+      "speaker": "Becky Quick",
+      "text": "And I think you've said the same thing yourself in the past."
+     },
+     {
+      "t0": 636.32,
+      "t1": 637.94,
+      "speaker": "Becky Quick",
+      "text": "Yeah, but I've done it."
+     },
+     {
+      "t0": 637.98,
+      "t1": 646.99,
+      "speaker": "Warren Buffett",
+      "text": "And actually, one of the most successful companies I was associated with, going back to 1958, was"
+     },
+     {
+      "t0": 646.94,
+      "t1": 649.42,
+      "speaker": "Warren Buffett",
+      "text": "we started coming up with data documents."
+     },
+     {
+      "t0": 649.42,
+      "t1": 665.56,
+      "speaker": "Warren Buffett",
+      "text": "We started data documents because a couple of pals of mine read in the paper that IBM had settled a antitrust suit by divesting, they had to divest 50% of the capacity of what was their best business."
+     },
+     {
+      "t0": 666.0,
+      "t1": 668.0,
+      "speaker": "Warren Buffett",
+      "text": "And everybody knew it was their best business."
+     },
+     {
+      "t0": 668.44,
+      "t1": 676.06,
+      "speaker": "Warren Buffett",
+      "text": "Now it so happens it ran out after 10 or 15 years and I knew some of the people that caused it to run out."
+     },
+     {
+      "t0": 676.18,
+      "t1": 680.86,
+      "speaker": "Warren Buffett",
+      "text": "But if you have a wonderful business, you are going to be subject to a tax."
+     },
+     {
+      "t0": 680.98,
+      "t1": 686.96,
+      "speaker": "Warren Buffett",
+      "text": "So it's not a question of whether it was wonderful yesterday it's it's the question is how long is it going to be wonderful"
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-squawk-alphabet-20260715.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-squawk-alphabet-20260715-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-buffett-squawk-alphabet-20260715.json",
+    "note": "Warren Buffett(버크셔 회장)이 대부분 말해요(11분 중 약 8분, 진행자 Becky Quick은 질문). 0:00 버크셔의 알파벳 지분 310억 달러+ → 0:37 '누구 아이디어였나?' — Greg Abel이 'the decider' → 1:39 상장주식이든 회사 통째든 '똑같이 본다' → 2:26 코카콜라 → 2:55 AI 기업들은 막대한 돈을 쏟는다, '좋은 사업 = 국채(무위험)보다 훨씬 많이 버는 사업' → 3:36 아메리칸 익스프레스는 자본수익률 30%+ → 4:31 찰리 멍거의 가르침('섹시한 일'이 아니라 진짜 현금) → 5:13 '기술주 안 산다더니?' → 5:37 수천억 달러 capex, '그게 지금 그들이 하는 게임' → 6:39 월가는 다음 분기만 묻는다 → 8:35 IBM, '고객은 바보가 아니다', 할아버지의 식료품점, A&P → 10:19 '이해 못 하는 데서 왜 돈을 벌길 기대하나' → 10:46 Data Documents(1958)와 IBM 반독점 → 11:16 '훌륭한 사업은 공격받는다, 문제는 얼마나 오래 훌륭할 것이냐'. 스크립트는 자동 음성인식(whisper)이라 틀린 곳이 있어요: for For example = for example, Roger Fuller(432초) = (John D.) Rockefeller로 추정, $300 million or $200 billion = 아마 $300 billion, as good to rate = as good a rate, with your large = when you're large, subject to a tax(680초) = subject to attack, Did you just spend like this?(522초) = 뭉개진 질문. 6:16–6:38과 10:36 근처는 말하는 사람 표시가 섞였어요(10:36 'Yeah, but I've done it.'은 Buffett). 1회차는 흐름만, 2회차는 스크립트를 보면서 들어요."
+   }
+  ],
+  "task": "화요일이에요! 오늘은 Warren Buffett의 CNBC 'Squawk Box' 인터뷰(2026년 7월 15일) 11분이에요. 진행자 Becky Quick이 버크셔의 알파벳(구글) 투자에 대해 묻고 Buffett이 천천히, 이야기하듯 답해요. 출근길(8:30–9:00)에는 0:00–5:13(누구 아이디어? → 상장주식과 회사를 '똑같이 본다' → 좋은 사업 = 국채보다 훨씬 많이 버는 사업 → 아멕스 30% → 멍거)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 5:13–11:27(기술주? → capex 게임 → 월가는 다음 분기만 → '고객은 바보가 아니다' → 할아버지 식료품점 → '이해 못 하는 것' → '얼마나 오래 훌륭할까')을 들어요. 시간이 남으면 처음부터 한 번 더! 'he is the decider', 'high returns on capital', 'the customer is not dumb', 'how long is it going to be wonderful'이 나오는 부분을 잘 들어 보세요. 바쁘면 Part 1의 처음 4분 30초(~'earn high returns on capital for an extended period of time')만 들어도 OK예요.",
+  "quiz": {
+   "q": "According to Buffett, what makes a business a 'good business'? a) It does exciting, 'sexy' things like AI, b) It earns — and is likely to keep earning — a lot more than riskless investments such as Treasury bonds, c) It is fully owned by Berkshire rather than bought on the stock market",
+   "answer": "b) 버핏은 '좋은 사업은 무위험 투자(미국 국채)보다 훨씬 많이 벌고, 앞으로도 계속 그럴 전망이 있는 사업'이라고 했어요(3:14 근처). 멍거도 '섹시한 일을 한다고 좋은 사업이 아니다'라고 했으니 a)는 틀리고, 상장주식이든 회사 전체든 '똑같이 본다'고 했으니 c)도 틀려요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Warren Buffett · CNBC Squawk Box (Jul 15, 2026)",
+  "sentences": [
+   {
+    "text": "And that's what happened with Berkshire for a long period of time.",
+    "ko": "그리고 그게 오랫동안 버크셔에서 일어난 일이에요.",
+    "t0": 260.09,
+    "t1": 265.51,
+    "track": 0
+   },
+   {
+    "text": "Wall Street can be very dumb in terms of they can dream.",
+    "ko": "월가는 아주 바보 같을 수 있어요. 꿈을 꿀 수 있다는 점에서요.",
+    "t0": 560.52,
+    "t1": 564.98,
+    "track": 0
+   },
+   {
+    "text": "But a guy with a grocery store can't dream.",
+    "ko": "하지만 식료품점 하는 사람은 꿈을 꿀 수 없어요.",
+    "t0": 565.54,
+    "t1": 567.56,
+    "track": 0
+   },
+   {
+    "text": "Why should I expect to make money in all kinds of things that I don't understand?",
+    "ko": "이해하지 못하는 온갖 것에서 내가 왜 돈을 벌 거라고 기대해야 하죠?",
+    "t0": 619.62,
+    "t1": 624.82,
+    "track": 0
+   },
+   {
+    "text": "But if you have a wonderful business, you are going to be subject to attack.",
+    "ko": "하지만 훌륭한 사업을 가지고 있으면 공격을 받게 돼 있어요.",
+    "t0": 676.18,
+    "t1": 680.86,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "For most mothers, mental health improves after birth",
+  "url": "https://www.hindustantimes.com/world-news/for-most-mothers-mental-health-improves-after-birth-101795662189066.html",
+  "source": "The Economist (public reprint via Hindustan Times)",
+  "section": "Science & technology (HT reprint Nov 26th 2026)",
+  "minutes": 4,
+  "summaryKo": "출산 후 엄마들은 정신 건강이 나빠질 거라는 경고를 자주 듣지만, 스웨덴·독일·미국 데이터를 보면 대부분은 임신 중과 출산 후 1년 동안 오히려 우울·불안 진단이 줄고 스스로 느끼는 정신 건강도 좋아졌어요. 예외는 출산 직후 5주 동안 6~7배 늘어나는 산후 정신병(1,000명 중 1~2명)이에요. 기사는 경고가 힘든 엄마들에게 위로가 되지만, 위험을 과장하면 정말 도움이 필요한 사람(정신과 병력이 있는 사람)에게서 관심을 빼앗고, 평범한 피로를 질병으로 착각하게 만들 수 있다고 말해요.",
+  "excerpt": [
+   "Such an outcome may seem obvious, but women are frequently warned to expect the opposite. “Women in the perinatal period are at high risk for developing mental health problems, more than at any other time in their lives,” states the Royal College of Psychiatrists, a British professional body. Well-meaning though they are, such warnings overstate the risks, says Veerle Bergink, director of Mount Sinai’s Women’s Mental Health Centre in New York.",
+   "But overstating the dangers may also cause harm. Blanket warnings may divert attention from women most in need, including those with previous psychiatric diagnoses. They may also lead otherwise healthy mothers to mistake temporary exhaustion or normal changes in mood for signs of a mental disorder."
+  ],
+  "tip": "'Well-meaning though they are'(선의이긴 하지만)는 'Though they are well-meaning'을 뒤집은 강조 구문이에요. 'overstate'(과장하다), 'blanket warnings'(일괄적인 경고), 'divert attention from'(~에서 관심을 돌리다)를 보세요. 검사실에서 보는 '위양성(false positive)' 문제와도 닮았어요 — 경고가 너무 넓으면 정상도 이상으로 보이게 되죠."
+ },
+ "vocab": [
+  {
+   "word": "return on capital",
+   "meaning": "자본수익률",
+   "example": "American Express earns 30 percent plus on capital, far more than most banks."
+  },
+  {
+   "word": "riskless (investment)",
+   "meaning": "위험이 (거의) 없는 (투자)",
+   "example": "A good business earns a lot more than riskless investments like treasuries."
+  },
+  {
+   "word": "the decider",
+   "meaning": "최종 결정권자",
+   "example": "We talk every day, but he is the decider."
+  },
+  {
+   "word": "overstate",
+   "meaning": "과장하다",
+   "example": "Well-meaning though they are, such warnings overstate the risks."
+  },
+  {
+   "word": "blanket (warning)",
+   "meaning": "일괄적인, 모두에게 똑같이 적용하는",
+   "example": "Blanket warnings may divert attention from women most in need."
+  },
+  {
+   "word": "divert attention from",
+   "meaning": "~에서 관심을 돌리다",
+   "example": "Too many alerts can divert attention from the truly critical results."
+  },
+  {
+   "word": "well-meaning",
+   "meaning": "선의의, 좋은 뜻의",
+   "example": "Well-meaning though they are, the rules make the work slower."
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: The article says blanket warnings can 'divert attention from' the people most in need. In your clinical lab, too many 'abnormal' flags can do the same. How do you make sure the truly critical results get attention?",
+  "question": "What is one result in your lab that must never be missed, and how do you make it stand out?",
+  "hint": "이런 표현을 써 보세요: If we flag everything, ... / The results most in need of attention are ... / We call the doctor right away when ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Buffett asks, 'Why should I expect to make money in all kinds of things that I don't understand?' What do you understand well — at work, in investing, or as a parent — and what do you stay away from?",
+  "phrases": [
+   "I understand ... well because ...",
+   "I stay away from ... because I don't really understand it.",
+   "The trick is to ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. I understand lab tests well. I don't understand crypto. So I don't buy it.)."
+ },
+ "evening": {
+  "book": "Wonder (R. J. Palacio)",
+  "pages": 10,
+  "note": "화요일, 부드럽게 가요. 지난번 읽은 데서 이어서 10페이지. 피곤하면 5페이지만 읽거나 Minimum day(한 페이지 소리 내어 읽기)도 OK."
+ }
+}
