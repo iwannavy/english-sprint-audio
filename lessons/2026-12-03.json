@@ -1,0 +1,891 @@
+{
+ "date": "2026-12-03",
+ "theme": "Luck & the future · 버핏의 마지막 인터뷰와 'AI 시대에 대비하는 젊은이들'",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Warren Buffett's last TV interview: luck, Greg Abel and giving it all away (14 min)",
+    "show": "CNBC · Squawk Pod (Dec 2, 2026) — Becky Quick's July 2026 interview",
+    "url": "https://www.youtube.com/watch?v=Q2_2esi9xJQ&t=2700s",
+    "minutes": 14,
+    "episodeUrl": "https://www.youtube.com/watch?v=Q2_2esi9xJQ",
+    "transcript": [
+     {
+      "t0": 0,
+      "t1": 5.59,
+      "speaker": "Warren Buffett",
+      "text": "and particularly essentially 100% of my money in Berkshire."
+     },
+     {
+      "t0": 7.27,
+      "t1": 15.29,
+      "speaker": "Warren Buffett",
+      "text": "That's my painting, and I like the painting, I like the people associated with it, and it's been refined over time."
+     },
+     {
+      "t0": 15.89,
+      "t1": 18.17,
+      "speaker": "Warren Buffett",
+      "text": "You know, I've added an apple over here or something."
+     },
+     {
+      "t0": 22.45,
+      "t1": 29.06,
+      "speaker": "Warren Buffett",
+      "text": "And I don't know of 10 people in the United States that I would trust to hand it over to."
+     },
+     {
+      "t0": 29.01,
+      "t1": 29.94,
+      "speaker": "Warren Buffett",
+      "text": "I don't know."
+     },
+     {
+      "t0": 29.89,
+      "t1": 30.17,
+      "speaker": "Warren Buffett",
+      "text": "Your company."
+     },
+     {
+      "t0": 30.71,
+      "t1": 32.07,
+      "speaker": "Becky Quick",
+      "text": "You're talking your company."
+     },
+     {
+      "t0": 32.09,
+      "t1": 32.55,
+      "speaker": "Warren Buffett",
+      "text": "The company."
+     },
+     {
+      "t0": 32.55,
+      "t1": 32.83,
+      "speaker": "Warren Buffett",
+      "text": "Right."
+     },
+     {
+      "t0": 32.83,
+      "t1": 48.21,
+      "speaker": "Warren Buffett",
+      "text": "I don't know five people, and I know a lot of people, and I have a very high standard in terms of what I'm looking for in that person, and clearly we've found him with Greg Gable."
+     },
+     {
+      "t0": 48.99,
+      "t1": 51.86,
+      "speaker": "Warren Buffett",
+      "text": "And that becomes more evident by the day, even this year"
+     },
+     {
+      "t0": 51.81,
+      "t1": 53.02,
+      "speaker": "Becky Quick",
+      "text": "there's been added things."
+     },
+     {
+      "t0": 52.97,
+      "t1": 62.12,
+      "speaker": "Becky Quick",
+      "text": "So so you don't think you need to hold on to the shares or have your family have voting power over those shares for as long because you think Greg Abel"
+     },
+     {
+      "t0": 62.07,
+      "t1": 81.65,
+      "speaker": "Warren Buffett",
+      "text": "is he is the choice the only question is he's not a mortal either you know I mean you always have this mortality question you know and nobody gets away from it I mean it people can be in marvelous health or seem like it you know they who died the the other day,"
+     },
+     {
+      "t0": 81.65,
+      "t1": 83.49,
+      "speaker": "Warren Buffett",
+      "text": "Lindy Graham, 71 or something."
+     },
+     {
+      "t0": 83.49,
+      "t1": 92.09,
+      "speaker": "Warren Buffett",
+      "text": "And so there's an enormous variety and variation from being lucky to not being lucky."
+     },
+     {
+      "t0": 97.41,
+      "t1": 99.67,
+      "speaker": "Warren Buffett",
+      "text": "And that's the bet I make with Greg."
+     },
+     {
+      "t0": 99.67,
+      "t1": 101.37,
+      "speaker": "Warren Buffett",
+      "text": "I do not have a list of 10."
+     },
+     {
+      "t0": 101.65,
+      "t1": 107.27,
+      "speaker": "Warren Buffett",
+      "text": "I mean, I don't have 10 kids either, but even I don't have a list of three."
+     },
+     {
+      "t0": 107.95,
+      "t1": 110.42,
+      "speaker": "Becky Quick",
+      "text": "In terms of who you would trust the company to at this point?"
+     },
+     {
+      "t0": 110.37,
+      "t1": 111.38,
+      "speaker": "Becky Quick",
+      "text": "Yeah, now I've"
+     },
+     {
+      "t0": 111.33,
+      "t1": 121.01,
+      "speaker": "Warren Buffett",
+      "text": "got directors that I trust to be imbued with the, they like the concept of Berkshire Hathaway, they would like to keep it going."
+     },
+     {
+      "t0": 121.03,
+      "t1": 126.99,
+      "speaker": "Warren Buffett",
+      "text": "So I've got the right group that's the intermediary in making that choice."
+     },
+     {
+      "t0": 129.55,
+      "t1": 132.63,
+      "speaker": "Warren Buffett",
+      "text": "But things don't always work out perfectly with the world."
+     },
+     {
+      "t0": 132.73,
+      "t1": 141.59,
+      "speaker": "Becky Quick",
+      "text": "So your hope is that the shares will be dispersed by the end of 2034, just over eight years from now, eight and a half years from now."
+     },
+     {
+      "t0": 142.21,
+      "t1": 149.69,
+      "speaker": "Becky Quick",
+      "text": "But I take it if you're not here and the kids are the one making the choices, you would leave it to their decision making at that point?"
+     },
+     {
+      "t0": 150.51,
+      "t1": 159.69,
+      "speaker": "Warren Buffett",
+      "text": "And eight years from now, you know, my daughter will be 80, very close to 81, you know, in another world we subbed it out."
+     },
+     {
+      "t0": 160.15,
+      "t1": 164.79,
+      "speaker": "Warren Buffett",
+      "text": "And it's not just a question of mortality, it's a question of keeping our marbles too, you know."
+     },
+     {
+      "t0": 166.39,
+      "t1": 167.98,
+      "speaker": "Becky Quick",
+      "text": "Have they heard you say it like this?"
+     },
+     {
+      "t0": 167.93,
+      "t1": 171.07,
+      "speaker": "Warren Buffett",
+      "text": "Well, I mean, I'm losing marbles."
+     },
+     {
+      "t0": 171.77,
+      "t1": 176.71,
+      "speaker": "Warren Buffett",
+      "text": "I accumulated marbles for a longer time than I deserved."
+     },
+     {
+      "t0": 177.47,
+      "t1": 179.31,
+      "speaker": "Warren Buffett",
+      "text": "And that's just a matter of luck."
+     },
+     {
+      "t0": 179.39,
+      "t1": 189.31,
+      "speaker": "Warren Buffett",
+      "text": "I mean, I've seen so many managers of our companies that, well, I think I've mentioned there's a few annual reports, annual meetings."
+     },
+     {
+      "t0": 189.35,
+      "t1": 194.54,
+      "speaker": "Warren Buffett",
+      "text": "I mean, we had guys cutting out paper dolls, and there's, you know, and their assistants covering one."
+     },
+     {
+      "t0": 194.49,
+      "t1": 201.77,
+      "speaker": "Becky Quick",
+      "text": "Okay, just to clarify at this point, you are saying this of your right mind while you're making these decisions, correct?"
+     },
+     {
+      "t0": 201.87,
+      "t1": 202.33,
+      "speaker": "Becky Quick",
+      "text": "I absolutely don't."
+     },
+     {
+      "t0": 203.31,
+      "t1": 203.9,
+      "speaker": "Warren Buffett",
+      "text": "Maybe you should."
+     },
+     {
+      "t0": 203.85,
+      "t1": 219.69,
+      "speaker": "Warren Buffett",
+      "text": "But actually, I wrote the will a couple of years ago, and I will not knowingly, I mean, I will not change that will, except for extremely important decisions, because there's no question that I had my models when I wrote it."
+     },
+     {
+      "t0": 228.81,
+      "t1": 245.91,
+      "speaker": "Becky Quick",
+      "text": "What happens now, because you've talked about how this is really your children making the decisions, but in the announcement that you're putting out now, you increased each of your children's foundations, the amount you're giving them, by about 50% over what you gave them last year."
+     },
+     {
+      "t0": 246.69,
+      "t1": 253.74,
+      "speaker": "Becky Quick",
+      "text": "But it's the Susan Thompson Buffett Foundation that really is seeing the outsized gains in what they're going to be giving away."
+     },
+     {
+      "t0": 253.69,
+      "t1": 258.41,
+      "speaker": "Becky Quick",
+      "text": "The amount of shares they received this year is tenfold what it was last year."
+     },
+     {
+      "t0": 259.05,
+      "t1": 262.59,
+      "speaker": "Becky Quick",
+      "text": "Basically, they're getting all the money that would have gone to the Gates Foundation."
+     },
+     {
+      "t0": 263.11,
+      "t1": 267.69,
+      "speaker": "Warren Buffett",
+      "text": "Well, they're getting all the money that would have gone to the Susan Dobson Buffett Foundation."
+     },
+     {
+      "t0": 267.87,
+      "t1": 269.01,
+      "speaker": "Warren Buffett",
+      "text": "And then some."
+     },
+     {
+      "t0": 269.07,
+      "t1": 269.79,
+      "speaker": "Warren Buffett",
+      "text": "Would have survived."
+     },
+     {
+      "t0": 269.83,
+      "t1": 270.83,
+      "speaker": "Becky Quick",
+      "text": "Right, and then some."
+     },
+     {
+      "t0": 270.89,
+      "t1": 276.31,
+      "speaker": "Becky Quick",
+      "text": "But basically, the payout they're going to be getting this year in terms of what they can disburse is $4.5 billion."
+     },
+     {
+      "t0": 276.85,
+      "t1": 279.35,
+      "speaker": "Becky Quick",
+      "text": "That's how much the Gates Foundation got last year."
+     },
+     {
+      "t0": 280.37,
+      "t1": 284.77,
+      "speaker": "Becky Quick",
+      "text": "Why so much more to the STB Foundation than the other three foundations?"
+     },
+     {
+      "t0": 284.81,
+      "t1": 288.1,
+      "speaker": "Becky Quick",
+      "text": "Relatively speaking, everybody gets more, but why that outsizing"
+     },
+     {
+      "t0": 288.05,
+      "t1": 288.1,
+      "speaker": "Warren Buffett",
+      "text": "out?"
+     },
+     {
+      "t0": 288.07,
+      "t1": 299.11,
+      "speaker": "Warren Buffett",
+      "text": "Well, the STB Foundation is what, and I would say totally, my wife would have, first wife would have created it, and I would have approved it."
+     },
+     {
+      "t0": 299.11,
+      "t1": 310.37,
+      "speaker": "Warren Buffett",
+      "text": "I mean, we were on the same page and all kinds of questions that aren't even questions anymore in terms of women's rights, civil rights."
+     },
+     {
+      "t0": 311.15,
+      "t1": 312.79,
+      "speaker": "Warren Buffett",
+      "text": "We were in sync."
+     },
+     {
+      "t0": 313.93,
+      "t1": 317.71,
+      "speaker": "Warren Buffett",
+      "text": "She took an interest in listening to everybody's story."
+     },
+     {
+      "t0": 317.95,
+      "t1": 321.23,
+      "speaker": "Warren Buffett",
+      "text": "That would be the last thing in the whole life I would want to do."
+     },
+     {
+      "t0": 321.47,
+      "t1": 326.29,
+      "speaker": "Warren Buffett",
+      "text": "She saw every individual as an individual, but she also saw them as a group."
+     },
+     {
+      "t0": 326.99,
+      "t1": 332.13,
+      "speaker": "Warren Buffett",
+      "text": "I saw them as a group, and I had other things that fascinated me more."
+     },
+     {
+      "t0": 332.77,
+      "t1": 339.01,
+      "speaker": "Becky Quick",
+      "text": "This money that goes through, is this what you will anticipate seeing from this point on?"
+     },
+     {
+      "t0": 339.19,
+      "t1": 344.41,
+      "speaker": "Becky Quick",
+      "text": "In years past at Thanksgiving, you've given additional disbursements to the three kids' foundations."
+     },
+     {
+      "t0": 344.45,
+      "t1": 345.95,
+      "speaker": "Becky Quick",
+      "text": "Do you plan to do that again this year?"
+     },
+     {
+      "t0": 347.29,
+      "t1": 349.11,
+      "speaker": "Warren Buffett",
+      "text": "Yeah, I'm all sure I will."
+     },
+     {
+      "t0": 350.59,
+      "t1": 353.87,
+      "speaker": "Warren Buffett",
+      "text": "But regardless, the other goes on."
+     },
+     {
+      "t0": 355.53,
+      "t1": 389.74,
+      "speaker": "Warren Buffett",
+      "text": "I'm more probable to die before Thanksgiving than any of my three children are and probably the probability of all freak of mine but but I also enjoy explaining why I take actions just like I do in the annual report on Berkshire I I I've got a didactic streak which my Well,"
+     },
+     {
+      "t0": 389.69,
+      "t1": 396.75,
+      "speaker": "Warren Buffett",
+      "text": "the money was important in terms of what it could actually do for other people."
+     },
+     {
+      "t0": 396.85,
+      "t1": 398.95,
+      "speaker": "Warren Buffett",
+      "text": "It wasn't important for what it could do for me."
+     },
+     {
+      "t0": 399.43,
+      "t1": 402.11,
+      "speaker": "Warren Buffett",
+      "text": "I have not denied myself anything in life."
+     },
+     {
+      "t0": 405.05,
+      "t1": 414.22,
+      "speaker": "Becky Quick",
+      "text": "If something happens that you're not here to make these decisions, does it revert to what you talked about last year in your will, where there is a new foundation that is created?"
+     },
+     {
+      "t0": 414.17,
+      "t1": 414.76,
+      "speaker": "Becky Quick",
+      "text": "Yeah, there's a"
+     },
+     {
+      "t0": 414.71,
+      "t1": 415.23,
+      "speaker": "Warren Buffett",
+      "text": "new foundation."
+     },
+     {
+      "t0": 415.39,
+      "t1": 416.52,
+      "speaker": "Warren Buffett",
+      "text": "And the three kids are in charge?"
+     },
+     {
+      "t0": 416.47,
+      "t1": 424.17,
+      "speaker": "Warren Buffett",
+      "text": "Because it does have slight variations, one being unanimous consent among the three for anything they do."
+     },
+     {
+      "t0": 425.13,
+      "t1": 436.31,
+      "speaker": "Becky Quick",
+      "text": "Does the STB Foundation or the Kids Foundation, do they have to spend the money in this fiscal year as was required of the Gates Foundation or is this something where they can take their time and make their plans?"
+     },
+     {
+      "t0": 436.37,
+      "t1": 449.45,
+      "speaker": "Warren Buffett",
+      "text": "They know my views on it, but they can do what they want, but if their wants get away from the basic principles far enough that you look at it again, but that isn't going to happen."
+     },
+     {
+      "t0": 450.21,
+      "t1": 455.23,
+      "speaker": "Becky Quick",
+      "text": "Warren, you've spent most of your adult life thinking about philanthropy."
+     },
+     {
+      "t0": 455.31,
+      "t1": 457.23,
+      "speaker": "Becky Quick",
+      "text": "How have your views changed over time?"
+     },
+     {
+      "t0": 457.23,
+      "t1": 459.89,
+      "speaker": "Becky Quick",
+      "text": "What would you like to see happen with this?"
+     },
+     {
+      "t0": 460.61,
+      "t1": 463.59,
+      "speaker": "Becky Quick",
+      "text": "I think about the Giving Pledge and what you all did."
+     },
+     {
+      "t0": 463.59,
+      "t1": 465.52,
+      "speaker": "Becky Quick",
+      "text": "What's your perspective at this point?"
+     },
+     {
+      "t0": 465.47,
+      "t1": 473.87,
+      "speaker": "Warren Buffett",
+      "text": "perspective I have is out of 8 billion people, you know, I may be one of the ten luckiest in the world."
+     },
+     {
+      "t0": 474.35,
+      "t1": 477.29,
+      "speaker": "Warren Buffett",
+      "text": "So I've been lucky and healthy to get to 95."
+     },
+     {
+      "t0": 477.91,
+      "t1": 483.93,
+      "speaker": "Warren Buffett",
+      "text": "I've been lucky in the field that intrigued me and where I had some natural ability."
+     },
+     {
+      "t0": 484.27,
+      "t1": 488.25,
+      "speaker": "Warren Buffett",
+      "text": "Happened to be one that paid off in a way that was nothing paid off like enough."
+     },
+     {
+      "t0": 488.25,
+      "t1": 492.91,
+      "speaker": "Warren Buffett",
+      "text": "I've been a great violin player, you know, anything else."
+     },
+     {
+      "t0": 494.11,
+      "t1": 523.79,
+      "speaker": "Warren Buffett",
+      "text": "It requires more talent that I have but a different form of talent and and fortunately I got exposed partly accidentally to what I liked to do very early on and that was just an accident my father had been a plumber I would not have I would not have had the same advantage I had so I was incredibly lucky and and then as life has gone along,"
+     },
+     {
+      "t0": 524.29,
+      "t1": 530.51,
+      "speaker": "Warren Buffett",
+      "text": "I have seen how unbelievably unlucky some people have been."
+     },
+     {
+      "t0": 531.59,
+      "t1": 543.07,
+      "speaker": "Warren Buffett",
+      "text": "And it is like, I mean, you know, we had accidents with the kids when they were young, and all kinds of things can happen."
+     },
+     {
+      "t0": 543.89,
+      "t1": 546.13,
+      "speaker": "Warren Buffett",
+      "text": "And they just didn't happen to us."
+     },
+     {
+      "t0": 547.43,
+      "t1": 552.31,
+      "speaker": "Becky Quick",
+      "text": "All right, let's talk about a few other things while we have you here."
+     },
+     {
+      "t0": 552.31,
+      "t1": 553.29,
+      "speaker": "Becky Quick",
+      "text": "Is there more you want to say?"
+     },
+     {
+      "t0": 553.41,
+      "t1": 554.03,
+      "speaker": "Becky Quick",
+      "text": "Yeah, there's more."
+     },
+     {
+      "t0": 554.25,
+      "t1": 555.08,
+      "speaker": "Becky Quick",
+      "text": "I mean, the"
+     },
+     {
+      "t0": 555.03,
+      "t1": 578.65,
+      "speaker": "Warren Buffett",
+      "text": "idea, the whole idea of kings and queens and everything where you pass along for thousands of years, the ability to live in any manner you wish, you know, while you if I had my way of designing a world."
+     },
+     {
+      "t0": 579.07,
+      "t1": 583.73,
+      "speaker": "Warren Buffett",
+      "text": "And I can't change the design of the world, but I can double the edges."
+     },
+     {
+      "t0": 584.07,
+      "t1": 589.85,
+      "speaker": "Becky Quick",
+      "text": "And those are the same values that your wife, Ostrid, and your kids all have too?"
+     },
+     {
+      "t0": 589.95,
+      "t1": 614.53,
+      "speaker": "Warren Buffett",
+      "text": "A hundred percent, and I'm glad you mentioned Ostrid because she feels, she's as extreme in this field as you can imagine, and she's actually experienced more hardship in life than either Susie or I did because she was live in and came over in a boat in Ellis Island and didn't know who she was being assigned to,"
+     },
+     {
+      "t0": 614.53,
+      "t1": 617.05,
+      "speaker": "Warren Buffett",
+      "text": "lived in foster homes, all kinds of things."
+     },
+     {
+      "t0": 617.37,
+      "t1": 658.05,
+      "speaker": "Warren Buffett",
+      "text": "So the accidents of birth are just so extreme, and I've seen people that use those accidents to justify positions that are just ridiculous in my view and and that's the reason for encouraging philanthropy you can't mandate it it isn't even it isn't philanthropy it was even mandated but people most people are a combination you know lots of good instincts and lots of not so good instincts and including me."
+     },
+     {
+      "t0": 658.65,
+      "t1": 667.27,
+      "speaker": "Warren Buffett",
+      "text": "And if you do things that appeal to their better instincts, they respond sometimes."
+     },
+     {
+      "t0": 667.83,
+      "t1": 678.19,
+      "speaker": "Becky Quick",
+      "text": "And by the way, your point with the Giving Pledge, when you founded that with Bill and Melinda Gates, was to encourage people to give to anything, but not to try and tell them what to do with their money."
+     },
+     {
+      "t0": 678.63,
+      "t1": 679.39,
+      "speaker": "Warren Buffett",
+      "text": "Exactly."
+     },
+     {
+      "t0": 680.33,
+      "t1": 684.59,
+      "speaker": "Warren Buffett",
+      "text": "And also decide when they would do it."
+     },
+     {
+      "t0": 684.59,
+      "t1": 693.17,
+      "speaker": "Warren Buffett",
+      "text": "I mean, a family that's got a family farm they've for a hundred years, and they're, you know, within the family, they've all worked out and everything."
+     },
+     {
+      "t0": 693.61,
+      "t1": 697.89,
+      "speaker": "Warren Buffett",
+      "text": "They're going to have a different view toward capital."
+     },
+     {
+      "t0": 697.97,
+      "t1": 708.61,
+      "speaker": "Warren Buffett",
+      "text": "They're always going to work hard, but they're just gonna, they're gonna have a whole different view than some guy that is writing options on Wall Street."
+     },
+     {
+      "t0": 708.83,
+      "t1": 709.03,
+      "speaker": "Warren Buffett",
+      "text": "Yeah."
+     },
+     {
+      "t0": 710.17,
+      "t1": 727.75,
+      "speaker": "Becky Quick",
+      "text": "Okay, let's talk about a few other things that have happened, maybe since Since we got the chance to sit down last in May, the first that I can think of is the massive position that Berkshire has developed and grown in Alphabet and Google shares."
+     },
+     {
+      "t0": 729.37,
+      "t1": 735.67,
+      "speaker": "Becky Quick",
+      "text": "That's something that a lot of people have looked at and said, okay, this is Greg's mark on how he's going to be changing the portfolio."
+     },
+     {
+      "t0": 736.09,
+      "t1": 738.75,
+      "speaker": "Becky Quick",
+      "text": "How did the Alphabet position come along?"
+     },
+     {
+      "t0": 739.09,
+      "t1": 740.03,
+      "speaker": "Warren Buffett",
+      "text": "I understand."
+     },
+     {
+      "t0": 741.79,
+      "t1": 751.87,
+      "speaker": "Warren Buffett",
+      "text": "I normally wouldn't give you an answer on something like that, but I will, because I'm not doing anything that he doesn't approve of."
+     },
+     {
+      "t0": 751.87,
+      "t1": 753.75,
+      "speaker": "Warren Buffett",
+      "text": "He's not doing anything I don't approve of."
+     },
+     {
+      "t0": 753.75,
+      "t1": 755.27,
+      "speaker": "Warren Buffett",
+      "text": "We talk all the time."
+     },
+     {
+      "t0": 755.81,
+      "t1": 760.16,
+      "speaker": "Warren Buffett",
+      "text": "He's, you know, he's, well, every day."
+     },
+     {
+      "t0": 760.11,
+      "t1": 773.29,
+      "speaker": "Warren Buffett",
+      "text": "I mean, and but he is the decider and getting back to alphabet or Google."
+     },
+     {
+      "t0": 774.97,
+      "t1": 779.51,
+      "speaker": "Warren Buffett",
+      "text": "It's probably number five or six."
+     },
+     {
+      "t0": 779.59,
+      "t1": 790.43,
+      "speaker": "Becky Quick",
+      "text": "Well, I thought it was number three if you consider the $10 billion private placement that would go along with that, because that would put it north of $31 billion."
+     },
+     {
+      "t0": 790.75,
+      "t1": 797.8,
+      "speaker": "Warren Buffett",
+      "text": "Yeah, but we've got the Burlington Northern Railroad, which is certainly worth far more money than"
+     },
+     {
+      "t0": 797.75,
+      "t1": 797.8,
+      "speaker": "Becky Quick",
+      "text": "that."
+     },
+     {
+      "t0": 797.75,
+      "t1": 800.93,
+      "speaker": "Becky Quick",
+      "text": "Okay, so you're counting fully-owned companies as well."
+     },
+     {
+      "t0": 801.13,
+      "t1": 809.97,
+      "speaker": "Warren Buffett",
+      "text": "I mean, we are always making the choice between whether we'll buy marketable securities or the company, we look at it the same way."
+     },
+     {
+      "t0": 810.79,
+      "t1": 813.96,
+      "speaker": "Warren Buffett",
+      "text": "There are some minor exceptions to that."
+     },
+     {
+      "t0": 813.91,
+      "t1": 825.72,
+      "speaker": "Warren Buffett",
+      "text": "We can't set dividend policy, for example, if we don't own it, but the chances of those being material, the important thing is to buy a good business and to buy it on the right terms and they get the right person to run it."
+     },
+     {
+      "t0": 825.67,
+      "t1": 831.39,
+      "speaker": "Becky Quick",
+      "text": "OK, but you've quickly grown a north of $30 billion investment in Alphabet."
+     },
+     {
+      "t0": 831.95,
+      "t1": 840.0,
+      "speaker": "Becky Quick",
+      "text": "That puts it in terms of those companies that you own pieces of, behind only Apple and -"
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-squawkpod-remember-20261202.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-squawkpod-remember-20261202-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-buffett-squawkpod-remember-20261202.json",
+    "note": "2026년 12월 2일 CNBC 'Squawk Pod' 추모 에피소드에서 다시 튼, Becky Quick과의 2026년 7월 인터뷰(버핏의 마지막 TV 인터뷰) 중 14분이에요. 버핏이 약 9분, Becky가 약 4분 말해요. 0:00 '내 돈은 거의 100% Berkshire, 그건 내 그림(painting)' → 0:22 '회사를 맡길 사람은 다섯 명도 모른다, Greg Abel을 찾았다' → 1:02 누구도 죽음(mortality)을 피할 수 없다 → 2:30 2034년까지 지분 분산, 'keeping our marbles'(정신이 온전한 것) → 3:48 수전 톰슨 버핏 재단(STB)과 첫 아내 Susie 이야기 → 6:29 '돈은 남을 위해 무엇을 할 수 있느냐가 중요했다' → 7:30 Giving Pledge와 '80억 명 중 가장 운 좋은 10명' → 9:15 왕과 여왕처럼 물려주는 세습에 대한 생각, 아내 Astrid → 11:50~ 알파벳(구글) 투자 이야기(화요일에 들은 클립과 같은 부분이라 복습이에요). 스크립트는 자동 음성인식(whisper)이라 틀린 곳이 있어요: 'Greg Gable' = Greg Abel, 'had my models' = had my marbles, 'Susan Dobson Buffett' = Susan Thompson Buffett, 'Ostrid' = Astrid, 'double the edges'는 아마 'nibble at the edges'(가장자리를 조금씩 바꾸다)예요. 1회차는 흐름만, 2회차는 스크립트를 보면서 들어요."
+   }
+  ],
+  "task": "목요일이에요. 워런 버핏이 세상을 떠났다는 소식(향년 96세)에 CNBC 'Squawk Pod'가 추모 에피소드를 냈고, 그 안에서 Becky Quick과의 2026년 7월 인터뷰(마지막 TV 인터뷰)를 다시 틀어 줬어요. 오늘은 그중 14분, 버핏이 천천히 또박또박 말해서 듣기 좋아요. 출근길(8:30–9:00)에는 0:00–6:29(내 돈은 Berkshire라는 '그림' → Greg Abel 말고는 맡길 사람이 없다 → 누구도 mortality를 못 피한다 → 'keeping our marbles' → 첫 아내 Susie와 재단)를 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 6:29–11:50(돈은 남을 위해 쓸 때 중요하다 → '80억 명 중 가장 운 좋은 10명' → accidents of birth → 좋은 본성에 호소하기 → 가족 농장 vs 월가)을 들어요. 11:50 이후 알파벳 이야기는 화요일에 들은 부분이라 복습으로 들으면 돼요. 'I don't know five people', 'keeping our marbles', 'I've got a didactic streak', 'the accidents of birth'가 나오는 부분을 잘 들어 보세요. 바쁘면 Part 1의 처음 3분(~'I accumulated marbles…')만 들어도 OK예요.",
+  "quiz": {
+   "q": "Early in the interview, what does Buffett say about who could run Berkshire after him? a) He has a list of about ten good candidates, b) He doesn't know even five people he would trust with it, and Greg Abel is the choice, c) His three children will run the company together",
+   "answer": "b) 버핏은 '미국에서 회사를 맡길 만한 사람을 10명도, 아니 5명도 모른다'고 하면서, 기준이 아주 높은데 'Greg Abel을 찾았다'고 말해요(0:22~0:50 근처). 'I do not have a list of 10… I don't have a list of three'라고도 해요. 자녀들은 재단 쪽 결정을 맡는 사람으로 나와요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Warren Buffett · CNBC interview with Becky Quick (Jul 2026, replayed on Squawk Pod Dec 2, 2026)",
+  "sentences": [
+   {
+    "text": "But things don't always work out perfectly with the world.",
+    "ko": "하지만 세상일이 늘 완벽하게 풀리지는 않죠.",
+    "t0": 129.55,
+    "t1": 132.63,
+    "track": 0
+   },
+   {
+    "text": "I accumulated marbles for a longer time than I deserved.",
+    "ko": "저는 제 몫보다 더 오래 정신을 온전히 지켜 왔어요(운이 좋았죠).",
+    "t0": 171.77,
+    "t1": 176.71,
+    "track": 0
+   },
+   {
+    "text": "The money was important in terms of what it could actually do for other people.",
+    "ko": "돈은 그것이 다른 사람들을 위해 실제로 할 수 있는 일 때문에 중요했어요.",
+    "t0": 389.69,
+    "t1": 396.75,
+    "track": 0
+   },
+   {
+    "text": "Out of 8 billion people, I may be one of the ten luckiest in the world.",
+    "ko": "80억 명 중에서 저는 세상에서 가장 운 좋은 열 명 중 하나일지도 몰라요.",
+    "t0": 465.47,
+    "t1": 473.87,
+    "track": 0
+   },
+   {
+    "text": "And if you do things that appeal to their better instincts, they respond sometimes.",
+    "ko": "사람들의 좋은 본성에 호소하는 일을 하면, 때로는 응답해 줘요.",
+    "t0": 658.65,
+    "t1": 667.27,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "Youngsters are AI-proofing their future careers",
+  "url": "https://www.daily8.com/en/article/d8_addb6329f4ab31054d47ace22ebd795480318177527266730ce48c140d1fa0a0",
+  "source": "The Economist (public HT reprint via Daily8)",
+  "section": "Economics & jobs (HT reprint Dec 2nd 2026)",
+  "minutes": 5,
+  "summaryKo": "부자 나라 젊은이들이 요즘처럼 취업을 비관한 적이 드물어요. 청년 실업률이 오르고, 미국에선 22~27세 대졸자 실업률이 전체 평균보다 높아요. 아직 주범은 AI보다 재택근무(상사가 경험 많은 사람을 선호)일 가능성이 크지만, AI가 곧 주니어 애널리스트·패럴리걸 같은 일자리를 없앨 수 있어요. 역사적으로 젊은이들은 기술 변화를 일찍 알아채고 빨리 움직였어요(증기기관 시대 도제, 빅토리아 시대 구두 장인, 1910년대 마차꾼). 지금도 세 가지로 적응 중이에요: AI를 잘 쓰는 법을 익히고, AI에 덜 흔들릴 전공(의료·공학)을 고르고, 컴퓨터공학은 피하기 시작했어요(미국 컴공 입학 2년간 18% 감소).",
+  "excerpt": [
+   "Artificial intelligence is probably not the main culprit—at least not yet. Academic evidence suggests that a bigger reason for deteriorating job prospects for graduates may be the rise of working from home. When bosses work from their kitchen table, the cost of monitoring their underlings goes up—and so does the preference for more experienced workers who can be trusted with tasks.",
+   "Fortunately, for all their grumbling, the young are already adapting to the new reality. Many conclude that despite astonishing improvements in maths and areas such as computer programming, AIs are a long, long way from being able to build a bridge, provide personalised medical care or sew a made-to-measure suit."
+  ],
+  "tip": "'for all their grumbling'은 '그렇게 투덜대면서도(불평에도 불구하고)'라는 뜻이에요 — for all = despite. '…and so does the preference for…'는 '앞에서 말한 것처럼 ~도 그렇다'는 도치(so + 동사 + 주어)예요. 'culprit'(주범), 'underlings'(부하 직원), 'made-to-measure'(맞춤의)도 눈여겨보세요. 기사가 꼽은 'AI가 오래 못 할 일' 중 하나가 personalised medical care예요 — 임상병리 일과도 연결해 생각해 보세요."
+ },
+ "vocab": [
+  {
+   "word": "keep one's marbles",
+   "meaning": "정신이 온전하다(판단력을 잃지 않다)",
+   "example": "It's not just mortality; it's a question of keeping our marbles too."
+  },
+  {
+   "word": "didactic streak",
+   "meaning": "가르치려 드는(설명하기 좋아하는) 기질",
+   "example": "I enjoy explaining why I act — I've got a didactic streak."
+  },
+  {
+   "word": "accident of birth",
+   "meaning": "태어난 환경이라는 우연(운)",
+   "example": "The accidents of birth are just so extreme."
+  },
+  {
+   "word": "culprit",
+   "meaning": "주범, 원인",
+   "example": "AI is probably not the main culprit—at least not yet."
+  },
+  {
+   "word": "anticipate",
+   "meaning": "(미리) 예상하고 대비하다",
+   "example": "The young are surprisingly good at anticipating technological change."
+  },
+  {
+   "word": "shun",
+   "meaning": "피하다, 멀리하다",
+   "example": "Students are beginning to shun the most at-risk subjects."
+  },
+  {
+   "word": "AI-proof",
+   "meaning": "AI에 대체되지 않게 대비하다/그런",
+   "example": "Many young people are trying to AI-proof their careers."
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: The article says young people are choosing jobs that AI cannot easily do, like health care and engineering. Seowoo and Yoonwoo will start work in about 15–20 years. What skills do you hope they build — and do you think clinical lab work is 'AI-proof'?",
+  "question": "Which part of your lab work do you think AI will never fully replace, and why?",
+  "hint": "이런 표현을 써 보세요: I hope my kids learn to ... / AI can already ..., but it can't ... / In the lab, a person still has to ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Buffett says he may be 'one of the ten luckiest people in the world.' Talk about one lucky thing in your life — a person, a chance, or a moment — and how it changed things for you.",
+  "phrases": [
+   "I was lucky because ...",
+   "Looking back, ...",
+   "If that hadn't happened, I would ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. I was lucky to meet my wife. She helps me a lot. My kids are healthy.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "pages": 5,
+  "note": "ch.13 Rondi — 오늘부터 Wayside School이에요! 앞니 두 개가 빠진 론디에게 다들 '없는 것'을 칭찬하는 말장난 이야기예요. 책에서 13장(Rondi)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.13을 해요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
