@@ -1,0 +1,783 @@
+{
+ "date": "2026-12-04",
+ "theme": "Strong but breakable · 달걀 껍데기의 비밀과 애크먼이 기억하는 버핏",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Bill Ackman remembers Warren Buffett: character, compounding and a costly bias (10 min)",
+    "show": "CNBC · Squawk Box (Dec 2, 2026)",
+    "url": "https://www.youtube.com/watch?v=Ag2IaaAE_8k",
+    "minutes": 10,
+    "episodeUrl": "https://www.youtube.com/watch?v=Ag2IaaAE_8k",
+    "transcript": [
+     {
+      "t0": 0,
+      "t1": 7.67,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Joining us right now is Pershing Square CEO Bill Ackman, somebody who has followed and known Warren for a very long time."
+     },
+     {
+      "t0": 7.67,
+      "t1": 8.93,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Bill, it's great to see you."
+     },
+     {
+      "t0": 9.19,
+      "t1": 21.57,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "I wish under better circumstances, but I was struck by a post you put on X last night where you started it by saying Warren Buffett was the second most important man in my life."
+     },
+     {
+      "t0": 21.95,
+      "t1": 25.59,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "And coming in second here is not the consolation prizes."
+     },
+     {
+      "t0": 25.59,
+      "t1": 29.85,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Man number one was responsible for my very existence, your father, of course."
+     },
+     {
+      "t0": 31.31,
+      "t1": 36.05,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Tell us about how he was the second most important person in your life."
+     },
+     {
+      "t0": 37.47,
+      "t1": 46.79,
+      "speaker": "Bill Ackman",
+      "text": "So I met Warren at Harvard Business School when he came to speak and he gave a very good piece of advice."
+     },
+     {
+      "t0": 47.11,
+      "t1": 51.61,
+      "speaker": "Bill Ackman",
+      "text": "He talked about how, you know, how should you conduct yourself?"
+     },
+     {
+      "t0": 51.61,
+      "t1": 56.11,
+      "speaker": "Bill Ackman",
+      "text": "He said, well think of your classmates that you know are going to be successful."
+     },
+     {
+      "t0": 56.67,
+      "t1": 58.23,
+      "speaker": "Bill Ackman",
+      "text": "What qualities do they have?"
+     },
+     {
+      "t0": 58.39,
+      "t1": 60.43,
+      "speaker": "Bill Ackman",
+      "text": "You know, do they show up on time?"
+     },
+     {
+      "t0": 60.51,
+      "t1": 64.61,
+      "speaker": "Bill Ackman",
+      "text": "Do they, you know, do they respond when you, do they pick up the phone?"
+     },
+     {
+      "t0": 64.61,
+      "t1": 66.27,
+      "speaker": "Bill Ackman",
+      "text": "Do they do what they say they're going to do?"
+     },
+     {
+      "t0": 66.27,
+      "t1": 69.99,
+      "speaker": "Bill Ackman",
+      "text": "Do they do the right thing when no one's looking?"
+     },
+     {
+      "t0": 70.15,
+      "t1": 71.55,
+      "speaker": "Bill Ackman",
+      "text": "You know, think of those qualities."
+     },
+     {
+      "t0": 71.85,
+      "t1": 82.91,
+      "speaker": "Bill Ackman",
+      "text": "I said, look, if you want to be Yo-Yo Ma, it's, you know, you need to be thousands and thousands of hours of practice and commitment and genetic capability, but if you want to be wonderful person."
+     },
+     {
+      "t0": 83.71,
+      "t1": 86.13,
+      "speaker": "Bill Ackman",
+      "text": "You could decide to be that person tomorrow."
+     },
+     {
+      "t0": 87.13,
+      "t1": 90.65,
+      "speaker": "Bill Ackman",
+      "text": "All of these qualities are immediately available to all of us."
+     },
+     {
+      "t0": 90.65,
+      "t1": 91.73,
+      "speaker": "Bill Ackman",
+      "text": "You just need to make a decision."
+     },
+     {
+      "t0": 91.91,
+      "t1": 98.67,
+      "speaker": "Bill Ackman",
+      "text": "I thought that was just an amazing piece of advice, so that was sort of the beginning of, I wouldn't quite call it a relationship at this point."
+     },
+     {
+      "t0": 98.71,
+      "t1": 101.95,
+      "speaker": "Bill Ackman",
+      "text": "Of course, I went up to him after he gave his talk to shake his hand."
+     },
+     {
+      "t0": 101.95,
+      "t1": 103.27,
+      "speaker": "Bill Ackman",
+      "text": "That was the first time I met him."
+     },
+     {
+      "t0": 103.35,
+      "t1": 145.17,
+      "speaker": "Bill Ackman",
+      "text": "And that led to pretty deep, I'd already sort of started studying the guy, of course, at business school and reading his letters and then I started going to the end of reading and you know I had a you know various cameos of the course of my life where I had the opportunity to speak with him and and interesting moments and you know he was you know I think it's very helpful in life to have heroes and I think it's very helpful in life to have mentors people you look up to people you you can you know occasionally pick up the phone and ask a question of but more often you I sort of trained on Warren Buffet the way the models train on the LLMs,"
+     },
+     {
+      "t0": 145.19,
+      "t1": 145.89,
+      "speaker": "Bill Ackman",
+      "text": "train on the internet."
+     },
+     {
+      "t0": 146.01,
+      "t1": 157.05,
+      "speaker": "Bill Ackman",
+      "text": "I sort of read everything he wrote, I watched every video I could find, and even back then I was getting video tapes shipped from somewhere when he spoke at, let's say, University of Nebraska."
+     },
+     {
+      "t0": 157.75,
+      "t1": 165.32,
+      "speaker": "Bill Ackman",
+      "text": "At a certain point in time I felt that I could answer, I could pretty much answer the questions he got at the annual meeting the way he would answer them."
+     },
+     {
+      "t0": 165.27,
+      "t1": 169.39,
+      "speaker": "Bill Ackman",
+      "text": "I sort of, so obviously became a critically important person."
+     },
+     {
+      "t0": 169.85,
+      "t1": 175.45,
+      "speaker": "Bill Ackman",
+      "text": "My life led to a career that I'm still deeply in the midst of."
+     },
+     {
+      "t0": 176.63,
+      "t1": 181.53,
+      "speaker": "Bill Ackman",
+      "text": "And I remember when he called me to pitch me on the Giving Pledge."
+     },
+     {
+      "t0": 181.55,
+      "t1": 183.87,
+      "speaker": "Bill Ackman",
+      "text": "I was in London."
+     },
+     {
+      "t0": 184.99,
+      "t1": 188.95,
+      "speaker": "Bill Ackman",
+      "text": "And my hotel phone rings at 3 in the morning or something."
+     },
+     {
+      "t0": 188.97,
+      "t1": 190.72,
+      "speaker": "Bill Ackman",
+      "text": "And it's my assistant Joelle."
+     },
+     {
+      "t0": 190.67,
+      "t1": 194.11,
+      "speaker": "Bill Ackman",
+      "text": "And she's like, Bill, Bill, the Warren Buffett's calling."
+     },
+     {
+      "t0": 195.39,
+      "t1": 197.25,
+      "speaker": "Bill Ackman",
+      "text": "And so she puts me on the phone with him."
+     },
+     {
+      "t0": 197.49,
+      "t1": 197.66,
+      "speaker": "Bill Ackman",
+      "text": "But you woke"
+     },
+     {
+      "t0": 197.61,
+      "t1": 198.11,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "up."
+     },
+     {
+      "t0": 198.15,
+      "t1": 198.52,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "You woke up."
+     },
+     {
+      "t0": 198.47,
+      "t1": 199.73,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "I got up then for that."
+     },
+     {
+      "t0": 200.75,
+      "t1": 201.83,
+      "speaker": "Bill Ackman",
+      "text": "For sure."
+     },
+     {
+      "t0": 203.19,
+      "t1": 204.14,
+      "speaker": "Bill Ackman",
+      "text": "And what did he say"
+     },
+     {
+      "t0": 204.09,
+      "t1": 207.11,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "to you when he pitched you on the Giving Pledge?"
+     },
+     {
+      "t0": 207.19,
+      "t1": 217.78,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Because his thoughts around that were that he didn't want to force anybody into giving to any specific charity, but he just wanted to talk about the idea of giving back in general."
+     },
+     {
+      "t0": 217.73,
+      "t1": 237.46,
+      "speaker": "Bill Ackman",
+      "text": "Yeah, so I that was actually something that my father, you know, I always said that Being philanthropic is not an inherited trait It's something that's learned and it's something that my dad was very big on and so it's sort of my nature to You know give away what's not needed And so I told Warren and said that's my plan."
+     },
+     {
+      "t0": 237.41,
+      "t1": 255.28,
+      "speaker": "Bill Ackman",
+      "text": "Anyway, I just have a concern about being public in announcing my economic circumstance and he said Bill I think that the trains already left the station there or something like this and so I"
+     },
+     {
+      "t0": 255.23,
+      "t1": 274.05,
+      "speaker": "Bill Ackman",
+      "text": "you know I agreed to do it and he asked me to interview him actually at the first giving pledge event so I and we did a little fireside chat and my my opening question was I said Warren I have a investment proposition for you and I have a business that for the last decade,"
+     },
+     {
+      "t0": 274.15,
+      "t1": 276.69,
+      "speaker": "Bill Ackman",
+      "text": "each year it loses more money than the previous year."
+     },
+     {
+      "t0": 277.35,
+      "t1": 280.87,
+      "speaker": "Bill Ackman",
+      "text": "But management seems to be excited the more money they lose."
+     },
+     {
+      "t0": 281.37,
+      "t1": 284.81,
+      "speaker": "Bill Ackman",
+      "text": "It's very difficult to judge their business progress."
+     },
+     {
+      "t0": 284.81,
+      "t1": 288.17,
+      "speaker": "Bill Ackman",
+      "text": "They have a board of directors with 40 members and only 20 show up at meetings."
+     },
+     {
+      "t0": 289.87,
+      "t1": 293.25,
+      "speaker": "Bill Ackman",
+      "text": "There are many other companies in the space, yet there's no M&A activity."
+     },
+     {
+      "t0": 293.89,
+      "t1": 295.89,
+      "speaker": "Bill Ackman",
+      "text": "Would you ever invest in a business like this?"
+     },
+     {
+      "t0": 296.75,
+      "t1": 306.95,
+      "speaker": "Bill Ackman",
+      "text": "I said, Bill, I think this is a trick question and I was giving an example of, I would say, bad nonprofits and bad NGOs and that was the beginning of an interesting conversation."
+     },
+     {
+      "t0": 306.95,
+      "t1": 315.23,
+      "speaker": "Bill Ackman",
+      "text": "So I have, you know, he's a person where I probably remember every interaction because of how iconic and important he was to me."
+     },
+     {
+      "t0": 317.37,
+      "t1": 321.89,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Over the years, watching his investing, what did you take out of that?"
+     },
+     {
+      "t0": 321.93,
+      "t1": 326.71,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Just as an investor, lessons that maybe made you smarter along the way?"
+     },
+     {
+      "t0": 328.47,
+      "t1": 334.91,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "From things he did well or things he made mistakes on, because he often said that you learn more from your mistakes than your successes."
+     },
+     {
+      "t0": 335.05,
+      "t1": 335.51,
+      "speaker": "Bill Ackman",
+      "text": "Absolutely."
+     },
+     {
+      "t0": 336.43,
+      "t1": 341.43,
+      "speaker": "Bill Ackman",
+      "text": "So, one, sort of long-termism and patience."
+     },
+     {
+      "t0": 342.05,
+      "t1": 356.97,
+      "speaker": "Bill Ackman",
+      "text": "When you're young, you're definitely in the get-rich-quick scheme, and you look at what's going on now in terms of the accessibility of gambling products that are available, not just on Wall Street, but sort of otherwise."
+     },
+     {
+      "t0": 358.25,
+      "t1": 364.89,
+      "speaker": "Bill Ackman",
+      "text": "And the power of compounding, I mean, this is, you know, it's said in an obvious way among business people."
+     },
+     {
+      "t0": 364.89,
+      "t1": 368.62,
+      "speaker": "Bill Ackman",
+      "text": "I still think it's not critically well understood by society generally, and"
+     },
+     {
+      "t0": 368.57,
+      "t1": 372.53,
+      "speaker": "Bill Ackman",
+      "text": "I've come to believe compounding that you can solve pretty much all of society's problems."
+     },
+     {
+      "t0": 372.53,
+      "t1": 376.71,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "It's what Albert Einstein said is the most powerful force in the universe, compound interest."
+     },
+     {
+      "t0": 376.73,
+      "t1": 380.6,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "And if you have a long runway, you can do amazing things."
+     },
+     {
+      "t0": 380.55,
+      "t1": 397.03,
+      "speaker": "Bill Ackman",
+      "text": "Yeah, so he, you know, just general judgment, patience, you know, structuring your investment life in a way you want to live, you know, getting to, you know, he gave, he started out as an activist hedge fund manager."
+     },
+     {
+      "t0": 397.45,
+      "t1": 404.7,
+      "speaker": "Bill Ackman",
+      "text": "If you actually go back and read the letters, you know, he was buying stakes, he was showing up at annual meetings with the, you know, with votes in hand."
+     },
+     {
+      "t0": 404.65,
+      "t1": 416.41,
+      "speaker": "Bill Ackman",
+      "text": "and then gave it all up to run this distressed textile company because it gave him the long control and the opportunity to invest for the long term."
+     },
+     {
+      "t0": 417.39,
+      "t1": 417.61,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Andrew?"
+     },
+     {
+      "t0": 418.73,
+      "t1": 428.37,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Hey Bill, how much do you think you really looked up to him for the investing prowess he had versus the character piece?"
+     },
+     {
+      "t0": 428.47,
+      "t1": 443.05,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "And one of the reasons I ask is I was always struck by, you know, he used to run this bet frankly against the hedge fund industry, where he would tell people go buy the S&P 500 because that's gonna outperform just about everybody anyway."
+     },
+     {
+      "t0": 443.51,
+      "t1": 448.25,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "And how someone like you who I used to always see at those annual meetings thought about all of that."
+     },
+     {
+      "t0": 450.25,
+      "t1": 458.63,
+      "speaker": "Bill Ackman",
+      "text": "No, so I admired him both for his investing prowess, obviously, and his personal character and attributes."
+     },
+     {
+      "t0": 459.59,
+      "t1": 466.33,
+      "speaker": "Bill Ackman",
+      "text": "Again, I think it's, I think religion for some people gives them, you know, commandments by which to live."
+     },
+     {
+      "t0": 467.01,
+      "t1": 470.81,
+      "speaker": "Bill Ackman",
+      "text": "And I think you can learn a lot from the Bible, from religion."
+     },
+     {
+      "t0": 471.41,
+      "t1": 477.63,
+      "speaker": "Bill Ackman",
+      "text": "But, you know, Buffett was sort of another form of religion, I think, for me and others, in terms of life principles."
+     },
+     {
+      "t0": 478.49,
+      "t1": 493.91,
+      "speaker": "Bill Ackman",
+      "text": "And, you know, the annual meeting, the questions that were most interesting were actually not, or at least the answers to questions were really about how to live one's life and that's where he had I think a huge, huge impact."
+     },
+     {
+      "t0": 494.23,
+      "t1": 498.19,
+      "speaker": "Bill Ackman",
+      "text": "I think I learned some bad lessons from him from an investing perspective."
+     },
+     {
+      "t0": 498.49,
+      "t1": 507.14,
+      "speaker": "Bill Ackman",
+      "text": "I almost wouldn't look at a technology company because Buffett said, oh, you can't invest in technology and that probably held me back and cost me a couple hundred basis points"
+     },
+     {
+      "t0": 507.09,
+      "t1": 507.75,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "of returns."
+     },
+     {
+      "t0": 507.95,
+      "t1": 510.29,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "He already had a hundred billion at that point."
+     },
+     {
+      "t0": 510.57,
+      "t1": 522.01,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "But he also ended up going into technology companies, Apple and Alphabet, two of his five largest holdings at this point, which I think maybe first and third, but he described it a little differently."
+     },
+     {
+      "t0": 522.05,
+      "t1": 525.05,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "He said Apple was a consumer products company when he went into it."
+     },
+     {
+      "t0": 525.47,
+      "t1": 538.09,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "And then with Alphabet, when I egged him on a little earlier this year, I think it was March of this year when he first told us about that investment and said that he'd been critically involved with it with Greg, said, you don't invest in tech companies."
+     },
+     {
+      "t0": 538.09,
+      "t1": 538.88,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "He said, yes, I do."
+     },
+     {
+      "t0": 538.83,
+      "t1": 546.91,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "I go all the way back to the punch card days, which I had kind of forgotten about until he brought that up with me again."
+     },
+     {
+      "t0": 547.03,
+      "t1": 555.41,
+      "speaker": "Bill Ackman",
+      "text": "You know, I think where he, you know, what I learned for sure is he wanted to invest in a business that you can predict with a high degree of confidence was going to look like over time at the vast majority of technology companies,"
+     },
+     {
+      "t0": 555.41,
+      "t1": 558.07,
+      "speaker": "Bill Ackman",
+      "text": "or at least I thought didn't meet that standard."
+     },
+     {
+      "t0": 558.07,
+      "t1": 558.87,
+      "speaker": "Bill Ackman",
+      "text": "So I never looked."
+     },
+     {
+      "t0": 559.01,
+      "t1": 559.23,
+      "speaker": "Bill Ackman",
+      "text": "Yeah."
+     },
+     {
+      "t0": 559.23,
+      "t1": 560.77,
+      "speaker": "Bill Ackman",
+      "text": "And the mistake was not looking, right?"
+     },
+     {
+      "t0": 561.07,
+      "t1": 561.23,
+      "speaker": "Bill Ackman",
+      "text": "Yeah."
+     },
+     {
+      "t0": 561.23,
+      "t1": 563.81,
+      "speaker": "Bill Ackman",
+      "text": "And I would say we would acknowledge the same mistake."
+     },
+     {
+      "t0": 563.91,
+      "t1": 564.18,
+      "speaker": "Bill Ackman",
+      "text": "You know, you"
+     },
+     {
+      "t0": 564.13,
+      "t1": 570.79,
+      "speaker": "Bill Ackman",
+      "text": "know, Geico was buying ads on Google and understood the power of the model, yet I don't think he ever, I mean, did he read the annual report?"
+     },
+     {
+      "t0": 570.79,
+      "t1": 571.57,
+      "speaker": "Bill Ackman",
+      "text": "He probably did."
+     },
+     {
+      "t0": 571.65,
+      "t1": 573.07,
+      "speaker": "Bill Ackman",
+      "text": "I, I, I, you know, interesting."
+     },
+     {
+      "t0": 573.67,
+      "t1": 578.41,
+      "speaker": "Bill Ackman",
+      "text": "So it was, I did inherit some of those biases that were probably, you know, I've learned from."
+     },
+     {
+      "t0": 578.41,
+      "t1": 579.89,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Yeah, I got, I got fooled by it too."
+     },
+     {
+      "t0": 580.05,
+      "t1": 581.47,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "I, I thought the same thing."
+     },
+     {
+      "t0": 581.73,
+      "t1": 589.3,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Do you now, looking back, think you'd rather buy a great company at a fair price rather than a, an average company at a..."
+     },
+     {
+      "t0": 589.25,
+      "t1": 589.83,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Yeah, for sure."
+     },
+     {
+      "t0": 590.09,
+      "t1": 590.61,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "Really?"
+     },
+     {
+      "t0": 590.81,
+      "t1": 591.36,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "If you, if you"
+     },
+     {
+      "t0": 591.31,
+      "t1": 603.65,
+      "speaker": "Bill Ackman",
+      "text": "look at the, when you start small in this business, you can make money by buying things that are cheap until there's a catalyst and sometimes it will be the catalyst getting them to a fair price and then recycle the capital."
+     },
+     {
+      "t0": 604.13,
+      "t1": 607.29,
+      "speaker": "Bill Ackman",
+      "text": "As you scale, that becomes a very difficult philosophy."
+     },
+     {
+      "t0": 607.33,
+      "t1": 614.69,
+      "speaker": "Bill Ackman",
+      "text": "It's much more fun and interesting to buy a really high quality business and then get to know it well, get to know the management, own it for years in his case, many decades."
+     },
+     {
+      "t0": 614.85,
+      "t1": 619.55,
+      "speaker": "Bill Ackman",
+      "text": "I think that is both a nicer way to live and I think a better way to make money."
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-ackman-squawk-buffett-20261202.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-ackman-squawk-buffett-20261202-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-ackman-squawk-buffett-20261202.json",
+    "note": "2026년 12월 2일 CNBC 'Squawk Box'에서 빌 애크먼(Pershing Square)이 세상을 떠난 워런 버핏을 추억하는 10분 인터뷰 전체예요. 애크먼이 약 7분 반, 진행자들이 약 2분 반 말해요. 0:00 'X에 버핏은 내 인생에서 두 번째로 중요한 사람이라고 썼다' → 0:37 하버드 경영대학원 강연의 조언: '성공할 것 같은 동기의 자질을 떠올려라 — 이건 내일이라도 결심하면 된다' → 1:43 LLM처럼 버핏을 '학습'했다 → 2:56 새벽 3시 런던 호텔로 걸려 온 Giving Pledge 전화 → 4:30 '매년 더 많이 손해 보는 회사에 투자하시겠어요?'(나쁜 비영리단체 이야기) → 5:36 장기주의·인내·복리의 힘 → 7:30 '버핏은 나에게 또 하나의 종교' → 8:14 버핏에게서 배운 '나쁜 교훈': 기술주는 아예 안 봤다 → 9:50 '좋은 회사를 적당한 가격에'가 더 나은 삶이자 더 나은 돈벌이. 스크립트는 자동 음성인식(whisper)이라 틀린 곳이 있어요: 진행자 질문은 모두 'Andrew Ross Sorkin'으로 표시되지만 7:00쯤부터는 다른 진행자예요. 1:12 'I said, look'과 4:57 'I said, Bill, I think this is a trick question'은 실제로는 버핏의 말이라 'He said'예요. 3:23 'And what did he say'와 9:49 'Yeah, for sure'는 화자 표시가 뒤바뀌었어요. 'going to the end of reading'은 아마 'going to the annual meetings', 'the way the models train on the LLMs'는 'the way the LLMs train on the internet', 'the trains already left' = the train's already left, 'Warren Buffet' = Buffett이에요. 1회차는 흐름만, 2회차는 스크립트를 보면서 들어요."
+   }
+  ],
+  "task": "금요일이에요, 이번 주도 수고 많았어요! 오늘은 빌 애크먼이 CNBC 'Squawk Box'에 나와 워런 버핏을 추억하는 10분 인터뷰예요. 이번 주 버핏 이야기의 마무리로, 이번엔 '제자'의 눈으로 들어 봐요. 출근길(8:30–9:00)에는 0:00–5:17(하버드에서 들은 조언 → 버핏을 '학습'한 이야기 → 새벽 3시 Giving Pledge 전화 → '매년 더 손해 보는 회사' 농담)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 5:17–10:20(장기주의와 복리 → '또 하나의 종교' → 기술주를 안 본 실수 → 좋은 회사를 오래 보유하기)을 들어요. 짧은 클립이라 한 번 더 들어도 좋아요. 'Do they do the right thing when no one's looking?', 'the train's already left the station', 'the power of compounding', 'investing prowess'가 나오는 부분을 잘 들어 보세요. 바쁘면 Part 1의 처음 1분 반(~'You just need to make a decision.')만 들어도 OK예요.",
+  "quiz": {
+   "q": "What advice did Buffett give the Harvard Business School students, according to Ackman? a) Practise for thousands of hours, like the cellist Yo-Yo Ma, b) Think of the qualities of classmates who will succeed — you can decide to have them tomorrow, c) Just buy an S&P 500 index fund",
+   "answer": "b) 성공할 것 같은 동기들의 자질(제시간에 오기, 전화 받기, 말한 대로 하기, 아무도 안 볼 때 옳은 일 하기)을 떠올려 보라고 했어요. 요요마처럼 되려면 수천 시간 연습이 필요하지만, 좋은 사람이 되는 건 '내일이라도 결심하면 된다'는 거예요(0:47~1:31 근처). c)는 진행자가 나중에 꺼낸 버핏의 다른 이야기예요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Bill Ackman · CNBC Squawk Box (Dec 2, 2026)",
+  "sentences": [
+   {
+    "text": "Do they do the right thing when no one's looking?",
+    "ko": "아무도 안 볼 때도 옳은 일을 하나요?",
+    "t0": 66.27,
+    "t1": 69.99,
+    "track": 0
+   },
+   {
+    "text": "You could decide to be that person tomorrow.",
+    "ko": "내일이라도 그런 사람이 되겠다고 결심할 수 있어요.",
+    "t0": 83.71,
+    "t1": 86.13,
+    "track": 0
+   },
+   {
+    "text": "All of these qualities are immediately available to all of us.",
+    "ko": "이 모든 자질은 우리 모두가 지금 당장 가질 수 있어요.",
+    "t0": 87.13,
+    "t1": 90.65,
+    "track": 0
+   },
+   {
+    "text": "I think I learned some bad lessons from him from an investing perspective.",
+    "ko": "투자 관점에서는 그에게서 나쁜 교훈도 좀 배운 것 같아요.",
+    "t0": 494.23,
+    "t1": 498.19,
+    "track": 0
+   },
+   {
+    "text": "And the mistake was not looking, right?",
+    "ko": "그리고 실수는 아예 들여다보지 않은 거였죠.",
+    "t0": 559.23,
+    "t1": 560.77,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "What makes eggshells easier to break from the inside than the outside?",
+  "url": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
+  "source": "The Economist (public reprint via Hindustan Times)",
+  "section": "Science & technology (Dec 2nd 2026; HT reprint Dec 3rd)",
+  "minutes": 4,
+  "summaryKo": "달걀 껍데기는 밖에서 오는 충격엔 강하지만 안에서 병아리가 쪼면 쉽게 깨져야 해요. 프린스턴대 메리 캐스웰 스토더드 팀이 12월 2일 Nature에 그 비밀을 밝혔어요: 돔 모양과 껍데기 안쪽의 늘어나는 막(membrane), 그리고 막을 붙잡는 작은 돌기(mammillary cones)가 함께 힘을 넓게 퍼뜨려요. 그런데 안쪽에서는 겨우 10분의 1의 힘으로 깨지고, 날카로운 부리에는 막이 쉽게 찢어지며, 돌기 사이 틈이 작은 '예비 균열'처럼 힘을 모아요. 게다가 배아가 뼈를 만들려고 돌기의 칼슘을 흡수해서 안쪽 강도가 약 15% 줄어요. 60여 종의 새에서 비슷한 구조가 확인됐어요.",
+  "excerpt": [
+   "An eggshell is a paradox wrapped in an enigma inside an egg carton. This seemingly simple structure must simultaneously be strong enough to protect its contents from the outside world and weak enough to shatter under the pressure of a newborn chick.",
+   "Fortunately for a hatching chick, these defences are highly vulnerable to attacks from within. When the researchers tested half-shells of chicken and emu egg, they found that it took only one-tenth as much force to break them from inside as it did from the outside."
+  ],
+  "tip": "첫 문장 'a paradox wrapped in an enigma inside an egg carton'은 처칠의 유명한 말 'a riddle wrapped in a mystery inside an enigma'를 비튼 말장난이에요. 'strong enough to … and weak enough to …'처럼 enough to를 나란히 써서 '모순'을 보여 줘요. 'it took only one-tenth as much force to … as it did …'는 'as much ~ as' 비교 구문(…만큼의 10분의 1)이에요. 제목의 'cracked it/the case'(풀어냈다)도 달걀(crack)과 겹친 말장난이에요."
+ },
+ "vocab": [
+  {
+   "word": "paradox",
+   "meaning": "역설, 모순처럼 보이는 것",
+   "example": "An eggshell is a paradox: it must be strong and weak at the same time."
+  },
+  {
+   "word": "perplex",
+   "meaning": "당혹하게 하다, 어리둥절하게 하다",
+   "example": "How the trick is done has perplexed biologists for decades."
+  },
+  {
+   "word": "crack the case",
+   "meaning": "(수수께끼·사건을) 풀어내다",
+   "example": "A team at Princeton finally cracked the case."
+  },
+  {
+   "word": "vulnerable to",
+   "meaning": "~에 취약한",
+   "example": "These defences are highly vulnerable to attacks from within."
+  },
+  {
+   "word": "fiddly",
+   "meaning": "(작아서) 다루기 까다로운",
+   "example": "Thicker shells make lab work less fiddly."
+  },
+  {
+   "word": "prowess",
+   "meaning": "뛰어난 솜씨, 기량",
+   "example": "I admired him both for his investing prowess and his personal character."
+  },
+  {
+   "word": "compounding",
+   "meaning": "복리(로 불어나는 것)",
+   "example": "The power of compounding is still not well understood by society."
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: An eggshell protects the chick from the outside, but lets it break out from the inside when it is ready. As a parent of Seowoo and Yoonwoo, when do you act like a strong shell, and when do you let them break out on their own?",
+  "question": "What is one thing you now let your kids do by themselves, even though it is a little scary for you?",
+  "hint": "이런 표현을 써 보세요: I try to protect them when ... / But when they are ready, I let them ... / It's hard for me, but ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Buffett told students to copy the qualities of people who will succeed — showing up on time, picking up the phone, doing what they say, and doing the right thing when no one's looking. Which quality do you want to practise at work or at home, and why?",
+  "phrases": [
+   "The quality I want to practise is ...",
+   "At work, this means ...",
+   "I could decide to start tomorrow by ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. I want to do what I say. At home I promise to play with my kids. I will start tonight.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "pages": 6,
+  "note": "ch.14 Sammy — 비 오는 날 우비를 잔뜩 껴입은 냄새 고약한 새 친구 새미, 한 겹씩 벗길수록 수상해지는데… 마지막 겹 아래엔 뭐가 있을까요? 책에서 14장(Sammy)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.14를 해요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
