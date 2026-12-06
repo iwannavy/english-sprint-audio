@@ -1,0 +1,897 @@
+{
+ "date": "2026-12-07",
+ "theme": "Made in China · 중국이 모든 걸 만들 때, 그리고 달리오의 '집중 위험' 경고",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Ray Dalio on bubbles, the US-China technology war and concentration risk (12 min)",
+    "show": "Bloomberg TV · Insight with Haslinda Amin (Oct 6, 2026)",
+    "url": "https://www.youtube.com/watch?v=7gwIxR5FV9w&t=841s",
+    "minutes": 12,
+    "episodeUrl": "https://www.youtube.com/watch?v=7gwIxR5FV9w",
+    "transcript": [
+     {
+      "t0": 0,
+      "t1": 3.57,
+      "speaker": "Haslinda Amin",
+      "text": "Before I pick up on A.I., I just want to pick up on returns."
+     },
+     {
+      "t0": 4.21,
+      "t1": 21.14,
+      "speaker": "Haslinda Amin",
+      "text": "You know, you famously made your bets in your own garage, you know, but now you see those pot shops, those humongous hedge funds, Citadel, Milleniums, sucking in all the money, but not necessarily having the kind of returns that they should be with that skill."
+     },
+     {
+      "t0": 21.09,
+      "t1": 30.45,
+      "speaker": "Haslinda Amin",
+      "text": "Have we seen the peak of how those pot shops, you know, can have outsized returns?"
+     },
+     {
+      "t0": 31.43,
+      "t1": 44.08,
+      "speaker": "Ray Dalio",
+      "text": "I think, you know, you're referring to my creating Bridgewater and building Bridgewater, which is, I think it's still the largest hedge fund in the world and so on."
+     },
+     {
+      "t0": 44.03,
+      "t1": 56.37,
+      "speaker": "Ray Dalio",
+      "text": "I think that we are now entering a new era in which there's the ability to use AI to make money in the markets."
+     },
+     {
+      "t0": 57.27,
+      "t1": 65.83,
+      "speaker": "Ray Dalio",
+      "text": "So systemizing decision making in terms of creating investment management systems is the future."
+     },
+     {
+      "t0": 65.91,
+      "t1": 69.9,
+      "speaker": "Ray Dalio",
+      "text": "So I think it's a terrific opportunity for everybody."
+     },
+     {
+      "t0": 69.85,
+      "t1": 79.13,
+      "speaker": "Ray Dalio",
+      "text": "Everybody's going to increasingly have the capacity to make money in different ways if they really are smarter, because it's alpha."
+     },
+     {
+      "t0": 79.41,
+      "t1": 84.57,
+      "speaker": "Ray Dalio",
+      "text": "If you're creating alpha, then you can have great results."
+     },
+     {
+      "t0": 84.83,
+      "t1": 87.65,
+      "speaker": "Ray Dalio",
+      "text": "I started Bridgewater out of a two-bedroom apartment."
+     },
+     {
+      "t0": 87.69,
+      "t1": 90.79,
+      "speaker": "Ray Dalio",
+      "text": "It became the largest hedge fund in the world, and others are doing it."
+     },
+     {
+      "t0": 90.85,
+      "t1": 92.26,
+      "speaker": "Ray Dalio",
+      "text": "That's the normal path."
+     },
+     {
+      "t0": 92.21,
+      "t1": 105.07,
+      "speaker": "Ray Dalio",
+      "text": "So I think that using AI as a tool, when I described AI, AI began in 1956, and it's had all different forms."
+     },
+     {
+      "t0": 105.39,
+      "t1": 118.48,
+      "speaker": "Ray Dalio",
+      "text": "The idea of systemizing your decision making, understanding the cause-effect relationships, and using AI to make money in the markets is a great equaling opportunity for a lot of people."
+     },
+     {
+      "t0": 118.43,
+      "t1": 124.93,
+      "speaker": "Ray Dalio",
+      "text": "And so the ways it's going to happen will continue to evolve and the basics of it is going to be the same."
+     },
+     {
+      "t0": 125.17,
+      "t1": 130.39,
+      "speaker": "Ray Dalio",
+      "text": "So yeah, I think that you're going to see that evolve in that way."
+     },
+     {
+      "t0": 130.45,
+      "t1": 133.43,
+      "speaker": "Ray Dalio",
+      "text": "And the key is you've got to be competitive in that."
+     },
+     {
+      "t0": 133.99,
+      "t1": 140.91,
+      "speaker": "Haslinda Amin",
+      "text": "You talk about how AI will contribute to productivity, but we're also seeing a bubble, correct?"
+     },
+     {
+      "t0": 141.31,
+      "t1": 142.17,
+      "speaker": "Haslinda Amin",
+      "text": "What are the signs?"
+     },
+     {
+      "t0": 142.75,
+      "t1": 144.19,
+      "speaker": "Ray Dalio",
+      "text": "They always come together."
+     },
+     {
+      "t0": 145.39,
+      "t1": 155.53,
+      "speaker": "Ray Dalio",
+      "text": "I've studied the last 500 years of history because things that happened before my lifetime, I realize, are happening now, and so I needed to study that 500 years of history."
+     },
+     {
+      "t0": 156.05,
+      "t1": 163.59,
+      "speaker": "Ray Dalio",
+      "text": "And what you see is, for example, think about the late 20s, prior to the bust in the late 20s."
+     },
+     {
+      "t0": 163.59,
+      "t1": 171.04,
+      "speaker": "Ray Dalio",
+      "text": "It was the first time you had electricity in houses, so you had refrigeration and you had lights."
+     },
+     {
+      "t0": 170.99,
+      "t1": 179.25,
+      "speaker": "Ray Dalio",
+      "text": "You have the first time you had cars, first time you had airplanes, first time you had the movies, first time you had radio."
+     },
+     {
+      "t0": 179.57,
+      "t1": 188.29,
+      "speaker": "Ray Dalio",
+      "text": "So all around you, you're seeing this tremendous innovation that everybody knows is going to change the world and everybody wants to bet on it."
+     },
+     {
+      "t0": 188.31,
+      "t1": 196.32,
+      "speaker": "Ray Dalio",
+      "text": "But you produce a dynamic as a result that everybody's excited about and they say, I'm going to buy it and I'm going to borrow to buy it."
+     },
+     {
+      "t0": 196.27,
+      "t1": 203.23,
+      "speaker": "Ray Dalio",
+      "text": "And that creates a big difference because there's an important difference between wealth and money, okay?"
+     },
+     {
+      "t0": 203.73,
+      "t1": 207.27,
+      "speaker": "Ray Dalio",
+      "text": "Wealth is in a sense easy to create, but you can't spend wealth."
+     },
+     {
+      "t0": 207.43,
+      "t1": 211.13,
+      "speaker": "Ray Dalio",
+      "text": "You have to sell wealth in order to get money to spend it."
+     },
+     {
+      "t0": 211.23,
+      "t1": 223.22,
+      "speaker": "Ray Dalio",
+      "text": "And so when there's a lot of borrowing to buy those assets or there could be even a wealth tax where you need to sell wealth in order to make money, then you have a bubble bursting."
+     },
+     {
+      "t0": 223.17,
+      "t1": 232.79,
+      "speaker": "Ray Dalio",
+      "text": "And so, what we see right now is that kind of a dynamic going on in terms of not looking at the price."
+     },
+     {
+      "t0": 232.89,
+      "t1": 241.97,
+      "speaker": "Ray Dalio",
+      "text": "And by necessity, it's imperfect, because there are those in this new technology where there's a lot of future that's not precisely known."
+     },
+     {
+      "t0": 243.33,
+      "t1": 248.31,
+      "speaker": "Ray Dalio",
+      "text": "You can't under-invest and compete, and you're probably going to over-invest and compete."
+     },
+     {
+      "t0": 248.39,
+      "t1": 251.12,
+      "speaker": "Ray Dalio",
+      "text": "So that dynamic goes on to create a bubble."
+     },
+     {
+      "t0": 251.07,
+      "t1": 251.31,
+      "speaker": "Ray Dalio",
+      "text": "bubble."
+     },
+     {
+      "t0": 251.31,
+      "t1": 260.21,
+      "speaker": "Ray Dalio",
+      "text": "What creates the bursting of a bubble is the fact that you need cash and you start to convert the wealth that you have."
+     },
+     {
+      "t0": 260.35,
+      "t1": 262.49,
+      "speaker": "Ray Dalio",
+      "text": "You sell the wealth that you need to do that."
+     },
+     {
+      "t0": 262.67,
+      "t1": 269.43,
+      "speaker": "Ray Dalio",
+      "text": "Something like a wealth tax would have that effect or having to pay back loans traditionally has that effect."
+     },
+     {
+      "t0": 269.79,
+      "t1": 274.3,
+      "speaker": "Ray Dalio",
+      "text": "So there's that dynamic that we have that is going on and we have to keep an eye on"
+     },
+     {
+      "t0": 274.25,
+      "t1": 278.25,
+      "speaker": "Haslinda Amin",
+      "text": "keeping to the threat or the threat of bubble bursting."
+     },
+     {
+      "t0": 278.33,
+      "t1": 287.85,
+      "speaker": "Haslinda Amin",
+      "text": "Do you see that bubble bursting in markets like Korea in markets like Taiwan where they've you know attracted a lot of A.I."
+     },
+     {
+      "t0": 287.85,
+      "t1": 288.45,
+      "speaker": "Haslinda Amin",
+      "text": "CapEx."
+     },
+     {
+      "t0": 288.91,
+      "t1": 290.17,
+      "speaker": "Haslinda Amin",
+      "text": "Has there been misallocation."
+     },
+     {
+      "t0": 290.45,
+      "t1": 295.23,
+      "speaker": "Ray Dalio",
+      "text": "Well it's been fantastic in terms of the productivity."
+     },
+     {
+      "t0": 295.79,
+      "t1": 302.97,
+      "speaker": "Ray Dalio",
+      "text": "But what has also happened is they've gone beyond what their own productivity is and then they're buying all around the world."
+     },
+     {
+      "t0": 303.19,
+      "t1": 313.15,
+      "speaker": "Ray Dalio",
+      "text": "And so they're actually taking taking all that money in and all that productivity and then they're investing it all around the world and they're having a problem with that."
+     },
+     {
+      "t0": 313.39,
+      "t1": 320.85,
+      "speaker": "Ray Dalio",
+      "text": "So those are good cases of bubbles beginning, you see the type of bubbles bursting, you see those price dynamics."
+     },
+     {
+      "t0": 321.35,
+      "t1": 324.77,
+      "speaker": "Ray Dalio",
+      "text": "And so, yes, I think it's the nature of that beast."
+     },
+     {
+      "t0": 324.89,
+      "t1": 327.51,
+      "speaker": "Ray Dalio",
+      "text": "But that's not systemically threatening."
+     },
+     {
+      "t0": 327.93,
+      "t1": 339.77,
+      "speaker": "Ray Dalio",
+      "text": "But we do have one thing, AI, for the most part, a limited number of companies and we And it is a very uncertain thing in terms of present values of cash flows."
+     },
+     {
+      "t0": 340.13,
+      "t1": 342.63,
+      "speaker": "Ray Dalio",
+      "text": "And it is a very now expensive thing."
+     },
+     {
+      "t0": 343.05,
+      "t1": 348.69,
+      "speaker": "Ray Dalio",
+      "text": "So I think the lesson there is, you know, how do you diversify well?"
+     },
+     {
+      "t0": 348.89,
+      "t1": 363.35,
+      "speaker": "Ray Dalio",
+      "text": "For example, I think that those companies that are having transitions in their business models that can do a lot better either in revenue or cutting costs, generally speaking, have been under looked."
+     },
+     {
+      "t0": 364.37,
+      "t1": 368.23,
+      "speaker": "Ray Dalio",
+      "text": "But, you know, I think that there's that kind of risk that we're encountering."
+     },
+     {
+      "t0": 368.65,
+      "t1": 370.59,
+      "speaker": "Haslinda Amin",
+      "text": "One of the five forces is geopolitics."
+     },
+     {
+      "t0": 370.85,
+      "t1": 371.84,
+      "speaker": "Haslinda Amin",
+      "text": "I want to bring in U.S."
+     },
+     {
+      "t0": 371.79,
+      "t1": 372.35,
+      "speaker": "Haslinda Amin",
+      "text": "China."
+     },
+     {
+      "t0": 372.85,
+      "t1": 374.19,
+      "speaker": "Haslinda Amin",
+      "text": "Do you see a bifurcation?"
+     },
+     {
+      "t0": 374.23,
+      "t1": 380.25,
+      "speaker": "Haslinda Amin",
+      "text": "I mean, in terms of technology, in terms of, you know, capital, how do you see this playing out?"
+     },
+     {
+      "t0": 381.21,
+      "t1": 394.25,
+      "speaker": "Ray Dalio",
+      "text": "Throughout history and certainly today, technology is both an economic battle and also a military and geopolitical ballot."
+     },
+     {
+      "t0": 394.95,
+      "t1": 396.45,
+      "speaker": "Ray Dalio",
+      "text": "So we have that."
+     },
+     {
+      "t0": 396.47,
+      "t1": 400.17,
+      "speaker": "Ray Dalio",
+      "text": "In other words you have to be a winner of that technology war."
+     },
+     {
+      "t0": 400.55,
+      "t1": 402.61,
+      "speaker": "Ray Dalio",
+      "text": "And there's two different approaches to this."
+     },
+     {
+      "t0": 403.35,
+      "t1": 418.11,
+      "speaker": "Ray Dalio",
+      "text": "The Chinese are picking certain things like robotics and they're just a little bit behind in the development of the frontier models."
+     },
+     {
+      "t0": 418.37,
+      "t1": 419.2,
+      "speaker": "Haslinda Amin",
+      "text": "Catching up fast though."
+     },
+     {
+      "t0": 419.15,
+      "t1": 423.25,
+      "speaker": "Ray Dalio",
+      "text": "But just six months or it depends on the particular models."
+     },
+     {
+      "t0": 423.81,
+      "t1": 429.47,
+      "speaker": "Ray Dalio",
+      "text": "And because they're largely many of them are open source and because they're very inexpensive."
+     },
+     {
+      "t0": 430.05,
+      "t1": 430.33,
+      "speaker": "Ray Dalio",
+      "text": "OK."
+     },
+     {
+      "t0": 430.33,
+      "t1": 433.63,
+      "speaker": "Ray Dalio",
+      "text": "There's much greater usage of A.I."
+     },
+     {
+      "t0": 433.63,
+      "t1": 434.57,
+      "speaker": "Ray Dalio",
+      "text": "in China."
+     },
+     {
+      "t0": 434.73,
+      "t1": 441.12,
+      "speaker": "Ray Dalio",
+      "text": "In fact in the United States now we have the issue of whether there's going to be putting a break on the development of that."
+     },
+     {
+      "t0": 441.07,
+      "t1": 451.47,
+      "speaker": "Ray Dalio",
+      "text": "So and so there's the competition that competition is to some extent or significantly restricted between those two countries But not in the rest of the world."
+     },
+     {
+      "t0": 451.47,
+      "t1": 458.36,
+      "speaker": "Ray Dalio",
+      "text": "So yes, I do think that there is an AI war in terms of the economic war And it"
+     },
+     {
+      "t0": 458.31,
+      "t1": 467.48,
+      "speaker": "Haslinda Amin",
+      "text": "does involve the rest of the world because the US it does involve the rest of the world It's not confined to the two because the US is now saying choose either the US or China"
+     },
+     {
+      "t0": 467.43,
+      "t1": 468.32,
+      "speaker": "Ray Dalio",
+      "text": "I know, but"
+     },
+     {
+      "t0": 468.27,
+      "t1": 473.97,
+      "speaker": "Ray Dalio",
+      "text": "most of the rest of the world is not being forced to choose those."
+     },
+     {
+      "t0": 474.49,
+      "t1": 479.47,
+      "speaker": "Ray Dalio",
+      "text": "Most of the rest of the world can pick essentially what it was."
+     },
+     {
+      "t0": 479.53,
+      "t1": 480.23,
+      "speaker": "Ray Dalio",
+      "text": "It depends."
+     },
+     {
+      "t0": 480.23,
+      "t1": 480.99,
+      "speaker": "Ray Dalio",
+      "text": "There's domains."
+     },
+     {
+      "t0": 481.31,
+      "t1": 486.09,
+      "speaker": "Ray Dalio",
+      "text": "But you're seeing the world basically break into these domains."
+     },
+     {
+      "t0": 486.35,
+      "t1": 487.63,
+      "speaker": "Ray Dalio",
+      "text": "There's the Americas."
+     },
+     {
+      "t0": 488.25,
+      "t1": 489.83,
+      "speaker": "Ray Dalio",
+      "text": "Think about the Americas."
+     },
+     {
+      "t0": 490.23,
+      "t1": 494.12,
+      "speaker": "Ray Dalio",
+      "text": "And that's becoming very much like the tribute system."
+     },
+     {
+      "t0": 494.07,
+      "t1": 524.35,
+      "speaker": "Ray Dalio",
+      "text": "other words that is the American domain and then there is more and more the Asian domain okay and with a dominant power being China and so on with the United States then receding it from those relatively different domains and and while there's world competition you have that particular dynamic working so we see the change in the political or the geopolitical orders here we are in Asia."
+     },
+     {
+      "t0": 524.49,
+      "t1": 524.95,
+      "speaker": "Ray Dalio",
+      "text": "OK."
+     },
+     {
+      "t0": 525.11,
+      "t1": 528.27,
+      "speaker": "Ray Dalio",
+      "text": "And we understand in a sense that it won't be the same."
+     },
+     {
+      "t0": 528.49,
+      "t1": 537.39,
+      "speaker": "Ray Dalio",
+      "text": "It won't be like it was where there was a belief that the United States will be a countervailing influence to China in the region."
+     },
+     {
+      "t0": 537.63,
+      "t1": 541.79,
+      "speaker": "Ray Dalio",
+      "text": "And so that dynamic means that there's going to be much more regionalization."
+     },
+     {
+      "t0": 542.13,
+      "t1": 548.53,
+      "speaker": "Ray Dalio",
+      "text": "And then there were some domains where then they will compete like in Europe or the Middle East and each will make that."
+     },
+     {
+      "t0": 548.65,
+      "t1": 551.11,
+      "speaker": "Ray Dalio",
+      "text": "But that domain in terms of."
+     },
+     {
+      "t0": 551.83,
+      "t1": 557.25,
+      "speaker": "Ray Dalio",
+      "text": "So you're going to see the Chinese be very competitive."
+     },
+     {
+      "t0": 557.29,
+      "t1": 558.15,
+      "speaker": "Haslinda Amin",
+      "text": "Who will win."
+     },
+     {
+      "t0": 558.15,
+      "t1": 562.21,
+      "speaker": "Haslinda Amin",
+      "text": "Ray you say it is a tech war that has to be a winner."
+     },
+     {
+      "t0": 562.71,
+      "t1": 563.85,
+      "speaker": "Haslinda Amin",
+      "text": "Who will be the winner."
+     },
+     {
+      "t0": 564.77,
+      "t1": 566.21,
+      "speaker": "Ray Dalio",
+      "text": "I don't know."
+     },
+     {
+      "t0": 566.95,
+      "t1": 567.99,
+      "speaker": "Ray Dalio",
+      "text": "Has it a guess."
+     },
+     {
+      "t0": 568.87,
+      "t1": 569.63,
+      "speaker": "Ray Dalio",
+      "text": "I don't."
+     },
+     {
+      "t0": 569.71,
+      "t1": 572.75,
+      "speaker": "Ray Dalio",
+      "text": "I don't don't know who will be the winner."
+     },
+     {
+      "t0": 573.11,
+      "t1": 581.91,
+      "speaker": "Ray Dalio",
+      "text": "I think that what I'm saying is the most important thing is how we are with ourselves internally."
+     },
+     {
+      "t0": 582.53,
+      "t1": 589.09,
+      "speaker": "Ray Dalio",
+      "text": "So, for example, in the Western democracies, the real question is do we work well together?"
+     },
+     {
+      "t0": 591.33,
+      "t1": 600.03,
+      "speaker": "Ray Dalio",
+      "text": "Not only in terms of the rich and the poor, and the left and the right and education, in other words, to be the best."
+     },
+     {
+      "t0": 600.15,
+      "t1": 605.23,
+      "speaker": "Ray Dalio",
+      "text": "The United States has a great capacity of innovation and being cutting edge."
+     },
+     {
+      "t0": 605.79,
+      "t1": 617.1,
+      "speaker": "Ray Dalio",
+      "text": "And in China, there is large numbers of highly educated people that together will be very, very innovative and very controlled."
+     },
+     {
+      "t0": 617.05,
+      "t1": 624.29,
+      "speaker": "Ray Dalio",
+      "text": "Internally, I would venture a guess that there is less political risk in terms of disruption of those things."
+     },
+     {
+      "t0": 624.55,
+      "t1": 627.21,
+      "speaker": "Ray Dalio",
+      "text": "These things represent then the competition."
+     },
+     {
+      "t0": 627.59,
+      "t1": 630.03,
+      "speaker": "Ray Dalio",
+      "text": "I can't tell you how that's going to work."
+     },
+     {
+      "t0": 630.21,
+      "t1": 640.48,
+      "speaker": "Ray Dalio",
+      "text": "To some extent, because the Chinese have done such a good job of combining AI, it doesn't have to be the most advanced AI."
+     },
+     {
+      "t0": 640.43,
+      "t1": 651.31,
+      "speaker": "Ray Dalio",
+      "text": "AI being used less advanced in manufacturing is a tremendous advantage in terms of actually embedding it into manufacturing having products."
+     },
+     {
+      "t0": 651.51,
+      "t1": 654.65,
+      "speaker": "Ray Dalio",
+      "text": "That's why Chinese exports all over the world are expanding."
+     },
+     {
+      "t0": 654.93,
+      "t1": 658.15,
+      "speaker": "Ray Dalio",
+      "text": "So I can't tell you how that's going to play out."
+     },
+     {
+      "t0": 658.51,
+      "t1": 662.79,
+      "speaker": "Ray Dalio",
+      "text": "But I do know there's one thing is whether that can be done peacefully."
+     },
+     {
+      "t0": 663.15,
+      "t1": 663.59,
+      "speaker": "Ray Dalio",
+      "text": "OK."
+     },
+     {
+      "t0": 663.83,
+      "t1": 666.58,
+      "speaker": "Ray Dalio",
+      "text": "And whether that can be done mutually productively."
+     },
+     {
+      "t0": 666.53,
+      "t1": 669.59,
+      "speaker": "Haslinda Amin",
+      "text": "I just want to jump in before we wrap it up."
+     },
+     {
+      "t0": 669.59,
+      "t1": 677.85,
+      "speaker": "Haslinda Amin",
+      "text": "I mean what is the one thing investors have to think about as they digest what's happening in the world today and decide where to deploy the capital."
+     },
+     {
+      "t0": 677.85,
+      "t1": 678.19,
+      "speaker": "Ray Dalio",
+      "text": "OK."
+     },
+     {
+      "t0": 680.11,
+      "t1": 681.97,
+      "speaker": "Ray Dalio",
+      "text": "The risk concentration."
+     },
+     {
+      "t0": 683.37,
+      "t1": 684.07,
+      "speaker": "Ray Dalio",
+      "text": "OK."
+     },
+     {
+      "t0": 684.35,
+      "t1": 696.01,
+      "speaker": "Ray Dalio",
+      "text": "The risk of being too concentrated in one particular asset particularly that which is very exciting such as AI."
+     },
+     {
+      "t0": 696.09,
+      "t1": 696.65,
+      "speaker": "Ray Dalio",
+      "text": "OK."
+     },
+     {
+      "t0": 696.65,
+      "t1": 697.67,
+      "speaker": "Ray Dalio",
+      "text": "That is concentration."
+     },
+     {
+      "t0": 698.35,
+      "t1": 699.75,
+      "speaker": "Ray Dalio",
+      "text": "That is the most important."
+     },
+     {
+      "t0": 700.01,
+      "t1": 701.23,
+      "speaker": "Ray Dalio",
+      "text": "But you also have."
+     },
+     {
+      "t0": 701.59,
+      "t1": 702.83,
+      "speaker": "Haslinda Amin",
+      "text": "We have to live it there."
+     },
+     {
+      "t0": 702.83,
+      "t1": 703.51,
+      "speaker": "Haslinda Amin",
+      "text": "Thank you."
+     },
+     {
+      "t0": 703.55,
+      "t1": 705.35,
+      "speaker": "Haslinda Amin",
+      "text": "Ray Dalley founder of Bridgewater Associates."
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-dalio-bloomberg-insight-20261006.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-dalio-bloomberg-insight-20261006-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-dalio-bloomberg-insight-20261006.json",
+    "note": "2026년 10월 6일 Bloomberg TV 'Insight with Haslinda Amin'에서 브리지워터 창업자 레이 달리오가 한 인터뷰의 뒷부분 12분(원본 14:01~25:47)이에요. 달리오가 약 9분 반, 진행자 하슬린다 아민이 약 1분 반 말해요. 0:00 '대형 헤지펀드(pod shops)의 시대는 끝났나?' → 0:44 AI로 투자 결정을 시스템화하는 게 미래 → 1:24 '두 칸짜리 아파트에서 브리지워터를 시작했다' → 2:14 버블의 신호: 500년 역사와 1920년대 → 3:16 '부(wealth)와 돈(money)은 다르다' → 4:03 '덜 투자하면 경쟁에서 지고, 아마 과잉 투자하게 된다' → 4:38 한국·대만의 AI 투자 → 5:27 소수 AI 기업에 쏠린 위험과 분산 → 6:08 미중 기술 전쟁 → 8:06 세계가 '영역(domains)'으로 나뉜다 → 9:16 '누가 이길지 모른다, 중요한 건 내부 결속' → 10:30 중국이 제조업에 AI를 심는 힘 → 11:20 투자자가 꼭 생각할 한 가지: 집중 위험(risk concentration). 스크립트는 자동 음성인식(whisper)이라 틀린 곳이 있어요: 'pot shops'는 pod shops(여러 운용팀을 거느린 대형 멀티매니저 헤지펀드), 'Milleniums'는 Millennium, 'a great equaling opportunity'는 아마 equalizing opportunity, 4:11 'bubble.'은 중복, 4:34 'keeping to the threat'는 아마 'speaking to the threat', 6:21 'geopolitical ballot'은 battle, 7:14 'putting a break on'은 putting a brake on(제동을 걸다), 7:38 'And it'은 진행자의 말이에요. 9:27 'Has it a guess'는 실제로는 진행자의 'Hazard a guess?'(짐작이라도 해 보세요)인데 달리오로 표시돼 있어요. 마지막 'Ray Dalley'는 Ray Dalio예요. 1회차는 흐름만, 2회차는 스크립트를 보면서 들어요."
+   }
+  ],
+  "task": "새로운 한 주예요! 지난주엔 버핏 이야기를 많이 들었으니, 오늘은 새 얼굴 레이 달리오(브리지워터 창업자)예요. Bloomberg TV 인터뷰의 뒷부분 12분으로, 오늘 읽을 이코노미스트 글(중국 제조업)과 주제가 이어져요. 출근길(8:30–9:00)에는 0:00–6:08(AI로 투자를 시스템화 → 버블의 신호와 1920년대 → '부와 돈은 다르다' → 한국·대만의 AI 투자 → 소수 AI 기업 쏠림)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 6:08–11:46(미중 기술 전쟁 → 세계가 '영역'으로 나뉜다 → '누가 이길지 모른다' → 제조업에 AI를 심는 중국 → 집중 위험)을 들어요. 짧은 클립이라 한 번 더 들어도 좋아요. 'there's an important difference between wealth and money', 'over-invest and compete', 'a winner of that technology war', 'the risk concentration'이 나오는 부분을 잘 들어 보세요. 바쁘면 Part 1의 3:16–4:20(부와 돈의 차이 → 버블이 터지는 이유)만 들어도 OK예요.",
+  "quiz": {
+   "q": "According to Dalio, what makes a bubble burst? a) Too many people buy new technology with cash they already have, b) People need cash, so they must sell their wealth (for example, to pay back loans or a wealth tax), c) Central banks print too much money",
+   "answer": "b) 달리오는 '부는 만들기 쉽지만 그대로 쓸 수는 없고, 쓰려면 팔아서 돈으로 바꿔야 한다'고 해요. 빚을 내서 자산을 산 사람들이 대출을 갚거나 부유세를 내려고 현금이 필요해져 자산을 팔기 시작하면 버블이 터진다는 거예요(3:16~4:30 근처)."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Ray Dalio · Bloomberg TV Insight with Haslinda Amin (Oct 6, 2026)",
+  "sentences": [
+   {
+    "text": "I started Bridgewater out of a two-bedroom apartment.",
+    "ko": "저는 침실 두 개짜리 아파트에서 브리지워터를 시작했어요.",
+    "t0": 84.83,
+    "t1": 87.65,
+    "track": 0
+   },
+   {
+    "text": "Wealth is in a sense easy to create, but you can't spend wealth.",
+    "ko": "부는 어떤 의미에선 만들기 쉽지만, 부 자체를 쓸 수는 없어요.",
+    "t0": 203.73,
+    "t1": 207.27,
+    "track": 0
+   },
+   {
+    "text": "You have to sell wealth in order to get money to spend it.",
+    "ko": "쓸 돈을 얻으려면 부를 팔아야 해요.",
+    "t0": 207.43,
+    "t1": 211.13,
+    "track": 0
+   },
+   {
+    "text": "You can't under-invest and compete, and you're probably going to over-invest and compete.",
+    "ko": "덜 투자하면서 경쟁할 순 없으니, 아마 과잉 투자하면서 경쟁하게 될 거예요.",
+    "t0": 243.33,
+    "t1": 248.31,
+    "track": 0
+   },
+   {
+    "text": "That's why Chinese exports all over the world are expanding.",
+    "ko": "그래서 중국의 수출이 전 세계로 늘어나고 있는 거예요.",
+    "t0": 651.51,
+    "t1": 654.65,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "When China makes everything",
+  "url": "https://www.economist.com/leaders/2026/12/03/when-china-makes-everything",
+  "source": "The Economist (public reprint via Hindustan Times)",
+  "section": "Leaders (Dec 3rd 2026, cover leader of the Dec 5th issue; HT reprint Dec 4th)",
+  "minutes": 5,
+  "summaryKo": "10년간 미국·유럽과 무역전쟁을 벌였는데도 중국 공장은 오히려 더 빨리 돌아가, 세계 제조업 부가가치의 약 3분의 1을 차지해요(미국 15%). 1인당 GDP는 미국의 6분의 1인데 슬리퍼부터 전기차, 휴머노이드 로봇(세계의 5분의 4)까지 모든 단계에서 경쟁하는, 전례 없는 제조 강국이에요. 이코노미스트는 이 산업력이 로봇 시대에 군사·전략적 우위로 바뀔 수 있다고 경고해요. 중국 경제를 '재균형'시키거나 서로의 약점(초크포인트)에 기대는 것만으론 부족하고, 미국과 유럽·아시아 동맹국이 힘을 합쳐 '중국보다 더 많이 만드는' 산업 역량을 갖춰야 한다는 주장이에요. 다만 트럼프식 무차별 관세나 포퓰리스트식 중상주의는 안 되고, 안보를 위한 비용은 치러야 한다고 해요.",
+  "excerpt": [
+   "You might have thought that a superpower’s fury would slow Chinese production lines a bit. Yet they whirr faster than ever. China’s share of global value-added in manufacturing has risen to about a third, and is likely to rise further. America, in second place, is far behind at 15%.",
+   "China is unlike any previous manufacturing power. When Britain and then America dominated global industry in centuries past, they were among the world’s richest economies. China’s GDP per head is just $15,000, one-sixth of America’s and about the world average."
+  ],
+  "tip": "'You might have thought that … Yet …'은 '~라고 생각했을지 모르지만, 실제로는…' 하고 예상을 뒤집는 이코노미스트의 단골 패턴이에요. 'whirr'(윙윙 돌아가다)는 공장 기계 소리를 그대로 살린 동사예요. 'far behind at 15%'처럼 at + 숫자로 수치를 붙이고, 'one-sixth of America’s'처럼 분수 + of로 비교해요. 마지막 소제목 'A steel man argument'는 상대 주장을 가장 강한 형태로 다루는 'steelman'과 '철강(steel)'을 겹친 말장난이에요."
+ },
+ "vocab": [
+  {
+   "word": "whirr",
+   "meaning": "(기계가) 윙윙 돌아가다",
+   "example": "Chinese production lines whirr faster than ever."
+  },
+  {
+   "word": "formidable",
+   "meaning": "가공할, 만만치 않은",
+   "example": "Its formidable factories pose a challenge for the rest of the world."
+  },
+  {
+   "word": "back down",
+   "meaning": "(주장·요구에서) 물러서다, 굴복하다",
+   "example": "China has shown how industrial might can make America back down."
+  },
+  {
+   "word": "chokepoint",
+   "meaning": "(공급망의) 병목, 급소",
+   "example": "China is vulnerable to chokepoints, too."
+  },
+  {
+   "word": "counterweight",
+   "meaning": "균형추, 대항 세력",
+   "example": "Providing a counterweight to China’s dominance of manufacturing is costly."
+  },
+  {
+   "word": "over-invest",
+   "meaning": "과잉 투자하다",
+   "example": "You're probably going to over-invest and compete."
+  },
+  {
+   "word": "concentration risk",
+   "meaning": "집중 위험 (한 자산에 너무 쏠린 위험)",
+   "example": "The most important risk is being too concentrated in one exciting asset, such as AI."
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: The Economist says China makes almost everything, from flip-flops to electric cars. Look around your home or your hospital lab. What things are made in China, and what would happen if you could not buy them for a few months?",
+  "question": "Which one product would be the hardest to replace for your family or your lab?",
+  "hint": "이런 표현을 써 보세요: Many of the things in my ... are made in China, such as ... / If we couldn't buy ..., we would ... / The hardest thing to replace would be ... because ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Dalio says the one thing investors must think about is concentration risk — being too concentrated in one exciting asset, such as AI. Is your money, or your time, too concentrated in one thing? How could you diversify a little?",
+  "phrases": [
+   "I think I'm too concentrated in ...",
+   "The risk is that ...",
+   "To diversify a little, I could ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. Most of my money is in US stocks. That is a risk. I will add some bonds.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "pages": 6,
+  "note": "ch.15 Deedee — 쉬는 시간마다 30층에서 뛰어 내려가도 늘 좋은 초록 공은 다 나가고 없는 디디, 과연 어떤 꾀를 낼까요? 읽기 전에 직접 맞혀 봐요. 책에서 15장(Deedee)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.15를 해요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
