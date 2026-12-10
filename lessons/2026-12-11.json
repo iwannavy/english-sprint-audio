@@ -1,0 +1,639 @@
+{
+ "date": "2026-12-11",
+ "theme": "Wonder and lifelong learning · 로먼 우주망원경의 첫 사진, 그리고 멍거의 '학습 기계'",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Charlie Munger's USC Law commencement address: advice for a good life (14 min)",
+    "show": "USC Gould School of Law · Commencement address (May 13, 2007)",
+    "url": "https://www.youtube.com/watch?v=lqqRzNC3QyU",
+    "minutes": 14,
+    "episodeUrl": "https://www.youtube.com/watch?v=lqqRzNC3QyU",
+    "transcript": [
+     {
+      "t0": 1.98,
+      "t1": 6.82,
+      "speaker": "Charlie Munger",
+      "text": "Well, no doubt many of you are wondering why the speaker is so old."
+     },
+     {
+      "t0": 9.18,
+      "t1": 11.42,
+      "speaker": "Charlie Munger",
+      "text": "Well, the answer is obvious he hasn't died yet."
+     },
+     {
+      "t0": 15.22,
+      "t1": 16.8,
+      "speaker": "Charlie Munger",
+      "text": "And why was the speaker chosen?"
+     },
+     {
+      "t0": 17.56,
+      "t1": 18.9,
+      "speaker": "Charlie Munger",
+      "text": "Well, I don't know that either."
+     },
+     {
+      "t0": 19.26,
+      "t1": 22.76,
+      "speaker": "Charlie Munger",
+      "text": "I like to think that the development department had nothing to do with it."
+     },
+     {
+      "t0": 25.99,
+      "t1": 47.67,
+      "speaker": "Charlie Munger",
+      "text": "Whatever the reason, I think it's very fitting that I'm sitting here because I see one crowd of faces in the rear not wearing robes, and I know from having educated an army of descendants who really deserves a lot of the honors that are being given to the people up here in front."
+     },
+     {
+      "t0": 48.57,
+      "t1": 62.35,
+      "speaker": "Charlie Munger",
+      "text": "The sacrifice and the wisdom and the value transfer that comes from one generation to the next can never be underrated, and that gave me enormous pleasure as I look at this sea of Asian faces to my left."
+     },
+     {
+      "t0": 62.97,
+      "t1": 65.59,
+      "speaker": "Charlie Munger",
+      "text": "All my life I've admired Confucius."
+     },
+     {
+      "t0": 66.69,
+      "t1": 78.87,
+      "speaker": "Charlie Munger",
+      "text": "I like the idea of filial piety, the idea that there are values that are talked and duties that come naturally and that all that should be passed on to the next generation."
+     },
+     {
+      "t0": 79.89,
+      "t1": 88.71,
+      "speaker": "Charlie Munger",
+      "text": "And you people who don't think there's anything in this idea, please note how fast these Asian faces are rising in American life."
+     },
+     {
+      "t0": 89.23,
+      "t1": 91.19,
+      "speaker": "Charlie Munger",
+      "text": "I think they have something."
+     },
+     {
+      "t0": 92.85,
+      "t1": 111.9,
+      "speaker": "Charlie Munger",
+      "text": "All right, I scratched out a few notes, and I'm going to try and just give an account of some ideas and attitudes that have worked well for me."
+     },
+     {
+      "t0": 112.58,
+      "t1": 123.22,
+      "speaker": "Charlie Munger",
+      "text": "I don't claim that they're perfect for everybody, although I think many of them are pretty close to universal values, and many of them are can't fail ideas."
+     },
+     {
+      "t0": 124.48,
+      "t1": 128.07,
+      "speaker": "Charlie Munger",
+      "text": "What are the core ideas that have helped"
+     },
+     {
+      "t0": 128.02,
+      "t1": 128.49,
+      "speaker": "Charlie Munger",
+      "text": "me?"
+     },
+     {
+      "t0": 128.44,
+      "t1": 133.83,
+      "speaker": "Charlie Munger",
+      "text": "Well luckily I got at a very early age the idea that"
+     },
+     {
+      "t0": 133.78,
+      "t1": 139.56,
+      "speaker": "Charlie Munger",
+      "text": "the safest way to try and get what you want is to try and deserve what you want."
+     },
+     {
+      "t0": 139.98,
+      "t1": 143.34,
+      "speaker": "Charlie Munger",
+      "text": "It's such a simple idea that's the golden rule so to speak."
+     },
+     {
+      "t0": 143.48,
+      "t1": 147.7,
+      "speaker": "Charlie Munger",
+      "text": "You want to deliver to the world what you would buy if you were on the other end."
+     },
+     {
+      "t0": 148.08,
+      "t1": 156.48,
+      "speaker": "Charlie Munger",
+      "text": "There is no ethos in my opinion that is better for any lawyer or any other person to have."
+     },
+     {
+      "t0": 156.86,
+      "t1": 172.36,
+      "speaker": "Charlie Munger",
+      "text": "By and large the people who've had this ethos win in life, and they don't win just money, just honors and emoluments, they win the respect, the deserved trust of the people they deal with."
+     },
+     {
+      "t0": 172.86,
+      "t1": 179.43,
+      "speaker": "Charlie Munger",
+      "text": "And there is huge pleasure in life to be obtained from getting deserved trust."
+     },
+     {
+      "t0": 179.38,
+      "t1": 268.37,
+      "speaker": "Charlie Munger",
+      "text": "and so and the way to get it is to deliver what you'd want to buy if the circumstances were reversed occasionally is find a perfect rogue of a person who dies rich and with and widely known but mostly these people are fully understood by the surrounding civilization and when the cathedral is full of people at the funeral ceremony most of them are there to celebrate the fact that the person is dead and that reminds me of the story of the time when one of these people died and the minister said it's now time for someone to say something nice about the deceased and nobody came forward and nobody came forward and nobody came forward and finally one man came up and he said well his brother was worse that is not where you want to go that's not the kind of funeral you want to have you'll leave entirely the wrong example a second idea that I got very early was that there's no love that's so right as admiration-based love,"
+     },
+     {
+      "t0": 268.77,
+      "t1": 273.19,
+      "speaker": "Charlie Munger",
+      "text": "and that love should include the instructive dead."
+     },
+     {
+      "t0": 273.73,
+      "t1": 283.63,
+      "speaker": "Charlie Munger",
+      "text": "Somehow I got that idea, and I've lived with it all my life, and it's been very, very useful to me."
+     },
+     {
+      "t0": 283.83,
+      "t1": 292.59,
+      "speaker": "Charlie Munger",
+      "text": "A love like that celebrated by Somerset Maughan in his book of human bondage, that's a sick kind of love."
+     },
+     {
+      "t0": 292.77,
+      "t1": 293.64,
+      "speaker": "Charlie Munger",
+      "text": "It's a disease."
+     },
+     {
+      "t0": 293.59,
+      "t1": 304.25,
+      "speaker": "Charlie Munger",
+      "text": "And if you find yourself in a disease like that, my advice to you is turn around and fix it, eliminate it."
+     },
+     {
+      "t0": 305.03,
+      "t1": 316.39,
+      "speaker": "Charlie Munger",
+      "text": "Another idea that I got, and this may remind you of contagious too, is that wisdom acquisition was a moral duty."
+     },
+     {
+      "t0": 316.55,
+      "t1": 321.05,
+      "speaker": "Charlie Munger",
+      "text": "It's not something you do just to advance in life."
+     },
+     {
+      "t0": 321.55,
+      "t1": 330.27,
+      "speaker": "Charlie Munger",
+      "text": "Wisdom acquisition is a moral duty and there's a corollary to that proposition which is very important."
+     },
+     {
+      "t0": 330.87,
+      "t1": 339.79,
+      "speaker": "Charlie Munger",
+      "text": "It means that you're hooked for lifetime learning and without lifetime learning you people are not going to do very well."
+     },
+     {
+      "t0": 340.19,
+      "t1": 344.29,
+      "speaker": "Charlie Munger",
+      "text": "You are not going to get very far in life based on what you already know."
+     },
+     {
+      "t0": 344.95,
+      "t1": 350.15,
+      "speaker": "Charlie Munger",
+      "text": "You're going to advance in life by what you're going to learn after you leave here."
+     },
+     {
+      "t0": 350.49,
+      "t1": 357.47,
+      "speaker": "Charlie Munger",
+      "text": "If you take Berkshire Hathaway, which is certainly one of the best regarded corporations in the world."
+     },
+     {
+      "t0": 357.49,
+      "t1": 362.73,
+      "speaker": "Charlie Munger",
+      "text": "And it may have the best long-term investment record in the entire history of civilization."
+     },
+     {
+      "t0": 365.18,
+      "t1": 386.83,
+      "speaker": "Charlie Munger",
+      "text": "The skill that got Berkshire through one decade would not have sufficed to get it through the next decade with the achievements made without Warren Buffett of it being a learning machine, continuous learning machine, the record would have been absolutely impossible."
+     },
+     {
+      "t0": 387.13,
+      "t1": 390.25,
+      "speaker": "Charlie Munger",
+      "text": "The same is true at lower walks of life."
+     },
+     {
+      "t0": 390.87,
+      "t1": 398.39,
+      "speaker": "Charlie Munger",
+      "text": "I constantly see people rise in life who were not the smartest, sometimes not even the most diligent."
+     },
+     {
+      "t0": 398.97,
+      "t1": 402.19,
+      "speaker": "Charlie Munger",
+      "text": "But they are learning machines."
+     },
+     {
+      "t0": 402.61,
+      "t1": 407.2,
+      "speaker": "Charlie Munger",
+      "text": "They go to bed every night a little wiser than they were when they got up."
+     },
+     {
+      "t0": 407.15,
+      "t1": 415.43,
+      "speaker": "Charlie Munger",
+      "text": "And boy, does that habit help particularly when you have a long run ahead of you."
+     },
+     {
+      "t0": 420.53,
+      "t1": 466.23,
+      "speaker": "Charlie Munger",
+      "text": "Alfred North Whitehead said at one time that the rapid advance of civilization came only when man invented the method of invention, and of course he was referring to the huge growth and GB GDP per capita and all the other good things that we can now take for granted which happened just started a few hundred years ago and when before that all was stasis and so if civilization can progress only when an events the method of invention you can progress only when you learn the method of learning."
+     },
+     {
+      "t0": 466.95,
+      "t1": 468.27,
+      "speaker": "Charlie Munger",
+      "text": "I was very lucky."
+     },
+     {
+      "t0": 468.91,
+      "t1": 473.23,
+      "speaker": "Charlie Munger",
+      "text": "I came to law school, having learned the method of learning."
+     },
+     {
+      "t0": 475.23,
+      "t1": 483.79,
+      "speaker": "Charlie Munger",
+      "text": "And nothing has served me better in my long life than continuous learning."
+     },
+     {
+      "t0": 484.43,
+      "t1": 495.79,
+      "speaker": "Charlie Munger",
+      "text": "And if you take Warren Buffett, if you watched him with a time clock, I would say half of all the time that he spends is just sitting on his ass and reading."
+     },
+     {
+      "t0": 496.89,
+      "t1": 508.79,
+      "speaker": "Charlie Munger",
+      "text": "And a big chunk of the rest of the time is spent talking one-on-one, either on the telephone or personally, with highly gifted people whom he trusts and who trust him."
+     },
+     {
+      "t0": 508.97,
+      "t1": 514.86,
+      "speaker": "Charlie Munger",
+      "text": "In other words, it looks quite academic, all this worldly success."
+     },
+     {
+      "t0": 516.4,
+      "t1": 518.75,
+      "speaker": "Charlie Munger",
+      "text": "Academia has many wonderful values in it."
+     },
+     {
+      "t0": 518.7,
+      "t1": 523.4,
+      "speaker": "Charlie Munger",
+      "text": "I came across such a value not too long ago."
+     },
+     {
+      "t0": 524.18,
+      "t1": 526.28,
+      "speaker": "Charlie Munger",
+      "text": "That was several years ago."
+     },
+     {
+      "t0": 526.96,
+      "t1": 533.26,
+      "speaker": "Charlie Munger",
+      "text": "My capacity as a hospital board chairman, I was dealing with a medical school academic."
+     },
+     {
+      "t0": 534.36,
+      "t1": 553.62,
+      "speaker": "Charlie Munger",
+      "text": "And this man, over years of hard work, it made himself know more about bone tumor pathology than almost anybody else in the world, and he wanted to pass this knowledge on to the rest of us and particularly the people that treat cancer, bone cancer."
+     },
+     {
+      "t0": 554.94,
+      "t1": 556.34,
+      "speaker": "Charlie Munger",
+      "text": "And how was he going to do it?"
+     },
+     {
+      "t0": 556.34,
+      "t1": 561.66,
+      "speaker": "Charlie Munger",
+      "text": "Well he decided to write a textbook that would be very useful to other people."
+     },
+     {
+      "t0": 561.66,
+      "t1": 569.23,
+      "speaker": "Charlie Munger",
+      "text": "Now I don't think a textbook like this sells 2,000 copies, but those 2,000 copies are in all the major cancer centers of the world."
+     },
+     {
+      "t0": 569.18,
+      "t1": 579.56,
+      "speaker": "Charlie Munger",
+      "text": "He took a year of sabbatical and he sat down at his computer and he had all the slides because he saved them and organized them and filed them."
+     },
+     {
+      "t0": 580.08,
+      "t1": 592.52,
+      "speaker": "Charlie Munger",
+      "text": "He worked 17 hours a day, 7 days a week for a year that was his sabbatical and at the end of the year he had one of the great bone tumor pathology textbooks of the world."
+     },
+     {
+      "t0": 593.54,
+      "t1": 598.71,
+      "speaker": "Charlie Munger",
+      "text": "When you're around values like that, you want to pick up as much as you can."
+     },
+     {
+      "t0": 598.66,
+      "t1": 610.31,
+      "speaker": "Charlie Munger",
+      "text": "The other, another idea that was hugely useful to me"
+     },
+     {
+      "t0": 610.26,
+      "t1": 631.6,
+      "speaker": "Charlie Munger",
+      "text": "was that I listened in law school when some wag said a legal mind is a mind that when two things are all twisted up together and interacting it's feasible to think responsibly about one thing and not the other."
+     },
+     {
+      "t0": 632.38,
+      "t1": 659.5,
+      "speaker": "Charlie Munger",
+      "text": "Well I could see from that one sentence that that was perfectly ridiculous and it pushed me further into my natural drift which was into learning all the big ideas and all the big disciplines so I wouldn't be a perfect damn fool who was trying to think about one aspect of something that couldn't be removed from the totality of the situation in a constructive It's fashion."
+     },
+     {
+      "t0": 661.31,
+      "t1": 678.27,
+      "speaker": "Charlie Munger",
+      "text": "And what I noted, since the really big ideas carry 95% of the freight, that it wasn't at all hard for me to pick up all the big ideas in all the disciplines and make them a standard part of my mental routines."
+     },
+     {
+      "t0": 679.21,
+      "t1": 681.37,
+      "speaker": "Charlie Munger",
+      "text": "Once you have the ideas, of course, they're no good."
+     },
+     {
+      "t0": 681.37,
+      "t1": 684.23,
+      "speaker": "Charlie Munger",
+      "text": "If you don't practice, if you don't practice, you lose it."
+     },
+     {
+      "t0": 684.83,
+      "t1": 690.55,
+      "speaker": "Charlie Munger",
+      "text": "So I went through life constantly practicing this mullet disciplinary approach."
+     },
+     {
+      "t0": 691.07,
+      "t1": 693.31,
+      "speaker": "Charlie Munger",
+      "text": "Well I can't tell you what that's done for me."
+     },
+     {
+      "t0": 693.99,
+      "t1": 702.55,
+      "speaker": "Charlie Munger",
+      "text": "It's made life more fun, it's made me more constructive, it's made me more helpful to others, it's made me enormously rich."
+     },
+     {
+      "t0": 703.03,
+      "t1": 706.31,
+      "speaker": "Charlie Munger",
+      "text": "You name it, that attitude really helps."
+     },
+     {
+      "t0": 707.07,
+      "t1": 751.01,
+      "speaker": "Charlie Munger",
+      "text": "Now there are dangers in it because it works so well that if you do it you will frequently find you're sitting in the presence of some other expert maybe even an expert that's superior to you supervising you and you will know more than he does about his own specialty a lot more you'll see the correct answer when he's missed that is a very dangerous position to be in you can cause enormous offense by helpfully being right in a way that causes somebody else to lose face and I never found a perfect way to to solve that problem."
+     },
+     {
+      "t0": 751.33,
+      "t1": 765.68,
+      "speaker": "Charlie Munger",
+      "text": "I was a great poker player when I was young but I wasn't a good enough poker player so the people failed a sense that I thought I knew more than they did about their subjects and it gave a lot of offense."
+     },
+     {
+      "t0": 766.5,
+      "t1": 771.24,
+      "speaker": "Charlie Munger",
+      "text": "Now I'm just regarded as eccentric but there was a difficult period to go through."
+     },
+     {
+      "t0": 773.32,
+      "t1": 780.0,
+      "speaker": "Charlie Munger",
+      "text": "And my advice to you is to learn sometimes to keep your light under a bushel."
+     },
+     {
+      "t0": 780.8,
+      "t1": 790.2,
+      "speaker": "Charlie Munger",
+      "text": "One of my colleagues, also a number one, is class in law school, a great success in life, clerk for the Supreme Court, et cetera."
+     },
+     {
+      "t0": 791.06,
+      "t1": 794.62,
+      "speaker": "Charlie Munger",
+      "text": "But he knew a lot, and he tended to show it as a very young lawyer."
+     },
+     {
+      "t0": 794.68,
+      "t1": 811.98,
+      "speaker": "Charlie Munger",
+      "text": "And one day, the senior partner he was working under called him in and said, listen Chuck, I want to explain something to you, your duty under any circumstances is to behave in such a way that the client thinks he's the smartest person in the world."
+     },
+     {
+      "t0": 813.02,
+      "t1": 817.06,
+      "speaker": "Charlie Munger",
+      "text": "You've got any little energy or insight available after that."
+     },
+     {
+      "t0": 817.54,
+      "t1": 821.76,
+      "speaker": "Charlie Munger",
+      "text": "Use it to make your senior partner look like the smartest person in the world."
+     },
+     {
+      "t0": 822.48,
+      "t1": 827.94,
+      "speaker": "Charlie Munger",
+      "text": "And only after you've satisfied those two obligations, do you want your light to shine at all?"
+     },
+     {
+      "t0": 828.74,
+      "t1": 832.92,
+      "speaker": "Charlie Munger",
+      "text": "Well, that may have been very good advice for rising in a large firm."
+     },
+     {
+      "t0": 834.99,
+      "t1": 836.7,
+      "speaker": "Charlie Munger",
+      "text": "It wasn't what I did."
+     },
+     {
+      "t0": 836.65,
+      "t1": 839.99,
+      "speaker": "Charlie Munger",
+      "text": "But I always obeyed the drift of my nature and I was..."
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-munger-usc-2007.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-munger-usc-2007-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-munger-usc-2007.json",
+    "note": "2007년 5월 13일, 찰리 멍거(당시 83세)가 USC 로스쿨 졸업식에서 한 유명한 연설(전체 약 35분)의 처음 14분이에요. 진행자 없이 멍거 혼자 천천히 말해요. 0:00 '연사가 왜 이렇게 늙었냐고요? 아직 안 죽어서요' → 1:03 공자와 효(filial piety) → 1:33 '나에게 효과가 있었던 생각과 태도' → 2:13 원하는 걸 얻는 가장 안전한 길은 그걸 받을 자격을 갖추는 것 → 2:53 deserved trust의 기쁨 → 3:00 장례식 농담('그의 형은 더 나빴죠') → 4:20 존경에 바탕을 둔 사랑, 'the instructive dead' → 5:05 지혜를 얻는 건 도덕적 의무 → 5:40 '이미 아는 것만으로는 멀리 못 간다' → 5:50 버크셔와 '학습 기계' 버핏 → 6:42 '매일 밤 아침보다 조금 더 현명해져서 잠자리에 든다' → 7:00 화이트헤드: 발명의 방법 → 8:04 버핏은 시간의 절반을 앉아서 읽는다 → 8:47 병원 이사장 시절 만난 골종양 병리학자의 교과서 이야기 → 10:10 '법률가의 사고'를 비꼰 농담 → 11:01 큰 아이디어가 짐의 95%를 나른다, 여러 학문의 접근법 → 11:47 '부자가 됐다' → 11:52 남보다 옳을 때의 위험 → 12:53 'keep your light under a bushel' → 13:14 고객을 세상에서 제일 똑똑한 사람처럼 느끼게 하라 → 14:00에서 끝. 스크립트는 자동 음성인식(whisper)이라 틀린 곳이 있어요. 'contagious'는 Confucius(공자), 'values that are talked'는 taught, 'Somerset Maughan … of human bondage'는 서머싯 몸의 소설 Of Human Bondage, 'GB GDP'는 GDP, 'when an events'는 when man invents, 'mullet disciplinary'는 multidisciplinary, 'failed a sense'는 felt, 'a number one, is class'는 number one in his class로 보여요. 2:53–4:28 부분은 문장 부호 없이 한 줄로 붙어 있어요. 화자는 멍거 한 명뿐이에요. 1회차는 흐름만, 2회차는 스크립트를 보면서 들어요."
+   }
+  ],
+  "task": "금요일이에요! 이번 주는 달리오 → 크레이머 → 애크먼 → 버핏이었으니, 오늘은 처음으로 찰리 멍거예요. 2007년 USC 로스쿨 졸업식 연설의 처음 14분이에요. 진행자 없이 멍거 혼자, 천천히 또박또박 말해서 듣기 좋아요. 8:47쯤에는 골종양 병리학자가 1년 동안 교과서를 쓴 이야기도 나와요 — 병리과 선생님이라면 반가울 거예요. 출근길(8:30–9:00)에는 0:00–7:00(늙은 연사 농담 → 공자와 효 → '원하는 걸 받을 자격을 갖춰라' → deserved trust → 장례식 농담 → 지혜는 도덕적 의무 → 학습 기계)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 7:00–14:00(발명의 방법 → 버핏은 절반을 읽는 데 쓴다 → 골종양 병리 교과서 → 큰 아이디어와 여러 학문 → 옳아서 생기는 위험 → keep your light under a bushel)을 들어요. 짧으니 한 번 더 들어도 좋아요. 'the safest way to try and get what you want is to try and deserve what you want', 'wisdom acquisition is a moral duty', 'learning machines', 'a little wiser than they were when they got up'이 나오는 부분을 잘 들어 보세요. 바쁘면 Part 1의 2:13–2:59(원하는 걸 얻는 가장 안전한 길)와 5:40–6:55(학습 기계)만 들어도 OK예요.",
+  "quiz": {
+   "q": "According to Munger, what is the safest way to get what you want? a) Work longer hours than everyone else, b) Try to deserve what you want, c) Make friends with powerful people",
+   "answer": "b) 멍거는 'the safest way to try and get what you want is to try and deserve what you want'라고 해요(2:13 근처). 상대 입장이라면 사고 싶을 것을 세상에 내놓으라는, 일종의 황금률이에요. 그렇게 살면 돈과 명예만이 아니라 함께 일하는 사람들의 정당한 신뢰(deserved trust)를 얻고, 거기서 큰 기쁨이 온다고 말해요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Charlie Munger · USC Law commencement address (May 13, 2007)",
+  "sentences": [
+   {
+    "text": "And there is huge pleasure in life to be obtained from getting deserved trust.",
+    "ko": "그리고 정당하게 얻은 신뢰를 받는 데서 오는 인생의 큰 기쁨이 있어요.",
+    "t0": 172.86,
+    "t1": 179.43,
+    "track": 0
+   },
+   {
+    "text": "You are not going to get very far in life based on what you already know.",
+    "ko": "이미 아는 것만으로는 인생에서 그리 멀리 가지 못할 거예요.",
+    "t0": 340.19,
+    "t1": 344.29,
+    "track": 0
+   },
+   {
+    "text": "They go to bed every night a little wiser than they were when they got up.",
+    "ko": "그들은 매일 밤, 아침에 일어났을 때보다 조금 더 현명해져서 잠자리에 들어요.",
+    "t0": 402.61,
+    "t1": 407.2,
+    "track": 0
+   },
+   {
+    "text": "And nothing has served me better in my long life than continuous learning.",
+    "ko": "그리고 제 긴 인생에서 평생 배우는 것만큼 저에게 도움이 된 건 없어요.",
+    "t0": 475.23,
+    "t1": 483.79,
+    "track": 0
+   },
+   {
+    "text": "When you're around values like that, you want to pick up as much as you can.",
+    "ko": "그런 가치관을 가진 사람 곁에 있으면, 할 수 있는 만큼 배우고 싶어져요.",
+    "t0": 593.54,
+    "t1": 598.71,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "NASA’s new pictures are as important as they are beautiful",
+  "url": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
+  "source": "The Economist (public reprint via Hindustan Times)",
+  "section": "Science & technology (Dec 9th 2026; HT reprint Dec 10th)",
+  "minutes": 3,
+  "summaryKo": "8월에 발사돼 지구에서 약 150만 km 떨어진 곳에 자리 잡은 낸시 그레이스 로먼 우주망원경은, 우주의 선명함과 하늘의 넓은 영역을 한꺼번에 자세히 찍는 능력을 함께 갖춘 첫 대형 망원경이에요. 5년 동안 세 번의 심우주 관측으로 20페타바이트(모든 언어판 위키백과의 10배 이상)의 데이터를 만들 예정이에요. 그 안에서 천 개가 넘는 새 행성(중력 렌즈 효과로 찾고, 홀로 떠도는 'rogue' 행성 포함), 수만 개의 초신성, 5억 개가 넘는 은하를 찾아 우주 팽창 속도와 거대 구조를 연구하게 돼요. 그런데 12월 7일 NASA 국장 재러드 아이작먼이 미국지구물리학회에서 첫 사진(가장 큰 건 100억 화소)을 공개했을 때 주인공은 데이터가 아니라 아름다움이었어요. 화면에 다 담을 수 없어 천천히 확대·축소하는 영상으로 보여 줬죠. 기사는 같은 데이터가 우리를 놀라게 하고, 또 설명해 줄 것이라며 '이보다 멋진 일은 별로 없다'고 끝맺어요.",
+  "excerpt": [
+   "Its wide field of view and immensely powerful camera mean that the three surveys of deep space it will undertake over the next five years should produce 20 petabytes of data.",
+   "There should be more than a thousand new planets and the signs of tens of thousands of supernovae sitting in that data waiting for scientists to sift them out."
+  ],
+  "tip": "첫 문장은 주어가 길어요: 'Its wide field of view and immensely powerful camera'가 주어, 'mean'이 동사, that절 안에서는 'the three surveys … will undertake over the next five years'가 주어 덩어리이고 진짜 동사는 'should produce'예요. 'should'는 여기서 '~해야 한다'가 아니라 '~할 것으로 예상된다'는 뜻이에요. 'sift them out'은 체로 걸러 내듯 '골라내다'로, 방대한 데이터 속에서 신호를 찾는다는 느낌이에요(검사실 데이터에서 이상값을 골라내는 것과 비슷하죠). 마지막 'There is little more wonderful than that.'은 'little + 비교급' = '그보다 더 ~한 것은 거의 없다'는 최상급 같은 표현이에요."
+ },
+ "vocab": [
+  {
+   "word": "sift (something) out",
+   "meaning": "(많은 것 속에서) 골라내다, 걸러 내다",
+   "example": "Signs of supernovae are sitting in the data, waiting for scientists to sift them out."
+  },
+  {
+   "word": "corpus",
+   "meaning": "(자료·데이터의) 집적, 말뭉치",
+   "example": "This vast corpus of data will be one of the great astronomical resources of the coming decade."
+  },
+  {
+   "word": "rogue",
+   "meaning": "무리에서 벗어난, 떠돌이의; 악당",
+   "example": "Rogue planets wander through space alone."
+  },
+  {
+   "word": "sublime",
+   "meaning": "숭고한, 압도적으로 아름다운",
+   "example": "There is a particular version of the sublime which combines monumental scale and extraordinary detail."
+  },
+  {
+   "word": "deserve",
+   "meaning": "~을 받을 자격이 있다",
+   "example": "The safest way to get what you want is to deserve what you want."
+  },
+  {
+   "word": "corollary",
+   "meaning": "(어떤 명제에서) 자연스럽게 따라 나오는 결과",
+   "example": "There's a corollary to that proposition which is very important."
+  },
+  {
+   "word": "keep your light under a bushel",
+   "meaning": "재능을 드러내지 않다, 겸손하게 감추다",
+   "example": "Learn sometimes to keep your light under a bushel."
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: Munger admired a pathologist who spent a year writing a textbook on bone tumour pathology to pass his knowledge on. What knowledge from your work in the lab would you like to pass on to others, and how would you do it?",
+  "question": "What is one thing you know well that you could teach someone else?",
+  "hint": "이런 표현을 써 보세요: In my lab, I have learned that ... / I would like to pass on ... to ... / The best way to share it would be ... / It would help people who ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Munger says successful people are 'learning machines' who go to bed every night a little wiser than when they got up. What did you learn this week, in English or in anything else?",
+  "phrases": [
+   "This week I learned that ...",
+   "One thing that surprised me was ...",
+   "Next week I want to learn more about ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. This week I learned a new word. It was 'sift out'. I want to use it at work.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "pages": 1,
+  "note": "ch.19 Miss Zarves — 딱 세 문장짜리 장이에요. 웨이사이드 학교는 30층짜리 건물인데 19층(story)은 없어요. story의 두 뜻(이야기 / 층)으로 만든 농담이니, 금요일엔 가볍게 즐겨요. 책에서 19장(Miss Zarves)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.19를 해요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
