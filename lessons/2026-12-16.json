@@ -1,0 +1,929 @@
+{
+ "date": "2026-12-16",
+ "theme": "Unmasked · 숨을 곳은 없다 — 온라인 익명성의 끝, 그리고 드러켄밀러의 '방아쇠 당기기'",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Stan Druckenmiller: Invest, then investigate (14 min)",
+    "show": "Morgan Stanley · Hard Lessons (Feb 27, 2026)",
+    "url": "https://www.youtube.com/watch?v=z_pk4eBDaLA",
+    "minutes": 14,
+    "episodeUrl": "https://www.youtube.com/watch?v=z_pk4eBDaLA",
+    "speakerFocus": "Stan Druckenmiller",
+    "transcript": [
+     {
+      "t0": 0,
+      "t1": 2.07,
+      "speaker": "Stan Druckenmiller",
+      "text": "I think contrarianism is overrated."
+     },
+     {
+      "t0": 2.83,
+      "t1": 6.97,
+      "speaker": "Stan Druckenmiller",
+      "text": "I do like it when I have extreme conviction and no one else believes it."
+     },
+     {
+      "t0": 7.01,
+      "t1": 8.67,
+      "speaker": "Stan Druckenmiller",
+      "text": "It gives me even more conviction."
+     },
+     {
+      "t0": 10.73,
+      "t1": 17.67,
+      "speaker": "Stan Druckenmiller",
+      "text": "For Morgan Stanley, this is Hard Lessons, where iconic investors reveal the critical moments that have shaped who they are today."
+     },
+     {
+      "t0": 19.47,
+      "t1": 23.55,
+      "speaker": "Stan Druckenmiller",
+      "text": "Today on the show, the legendary macro investor, Stan Druckenmiller."
+     },
+     {
+      "t0": 23.83,
+      "t1": 29.89,
+      "speaker": "Stan Druckenmiller",
+      "text": "In conversation with Ileana Buzali, Morgan Stanley's global head of derivatives, distribution, and structuring."
+     },
+     {
+      "t0": 30.49,
+      "t1": 37.91,
+      "speaker": "Stan Druckenmiller",
+      "text": "Druckenmiller ran Duquesne Capital Management with roughly 30% annualized returns and no losing years from 1981 to 2010."
+     },
+     {
+      "t0": 38.49,
+      "t1": 46.45,
+      "speaker": "Stan Druckenmiller",
+      "text": "He now leads the Duquesne family office, managing his own capital, and as a philanthropist championing education, medical research, and the fight against poverty."
+     },
+     {
+      "t0": 47.55,
+      "t1": 49.93,
+      "speaker": "Iliana Bouzali",
+      "text": "Stan, thank you very much for doing this."
+     },
+     {
+      "t0": 50.01,
+      "t1": 51.15,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'm thrilled to be here."
+     },
+     {
+      "t0": 51.15,
+      "t1": 54.57,
+      "speaker": "Stan Druckenmiller",
+      "text": "I think the world of Morgan Stanley, so it's the least I can do."
+     },
+     {
+      "t0": 54.75,
+      "t1": 57.8,
+      "speaker": "Iliana Bouzali",
+      "text": "Oh, that's a privilege for us to have you here."
+     },
+     {
+      "t0": 57.75,
+      "t1": 64.29,
+      "speaker": "Iliana Bouzali",
+      "text": "I've been privy to some of your equity trades over the past year or so, where it did feel you were early."
+     },
+     {
+      "t0": 64.43,
+      "t1": 71.01,
+      "speaker": "Iliana Bouzali",
+      "text": "And I'm curious if you can maybe take us through one or two and how they came together."
+     },
+     {
+      "t0": 71.21,
+      "t1": 77.37,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'll pick one that might surprise you because it's not very sexy and it's not AI or anything."
+     },
+     {
+      "t0": 78.03,
+      "t1": 82.14,
+      "speaker": "Stan Druckenmiller",
+      "text": "But I think it's a good example of our process at Duquesne."
+     },
+     {
+      "t0": 82.09,
+      "t1": 97.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "In the middle of last summer and toward the fall, the AI things started to get, let me say, disturbingly heated and started to at least have some rhyme with what I went through in 99, 2000."
+     },
+     {
+      "t0": 98.91,
+      "t1": 102.55,
+      "speaker": "Stan Druckenmiller",
+      "text": "And we were looking for other areas."
+     },
+     {
+      "t0": 102.95,
+      "t1": 106.61,
+      "speaker": "Stan Druckenmiller",
+      "text": "The group brought in a company, Teva Pharmaceuticals."
+     },
+     {
+      "t0": 107.21,
+      "t1": 119.51,
+      "speaker": "Stan Druckenmiller",
+      "text": "So, Teva was this apparently, if you didn't know what was going on, boring, generic drug company out of Israel selling at six times earnings."
+     },
+     {
+      "t0": 120.75,
+      "t1": 125.23,
+      "speaker": "Stan Druckenmiller",
+      "text": "So, we met with the company, big transition going on."
+     },
+     {
+      "t0": 125.85,
+      "t1": 129.39,
+      "speaker": "Stan Druckenmiller",
+      "text": "Richard Francis had come in who ran the same playbook at Sandoz."
+     },
+     {
+      "t0": 129.69,
+      "t1": 133.76,
+      "speaker": "Stan Druckenmiller",
+      "text": "Very impressed with him, knew how to take low-hanging food in terms of operating efficiency."
+     },
+     {
+      "t0": 133.71,
+      "t1": 155.56,
+      "speaker": "Stan Druckenmiller",
+      "text": "But, much more importantly, he was taking them from a generic drug company to a growth company by embracing biosimilars, replacing the generic drugs, which that's why there were six times earnings with biosimilars and even some actual drugs."
+     },
+     {
+      "t0": 155.51,
+      "t1": 163.35,
+      "speaker": "Stan Druckenmiller",
+      "text": "the amazing thing is the investor base were value investors, so they hated it."
+     },
+     {
+      "t0": 163.85,
+      "t1": 174.01,
+      "speaker": "Stan Druckenmiller",
+      "text": "So the SOC sat there at six times earnings, while you could see this incredible management initiative going on, and no one really believed him."
+     },
+     {
+      "t0": 174.69,
+      "t1": 179.05,
+      "speaker": "Stan Druckenmiller",
+      "text": "And again, growth investors didn't want it because they hadn't made the transition yet."
+     },
+     {
+      "t0": 179.47,
+      "t1": 184.13,
+      "speaker": "Stan Druckenmiller",
+      "text": "Value investors didn't want it and were actually selling it because he was doing a growth strategy."
+     },
+     {
+      "t0": 184.69,
+      "t1": 205.23,
+      "speaker": "Stan Druckenmiller",
+      "text": "So that was about six or seven months ago and the stock was 16 and today it's 32 and not much has happened other than he's proved biosimilars have come up with a drug that's not a generic so it's re-rated from six times earnings to I guess 11 and a half or 12 times earnings."
+     },
+     {
+      "t0": 205.75,
+      "t1": 212.51,
+      "speaker": "Stan Druckenmiller",
+      "text": "So it was a whole different set circumstances, but encapsulates what we look at."
+     },
+     {
+      "t0": 212.51,
+      "t1": 215.99,
+      "speaker": "Stan Druckenmiller",
+      "text": "If you look at today, you're not going to make any money."
+     },
+     {
+      "t0": 216.45,
+      "t1": 228.27,
+      "speaker": "Stan Druckenmiller",
+      "text": "If you try and look ahead and what might change and how investors might perceive something ahead, this one happened a little more quicker than I thought, but that would be a recent name."
+     },
+     {
+      "t0": 229.45,
+      "t1": 231.53,
+      "speaker": "Iliana Bouzali",
+      "text": "Fascinating and very intriguing."
+     },
+     {
+      "t0": 232.71,
+      "t1": 246.69,
+      "speaker": "Iliana Bouzali",
+      "text": "I say it's intriguing because I think many people, people, maybe people not in the market, but certainly many people, when they think of Stan Druckenmiller, they think of huge macro-investor."
+     },
+     {
+      "t0": 248.13,
+      "t1": 261.7,
+      "speaker": "Iliana Bouzali",
+      "text": "And I have seen you dabble, more than dabble, really go into areas of the market, especially in equities, that are much more niche, such as healthcare or biotech."
+     },
+     {
+      "t0": 261.65,
+      "t1": 272.33,
+      "speaker": "Iliana Bouzali",
+      "text": "And my question is, do you have to be an expert, an analyst, someone that understands the whole pipeline of drugs to get that right?"
+     },
+     {
+      "t0": 273.23,
+      "t1": 276.49,
+      "speaker": "Stan Druckenmiller",
+      "text": "Thank God the answer is an emphatic no."
+     },
+     {
+      "t0": 277.21,
+      "t1": 289.48,
+      "speaker": "Stan Druckenmiller",
+      "text": "But I've got to have an expert at Duquesne who is, and trust his judgment, and then I've got to have a feel for how the market will embrace the change he's describing."
+     },
+     {
+      "t0": 289.43,
+      "t1": 293.87,
+      "speaker": "Stan Druckenmiller",
+      "text": "But we did make a big move into biotech."
+     },
+     {
+      "t0": 294.09,
+      "t1": 302.61,
+      "speaker": "Stan Druckenmiller",
+      "text": "I could sense that there was a potential leadership change just because of the phobia around AI."
+     },
+     {
+      "t0": 303.65,
+      "t1": 315.24,
+      "speaker": "Stan Druckenmiller",
+      "text": "And I knew, because I've been on the board of Memorial Sloan Kettering for 30 years, that probably the best use case out there of AI is biotech."
+     },
+     {
+      "t0": 315.19,
+      "t1": 319.85,
+      "speaker": "Stan Druckenmiller",
+      "text": "through drug discovery, diagnostics, monitoring everything."
+     },
+     {
+      "t0": 320.91,
+      "t1": 325.95,
+      "speaker": "Stan Druckenmiller",
+      "text": "So biotech had been on its butt for like four years."
+     },
+     {
+      "t0": 326.49,
+      "t1": 331.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "I also grew up with technical analysis and you could see the momentum changing."
+     },
+     {
+      "t0": 332.47,
+      "t1": 335.63,
+      "speaker": "Stan Druckenmiller",
+      "text": "So that was the theory behind biotech."
+     },
+     {
+      "t0": 335.65,
+      "t1": 346.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "But honestly, when the analysts start talking about genetic sequencing and gene editing and proteins, it's go, shit, right over Stan's head."
+     },
+     {
+      "t0": 347.15,
+      "t1": 349.67,
+      "speaker": "Stan Druckenmiller",
+      "text": "But I get the other level of enthusiasm."
+     },
+     {
+      "t0": 350.21,
+      "t1": 352.39,
+      "speaker": "Stan Druckenmiller",
+      "text": "We have a very good biotech team."
+     },
+     {
+      "t0": 352.53,
+      "t1": 355.97,
+      "speaker": "Stan Druckenmiller",
+      "text": "That's really important because I trust them."
+     },
+     {
+      "t0": 356.45,
+      "t1": 365.09,
+      "speaker": "Stan Druckenmiller",
+      "text": "And when they're really enthusiastic, that's as important to me as the actual facts because I'm not smart enough to understand a lot of the actual facts."
+     },
+     {
+      "t0": 365.27,
+      "t1": 372.12,
+      "speaker": "Iliana Bouzali",
+      "text": "So you filter not just the data, but the people that work for you."
+     },
+     {
+      "t0": 372.07,
+      "t1": 376.15,
+      "speaker": "Stan Druckenmiller",
+      "text": "My advantage is not IQ, it's trigger pulling."
+     },
+     {
+      "t0": 376.45,
+      "t1": 381.47,
+      "speaker": "Stan Druckenmiller",
+      "text": "I admit it's some kind of intelligence, but mother-in-law says I'm an idiot savant."
+     },
+     {
+      "t0": 382.39,
+      "t1": 384.73,
+      "speaker": "Stan Druckenmiller",
+      "text": "I wasn't in the top 10% of my class."
+     },
+     {
+      "t0": 385.07,
+      "t1": 388.49,
+      "speaker": "Stan Druckenmiller",
+      "text": "A lot of people think I'm smarter than I am because I'm good at our business."
+     },
+     {
+      "t0": 388.99,
+      "t1": 395.45,
+      "speaker": "Stan Druckenmiller",
+      "text": "But I have a very narrow form of intelligence that allows me to love and play this game."
+     },
+     {
+      "t0": 399.64,
+      "t1": 409.24,
+      "speaker": "Iliana Bouzali",
+      "text": "I know many people who would love to get inside your head and understand your mental models."
+     },
+     {
+      "t0": 409.76,
+      "t1": 412.8,
+      "speaker": "Iliana Bouzali",
+      "text": "You spoke to us about your way of thinking."
+     },
+     {
+      "t0": 413.14,
+      "t1": 417.04,
+      "speaker": "Iliana Bouzali",
+      "text": "And I have a really honest, basic question."
+     },
+     {
+      "t0": 418.08,
+      "t1": 420.38,
+      "speaker": "Iliana Bouzali",
+      "text": "How much of it can be taught?"
+     },
+     {
+      "t0": 420.7,
+      "t1": 422.86,
+      "speaker": "Iliana Bouzali",
+      "text": "And how much of it is innate?"
+     },
+     {
+      "t0": 423.22,
+      "t1": 426.6,
+      "speaker": "Stan Druckenmiller",
+      "text": "Look, I was given a gift."
+     },
+     {
+      "t0": 426.84,
+      "t1": 430.02,
+      "speaker": "Stan Druckenmiller",
+      "text": "I don't know why I was given the gift, but I have this gift."
+     },
+     {
+      "t0": 430.54,
+      "t1": 432.73,
+      "speaker": "Stan Druckenmiller",
+      "text": "And it's for compounding money."
+     },
+     {
+      "t0": 432.68,
+      "t1": 434.88,
+      "speaker": "Stan Druckenmiller",
+      "text": "certainly part of is innate."
+     },
+     {
+      "t0": 435.28,
+      "t1": 438.78,
+      "speaker": "Stan Druckenmiller",
+      "text": "You either have the skill set for this business or you don't."
+     },
+     {
+      "t0": 439.16,
+      "t1": 453.02,
+      "speaker": "Stan Druckenmiller",
+      "text": "Having said that, I had a great mentor in Pittsburgh when I started out and I find it very common that great investors have incredible mentors."
+     },
+     {
+      "t0": 453.52,
+      "t1": 467.48,
+      "speaker": "Stan Druckenmiller",
+      "text": "So to me it's a necessary condition that you have sort of this innate skill set or gift, but it's almost a necessary condition on top of it that you have a mentor."
+     },
+     {
+      "t0": 467.72,
+      "t1": 473.64,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'm sure there's some people out there that that's not true of, but for me it was a combination."
+     },
+     {
+      "t0": 473.8,
+      "t1": 477.18,
+      "speaker": "Stan Druckenmiller",
+      "text": "I was very lucky to have two mentors."
+     },
+     {
+      "t0": 477.48,
+      "t1": 486.96,
+      "speaker": "Stan Druckenmiller",
+      "text": "One I basically learned all the kind of stuff we're talking about, and then Soros, it's funny, when I went there I thought I would learn what makes the end and the mark go well up and move."
+     },
+     {
+      "t0": 487.34,
+      "t1": 490.28,
+      "speaker": "Stan Druckenmiller",
+      "text": "And modestly, I learned I knew much more about that than he did."
+     },
+     {
+      "t0": 490.72,
+      "t1": 492.46,
+      "speaker": "Stan Druckenmiller",
+      "text": "What I learned from him was sizing."
+     },
+     {
+      "t0": 492.5,
+      "t1": 496.64,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's not whether you're right or wrong, it's how much you make when you're right and how much you lose when you're wrong."
+     },
+     {
+      "t0": 497.36,
+      "t1": 500.14,
+      "speaker": "Stan Druckenmiller",
+      "text": "And that was an invaluable lesson."
+     },
+     {
+      "t0": 500.32,
+      "t1": 510.42,
+      "speaker": "Stan Druckenmiller",
+      "text": "So you can have something innate, but if you don't have mentors and people to teach you, you're not gonna maximize it as much as you do when you do have them."
+     },
+     {
+      "t0": 514.69,
+      "t1": 515.77,
+      "speaker": "Iliana Bouzali",
+      "text": "Should we turn to markets?"
+     },
+     {
+      "t0": 516.83,
+      "t1": 517.91,
+      "speaker": "Stan Druckenmiller",
+      "text": "Do we have to?"
+     },
+     {
+      "t0": 517.95,
+      "t1": 521.87,
+      "speaker": "Iliana Bouzali",
+      "text": "It seems to be it seems to be almost obligatory with you."
+     },
+     {
+      "t0": 522.21,
+      "t1": 522.57,
+      "speaker": "Stan Druckenmiller",
+      "text": "Okay."
+     },
+     {
+      "t0": 523.37,
+      "t1": 535.53,
+      "speaker": "Iliana Bouzali",
+      "text": "So when it comes to markets it seems to me you treat them less like forecasts and more like systems that kind of reveal themselves."
+     },
+     {
+      "t0": 536.15,
+      "t1": 546.59,
+      "speaker": "Iliana Bouzali",
+      "text": "So let's pretend you don't have a hedge fund and you come down from Mars and you have to start a portfolio from scratch."
+     },
+     {
+      "t0": 547.33,
+      "t1": 550.59,
+      "speaker": "Iliana Bouzali",
+      "text": "How do you anchor it at this moment in time?"
+     },
+     {
+      "t0": 550.77,
+      "t1": 552.17,
+      "speaker": "Iliana Bouzali",
+      "text": "What do you buy first?"
+     },
+     {
+      "t0": 552.59,
+      "t1": 553.87,
+      "speaker": "Stan Druckenmiller",
+      "text": "That's a hard question."
+     },
+     {
+      "t0": 554.49,
+      "t1": 557.13,
+      "speaker": "Stan Druckenmiller",
+      "text": "Just a couple principles before I would start."
+     },
+     {
+      "t0": 557.71,
+      "t1": 568.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "It appears to me the US economy is already strong and it's going to get much stronger because we're looking at the big beautiful bill, looking at a lot of stimulus."
+     },
+     {
+      "t0": 569.63,
+      "t1": 574.23,
+      "speaker": "Stan Druckenmiller",
+      "text": "My guess is the Fed is certainly not going to hike and probably going to cut."
+     },
+     {
+      "t0": 574.73,
+      "t1": 579.29,
+      "speaker": "Stan Druckenmiller",
+      "text": "So that's a backdrop, but against that backdrop, that would be wonderful if we were undervalued."
+     },
+     {
+      "t0": 579.91,
+      "t1": 581.09,
+      "speaker": "Stan Druckenmiller",
+      "text": "We're not undervalued."
+     },
+     {
+      "t0": 581.09,
+      "t1": 584.71,
+      "speaker": "Stan Druckenmiller",
+      "text": "We're toward the top of the valuation range historically."
+     },
+     {
+      "t0": 585.05,
+      "t1": 594.71,
+      "speaker": "Stan Druckenmiller",
+      "text": "What would be exciting about developing a hedge fund portfolio right now is the one thing I'm sure of, is there's massive disruption and massive change ahead."
+     },
+     {
+      "t0": 595.01,
+      "t1": 600.33,
+      "speaker": "Stan Druckenmiller",
+      "text": "So actually for the opportunities set for the next three or four years, I'm really excited."
+     },
+     {
+      "t0": 600.57,
+      "t1": 602.47,
+      "speaker": "Stan Druckenmiller",
+      "text": "Macro has been dead for 10 or 15 years."
+     },
+     {
+      "t0": 602.47,
+      "t1": 604.17,
+      "speaker": "Stan Druckenmiller",
+      "text": "I don't think that's the case anymore."
+     },
+     {
+      "t0": 604.57,
+      "t1": 608.15,
+      "speaker": "Stan Druckenmiller",
+      "text": "If you know anything about me, I tend to change my mind every three weeks."
+     },
+     {
+      "t0": 608.53,
+      "t1": 613.49,
+      "speaker": "Stan Druckenmiller",
+      "text": "But given the backdrop, we would probably be long, more an eclectic basket of equities."
+     },
+     {
+      "t0": 614.17,
+      "t1": 619.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "For, until the fall of the last three years, our portfolio was very much AI driven."
+     },
+     {
+      "t0": 620.07,
+      "t1": 625.02,
+      "speaker": "Stan Druckenmiller",
+      "text": "We still have drips and drabs of AI around, but it's not driving the engine anymore."
+     },
+     {
+      "t0": 624.97,
+      "t1": 631.07,
+      "speaker": "Stan Druckenmiller",
+      "text": "to some extent, we still have big positions in Japan and Korea."
+     },
+     {
+      "t0": 631.93,
+      "t1": 634.41,
+      "speaker": "Stan Druckenmiller",
+      "text": "Some of them are AI, some of them are not."
+     },
+     {
+      "t0": 635.05,
+      "t1": 643.21,
+      "speaker": "Stan Druckenmiller",
+      "text": "We're bearish on the US dollar, mainly because sort of the top of the historic range in terms of purchasing power."
+     },
+     {
+      "t0": 644.37,
+      "t1": 648.01,
+      "speaker": "Stan Druckenmiller",
+      "text": "And foreigners are way, way overloaded in dollars."
+     },
+     {
+      "t0": 648.97,
+      "t1": 662.31,
+      "speaker": "Stan Druckenmiller",
+      "text": "And I don't know whether it's like a sell America trade, because it's more like if they don't Buy American assets on a net basis because of the trade balance and because the position in the dollar will go down on its own."
+     },
+     {
+      "t0": 662.69,
+      "t1": 666.43,
+      "speaker": "Stan Druckenmiller",
+      "text": "And we think that is the most likely course here."
+     },
+     {
+      "t0": 667.13,
+      "t1": 669.15,
+      "speaker": "Stan Druckenmiller",
+      "text": "And we own copper."
+     },
+     {
+      "t0": 669.87,
+      "t1": 671.21,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's not a genius trade."
+     },
+     {
+      "t0": 671.21,
+      "t1": 672.79,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's a big consensus trade."
+     },
+     {
+      "t0": 673.45,
+      "t1": 675.55,
+      "speaker": "Stan Druckenmiller",
+      "text": "There's no supply coming on."
+     },
+     {
+      "t0": 675.79,
+      "t1": 678.89,
+      "speaker": "Stan Druckenmiller",
+      "text": "A meaningful supply, very tight for the next eight years."
+     },
+     {
+      "t0": 679.21,
+      "t1": 682.88,
+      "speaker": "Stan Druckenmiller",
+      "text": "And obviously you have a big add-on from AI and data centers."
+     },
+     {
+      "t0": 682.83,
+      "t1": 687.41,
+      "speaker": "Stan Druckenmiller",
+      "text": "We're not long copper equities as much as we are."
+     },
+     {
+      "t0": 687.85,
+      "t1": 689.91,
+      "speaker": "Stan Druckenmiller",
+      "text": "Do we just keep rolling the front end?"
+     },
+     {
+      "t0": 690.19,
+      "t1": 694.79,
+      "speaker": "Stan Druckenmiller",
+      "text": "We have some gold, that's mainly a geopolitical trade."
+     },
+     {
+      "t0": 694.97,
+      "t1": 697.03,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's not so much a monetary trade."
+     },
+     {
+      "t0": 697.67,
+      "t1": 702.75,
+      "speaker": "Stan Druckenmiller",
+      "text": "And then because we're long all these risk assets I just mentioned, we're short bonds."
+     },
+     {
+      "t0": 703.29,
+      "t1": 713.49,
+      "speaker": "Stan Druckenmiller",
+      "text": "I don't necessarily expect to make money short bonds, but I think we might make a lot from right on the economy and it's a disinflationary growth."
+     },
+     {
+      "t0": 713.85,
+      "t1": 718.47,
+      "speaker": "Stan Druckenmiller",
+      "text": "I probably break even, I don't lose anything, but it allows me to hold the other assets I mentioned."
+     },
+     {
+      "t0": 718.95,
+      "t1": 733.19,
+      "speaker": "Stan Druckenmiller",
+      "text": "If I'm wrong and the strong growth creates inflation, it wouldn't be that unusual if the Fed were to cut into a booming economy for inflation to take off, particularly what's going on in commodities."
+     },
+     {
+      "t0": 733.65,
+      "t1": 735.29,
+      "speaker": "Stan Druckenmiller",
+      "text": "So I'm open-minded to that."
+     },
+     {
+      "t0": 735.57,
+      "t1": 739.36,
+      "speaker": "Stan Druckenmiller",
+      "text": "But we create a matrix and the bonds are helpful in both ways."
+     },
+     {
+      "t0": 739.31,
+      "t1": 759.38,
+      "speaker": "Iliana Bouzali",
+      "text": "The equity market has changed a lot over the past decade, and you have all this new type of capital, whether it's multi-stratch hedge funds, retail investors, systematic players, ETFs."
+     },
+     {
+      "t0": 760.28,
+      "t1": 769.53,
+      "speaker": "Iliana Bouzali",
+      "text": "How has that changed the time horizon that you feel you have edging versus, let's say, 10 years ago?"
+     },
+     {
+      "t0": 769.48,
+      "t1": 776.74,
+      "speaker": "Iliana Bouzali",
+      "text": "Are you more comfortable with the one week, the one month, the one year trade, or maybe it's not prescriptive?"
+     },
+     {
+      "t0": 776.74,
+      "t1": 778.08,
+      "speaker": "Iliana Bouzali",
+      "text": "How do you think about that?"
+     },
+     {
+      "t0": 778.42,
+      "t1": 787.76,
+      "speaker": "Stan Druckenmiller",
+      "text": "Most trades I put on, I think, in terms of 18 months to three years, that's how long I think they're probably going to evolve."
+     },
+     {
+      "t0": 787.76,
+      "t1": 795.91,
+      "speaker": "Stan Druckenmiller",
+      "text": "Not every trade, you know, some are a year, some are five years, but I will admit that I've put on a three-year trade that five days later I'm out of and I've reversed."
+     },
+     {
+      "t0": 795.86,
+      "t1": 806.92,
+      "speaker": "Stan Druckenmiller",
+      "text": "But if you're talking about how I conceptualize it, all this noise about how much the system in the market has changed, that has not changed what I just said at all."
+     },
+     {
+      "t0": 807.28,
+      "t1": 817.7,
+      "speaker": "Stan Druckenmiller",
+      "text": "The violence that creates is more useful for entry points if it goes against what my belief over the given timeframe is."
+     },
+     {
+      "t0": 818.66,
+      "t1": 834.56,
+      "speaker": "Stan Druckenmiller",
+      "text": "So I think it's a lot of noise that makes my life annoying because I'd rather just have nice calm markets that move in a direction, but also creates opportunities and you have to use the volatility as opposed to being abused by the volatility other than mentally,"
+     },
+     {
+      "t0": 834.56,
+      "t1": 839.96,
+      "speaker": "Stan Druckenmiller",
+      "text": "which I'm gonna be, but I mean, you can't let yourself be a victim of volatility and you can take advantage."
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-druck-hardlessons-ms-20260227.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-druck-hardlessons-ms-20260227-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-druck-hardlessons-ms-20260227.json",
+    "note": "드러켄밀러가 모건스탠리 'Hard Lessons'에서 일리아나 부잘리(Iliana Bouzali)와 나눈 대화 앞부분 14분이에요(2026년 1월 30일 녹화, 2월 27일 공개). 대부분(약 80%) 드러켄밀러가 말해요. 0:00 '역발상은 과대평가됐다' → 0:10 프로그램 소개(내레이터 목소리인데 자막엔 Druckenmiller로 표시돼요) → 1:11 아무도 안 좋아하던 테바(Teva) 제약 이야기 → 3:05 주가 16→32달러 → 3:33 '오늘만 보면 돈 못 번다' → 4:33 전문가여야 하나? 'emphatic no' → 4:54 AI 공포 속 바이오텍 매수 → 6:12 'My advantage is not IQ, it's trigger pulling' → 7:03 타고나는 것 vs 배우는 것, 멘토 → 7:57 소로스에게 배운 건 '베팅 크기(sizing)' → 8:35 화성에서 와서 포트폴리오를 처음부터 짠다면 → 10:05 '매크로가 돌아왔다', 일본·한국, 달러 약세 → 11:07 구리·금·채권 숏 → 12:19 새로운 시장 참여자와 투자 기간. 자동 자막이라 틀린 곳이 있어요(Ileana Buzali=Iliana Bouzali, low-hanging food=fruit, So the SOC=So the stock, the end and the mark=the yen and the mark, multi-stratch=multi-strat)."
+   }
+  ],
+  "task": "이번 주 첫 드러켄밀러예요(월 애크먼, 화 크레이머). 출근길(8:30–9:00)에는 0:00–7:00(테바 제약 이야기 → 전문가가 아니어도 된다 → 바이오텍 → 'trigger pulling')을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 7:00–14:00(타고난 재능과 멘토 → 소로스에게 배운 sizing → 포트폴리오를 처음부터 짠다면 → 달러·구리·채권)을 들어요. 'contrarianism is overrated', 'six times earnings', 'an emphatic no', 'trigger pulling'이 나오는 부분을 잘 들어 보세요. Part 1(앞 7분)만 들어도 OK예요.",
+  "quiz": {
+   "q": "Why were value investors selling Teva, even though it was cheap at six times earnings? a) Its earnings were falling fast, b) The new CEO was turning it into a growth company with biosimilars, c) They were worried about Israel's economy",
+   "answer": "b) 새 CEO 리처드 프랜시스가 제네릭 회사에서 바이오시밀러 중심의 '성장 회사'로 바꾸고 있어서, 가치 투자자들은 싫어해서 팔고 성장 투자자들은 아직 전환이 안 끝나서 안 샀대요(2:44–3:04 근처). 드러켄밀러는 이 틈에 샀고, 주가는 6–7개월 만에 16달러에서 32달러가 됐어요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Stan Druckenmiller · Morgan Stanley Hard Lessons (Feb 27, 2026)",
+  "sentences": [
+   {
+    "text": "If you look at today, you're not going to make any money.",
+    "ko": "오늘(지금 모습)만 보면 돈을 벌 수 없어요.",
+    "t0": 212.51,
+    "t1": 215.99,
+    "track": 0
+   },
+   {
+    "text": "Thank God the answer is an emphatic no.",
+    "ko": "다행히도 대답은 단호하게 '아니요'예요.",
+    "t0": 273.23,
+    "t1": 276.49,
+    "track": 0
+   },
+   {
+    "text": "My advantage is not IQ, it's trigger pulling.",
+    "ko": "제 강점은 IQ가 아니라 방아쇠를 당기는 것(결단하고 실행하는 것)이에요.",
+    "t0": 372.07,
+    "t1": 376.15,
+    "track": 0
+   },
+   {
+    "text": "You either have the skill set for this business or you don't.",
+    "ko": "이 일에 맞는 능력은 있거나 없거나 둘 중 하나예요.",
+    "t0": 435.28,
+    "t1": 438.78,
+    "track": 0
+   },
+   {
+    "text": "If you know anything about me, I tend to change my mind every three weeks.",
+    "ko": "저를 좀 아신다면, 제가 3주마다 생각을 바꾸는 편이라는 걸 아실 거예요.",
+    "t0": 604.57,
+    "t1": 608.15,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "The era of internet anonymity is over",
+  "url": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
+  "source": "The Economist (text via Hindustan Times reprint)",
+  "section": "Business (Dec 14th 2026; HT reprint Dec 15th)",
+  "minutes": 6,
+  "summaryKo": "AI 때문에 온라인 익명성이 끝나 간다는 기사예요. 예전엔 여러 사이트에 흩어진 단서를 이어 붙이는 데 돈과 시간이 너무 들었지만, 이제 AI 에이전트가 전문 조사관만큼의 결과를 18분의 1 비용(평균 70달러)으로 몇 시간 만에 내요. 테렌스 타오는 31개의 정보면 20억 명 중 한 사람을 특정할 수 있다고 계산했어요. 아이들의 SNS·성인 사이트 이용을 막는 연령 인증 법도 얼굴 스캔·신분증 업로드를 늘려 익명성을 깎아 왔고(한국의 2000년대 인터넷 실명제도 언급돼요), 해킹으로 운전면허증 스캔 1억 5300만 장이 유출되기도 했어요. 익명성이 사라지면 사람들이 덜 솔직해지고, 가입이 쉬운 앱(로블록스, 레딧)은 손해, Signal·Proton 같은 프라이버시 서비스와 메타·구글은 이득을 볼 거래요.",
+  "excerpt": [
+   "But even without such filching, AI will make piecing together people’s digital identities a breeze. In 2012, Terence Tao, a mathematician, reckoned that it would take just 31 pieces of information to identify one person from the 2bn websurfers globally. Even if each piece of information is common—say, a poster’s gender or whether they have a dog—as clues pile up the specific combination will quickly become rare.",
+   "For decades, internet users’ revealed preference has been for convenience over privacy. (Few are diligent about rejecting cookies on every site.) Mass identification might change that. But for now, AI tools will likely help sleuths much more than their targets. “Everybody wants to disappear, but most people won’t or can’t,” says Mr Ahearn."
+  ],
+  "tip": "'make + 목적어 + a breeze'는 '~를 식은 죽 먹기로 만들다'예요(make piecing together ... a breeze: 목적어가 긴 동명사구라 a breeze가 멀리 떨어져 있어요). 'it would take just 31 pieces of information to identify ~'는 'it takes + 양 + to 동사(~하는 데 …가 든다)' 구조. 'say, ~'는 대시 사이에서 '예를 들어'라는 뜻이에요. 'as clues pile up'의 as는 '~할수록, ~함에 따라'. 'revealed preference'는 경제학 용어로 '말이 아니라 행동으로 드러난 선호'예요. 'help sleuths much more than their targets'는 help A more than (help) B 생략 구조예요."
+ },
+ "vocab": [
+  {
+   "word": "piece together",
+   "meaning": "(조각을) 짜 맞추다, 종합해 알아내다",
+   "example": "AI will make piecing together people’s digital identities a breeze."
+  },
+  {
+   "word": "a breeze",
+   "meaning": "아주 쉬운 일, 식은 죽 먹기",
+   "example": "AI will make piecing together people’s digital identities a breeze."
+  },
+  {
+   "word": "breadcrumbs",
+   "meaning": "(온라인에 남긴) 작은 단서들, 흔적",
+   "example": "AI models’ skill at connecting online breadcrumbs may finish it off entirely."
+  },
+  {
+   "word": "dox (doxx)",
+   "meaning": "(온라인에서) 신상을 털어 공개하다",
+   "example": "…post their thoughts on BTS without fear of being doxxed."
+  },
+  {
+   "word": "a boon",
+   "meaning": "혜택, 큰 도움",
+   "example": "For other firms, such trends will be a boon."
+  },
+  {
+   "word": "scupper",
+   "meaning": "(계획을) 망치다, 좌절시키다",
+   "example": "Even if users themselves are careful, their friends and family often scupper their attempts."
+  },
+  {
+   "word": "pull the trigger",
+   "meaning": "(망설이다가) 결단을 내리다, 실행하다",
+   "example": "My advantage is not IQ, it's trigger pulling. (Druckenmiller)"
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: South Korea once required real names on big websites, and the article says AI can now find who you are from small clues. Do you use your real name online? Should people be allowed to stay anonymous?",
+  "question": "What is one piece of information about you that is already online — and are you OK with that?",
+  "hint": "이런 표현을 써 보세요: I usually use my real name on ... / I use a nickname on ... because ... / Anonymity is important for ... / On the other hand, ... / I'm (not) worried that ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Druckenmiller says his advantage is not IQ but 'trigger pulling', and that great investors have great mentors. Talk about one mentor in your life (at school, in the hospital lab, or anywhere) and what you learned from them.",
+  "phrases": [
+   "One person who taught me a lot was ...",
+   "What I learned from them was ...",
+   "I still use that lesson when I ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. My mentor was my professor. He taught me to check everything twice. I still do that in the lab.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "chapter": "22. The Three Erics",
+  "pages": 1,
+  "note": "ch.22 The Three Erics — 반에 에릭이 세 명(에릭 프라이, 에릭 베이컨, 에릭 오븐스) 있어요. 그중 둘이 뚱뚱하다는 이유로 사람들은 셋 다 뚱뚱하고 서툴고 못됐다고 단정해 별명까지 붙여요. 오늘 기사(이름만으로 사람을 짐작하는 것)와도 묘하게 통해요. 'be known for', 'assume(근거 없이 단정하다)', 'clumsy', 'choose up teams', 'the last one picked' 같은 표현에 주목하세요. 책에서 22장(The Three Erics)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.22를 해요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
