@@ -1,0 +1,1066 @@
+{
+ "date": "2026-12-18",
+ "theme": "Play the hand you're dealt · 멍거의 마지막 인터뷰, 그리고 뉴욕은 왜 빅테크를 미워하게 됐나",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Charlie Munger's final interview with CNBC (14 min)",
+    "show": "CNBC · Becky Quick interview (aired Nov 2023)",
+    "url": "https://www.youtube.com/watch?v=H5Oom5Rjp_Y",
+    "minutes": 14,
+    "episodeUrl": "https://www.youtube.com/watch?v=H5Oom5Rjp_Y",
+    "transcript": [
+     {
+      "t0": 4.89,
+      "t1": 13.87,
+      "speaker": "Becky Quick",
+      "text": "Charlie Munger may be best known as Berkshire Hathaway's vice chairman, Warren Buffett's best friend, confidant, and business partner for six and a half decades."
+     },
+     {
+      "t0": 14.39,
+      "t1": 25.55,
+      "speaker": "Becky Quick",
+      "text": "But Munger was also a giant in his own right, a scold of corporate excess and greed who preached to a large flock of devout followers about how to get along in investing and in life."
+     },
+     {
+      "t0": 25.99,
+      "t1": 30.26,
+      "speaker": "Becky Quick",
+      "text": "A Renaissance man, Munger modeled himself after none other than Benjamin Franklin."
+     },
+     {
+      "t0": 30.21,
+      "t1": 36.89,
+      "speaker": "Becky Quick",
+      "text": "He studied mathematics, physics, meteorology, and engineering all before attending Harvard Law School."
+     },
+     {
+      "t0": 37.23,
+      "t1": 41.07,
+      "speaker": "Becky Quick",
+      "text": "He trained himself in subjects as diverse as psychology and architecture."
+     },
+     {
+      "t0": 41.95,
+      "t1": 49.95,
+      "speaker": "Becky Quick",
+      "text": "Munger passed away at the age of 99, just one month shy of his 100th birthday, and two weeks after our last interview with him."
+     },
+     {
+      "t0": 50.41,
+      "t1": 54.81,
+      "speaker": "Becky Quick",
+      "text": "Tonight, we bring you a look back at the wit and wisdom of Charlie Munger."
+     },
+     {
+      "t0": 56.82,
+      "t1": 57.48,
+      "speaker": "Becky Quick",
+      "text": "Hey, Charlie."
+     },
+     {
+      "t0": 57.48,
+      "t1": 62.26,
+      "speaker": "Becky Quick",
+      "text": "First of all, I just want to thank you for inviting us to your home today and for hosting us here."
+     },
+     {
+      "t0": 62.44,
+      "t1": 63.52,
+      "speaker": "Becky Quick",
+      "text": "We appreciate it."
+     },
+     {
+      "t0": 63.52,
+      "t1": 65.48,
+      "speaker": "Charlie Munger",
+      "text": "Well I hope it'll be interesting."
+     },
+     {
+      "t0": 65.74,
+      "t1": 69.62,
+      "speaker": "Charlie Munger",
+      "text": "It's certainly a peculiar example of one life."
+     },
+     {
+      "t0": 70.02,
+      "t1": 78.56,
+      "speaker": "Charlie Munger",
+      "text": "It's interesting that a man who started out to be a lawyer ended up with an identity that's more like a gurus than a lawyer's."
+     },
+     {
+      "t0": 78.66,
+      "t1": 94.74,
+      "speaker": "Becky Quick",
+      "text": "I called you a lawyer once and I think that was the most irritated you've ever been with me because that was how you started things but you You really have studied every field out there and tried to take things from different studies and different models in life."
+     },
+     {
+      "t0": 96.28,
+      "t1": 98.22,
+      "speaker": "Becky Quick",
+      "text": "Did you go about doing that intentionally?"
+     },
+     {
+      "t0": 98.46,
+      "t1": 99.04,
+      "speaker": "Charlie Munger",
+      "text": "Of course."
+     },
+     {
+      "t0": 101.21,
+      "t1": 102.87,
+      "speaker": "Charlie Munger",
+      "text": "I could see the power of it."
+     },
+     {
+      "t0": 103.25,
+      "t1": 104.67,
+      "speaker": "Becky Quick",
+      "text": "When did you figure it out?"
+     },
+     {
+      "t0": 106.19,
+      "t1": 108.61,
+      "speaker": "Charlie Munger",
+      "text": "Well, it came naturally to me."
+     },
+     {
+      "t0": 110.63,
+      "t1": 119.71,
+      "speaker": "Charlie Munger",
+      "text": "And I was what I would call naturally arrogant, and it wasn't that good a mind."
+     },
+     {
+      "t0": 119.87,
+      "t1": 123.83,
+      "speaker": "Charlie Munger",
+      "text": "You know, I was in the top one percent, but not, no prodigy."
+     },
+     {
+      "t0": 124.93,
+      "t1": 131.01,
+      "speaker": "Charlie Munger",
+      "text": "So I never would have succeeded in a field that required a mind to be that of a prodigy."
+     },
+     {
+      "t0": 131.59,
+      "t1": 142.03,
+      "speaker": "Charlie Munger",
+      "text": "But it was a much better mind than ordinary people had, and I recognized that quite early, and I just played the hand I was dealt in order to get as much advantage as I could."
+     },
+     {
+      "t0": 142.59,
+      "t1": 143.75,
+      "speaker": "Becky Quick",
+      "text": "When did you recognize that?"
+     },
+     {
+      "t0": 143.75,
+      "t1": 144.3,
+      "speaker": "Becky Quick",
+      "text": "Were you a child?"
+     },
+     {
+      "t0": 144.25,
+      "t1": 145.37,
+      "speaker": "Charlie Munger",
+      "text": "Very young."
+     },
+     {
+      "t0": 147.73,
+      "t1": 157.97,
+      "speaker": "Charlie Munger",
+      "text": "I used when I was taking courses in grade school, I was often revising the textbook in the course in my head to make it more correct because I realized the professor was doing it wrong."
+     },
+     {
+      "t0": 160.07,
+      "t1": 163.56,
+      "speaker": "Becky Quick",
+      "text": "What kind of things would you recognize that they were doing wrong?"
+     },
+     {
+      "t0": 163.51,
+      "t1": 166.27,
+      "speaker": "Charlie Munger",
+      "text": "They had some crazy idea."
+     },
+     {
+      "t0": 167.31,
+      "t1": 174.73,
+      "speaker": "Charlie Munger",
+      "text": "For instance, my Latin teacher was a maladjusted woman who was a devote follower of Sigmund Freud."
+     },
+     {
+      "t0": 176.03,
+      "t1": 181.65,
+      "speaker": "Charlie Munger",
+      "text": "And I recognized that Sigmund Freud was a horse of size, and I still first read him when I was in high school."
+     },
+     {
+      "t0": 182.71,
+      "t1": 187.85,
+      "speaker": "Charlie Munger",
+      "text": "And of course, it was an odd little boy whose Latin teacher is teaching him Freud."
+     },
+     {
+      "t0": 188.97,
+      "t1": 192.05,
+      "speaker": "Charlie Munger",
+      "text": "But that was—she was peculiar, and so was I."
+     },
+     {
+      "t0": 192.45,
+      "t1": 199.49,
+      "speaker": "Charlie Munger",
+      "text": "And of course, when I read, I bought the complete writings of Sigmund Freud from the American Library."
+     },
+     {
+      "t0": 200.13,
+      "t1": 214.39,
+      "speaker": "Charlie Munger",
+      "text": "It was one big book, and then I went through it very laboriously, and I realized he was a goddamn lunatic, and so I decided I wasn't going to learn that from my Latin teacher."
+     },
+     {
+      "t0": 216.03,
+      "t1": 217.54,
+      "speaker": "Charlie Munger",
+      "text": "And that's the way it is."
+     },
+     {
+      "t0": 217.49,
+      "t1": 224.05,
+      "speaker": "Charlie Munger",
+      "text": "That's what I went through all my life trying to turn every teacher into my Latin teacher, which is a poor fellow."
+     },
+     {
+      "t0": 224.11,
+      "t1": 226.65,
+      "speaker": "Charlie Munger",
+      "text": "I hadn't quite learned to understand it right yet."
+     },
+     {
+      "t0": 227.05,
+      "t1": 228.47,
+      "speaker": "Charlie Munger",
+      "text": "Now, I didn't always succeed."
+     },
+     {
+      "t0": 229.25,
+      "t1": 231.65,
+      "speaker": "Charlie Munger",
+      "text": "I had some very unusual teachers."
+     },
+     {
+      "t0": 234.0,
+      "t1": 241.64,
+      "speaker": "Charlie Munger",
+      "text": "The best teacher I had in my life was Lon Fuller, but he was the best contracts teacher in any law school."
+     },
+     {
+      "t0": 242.2,
+      "t1": 258.84,
+      "speaker": "Charlie Munger",
+      "text": "And contracts is the best subject in every law school, At least, I think it is, because it integrates so beautifully with the new doctrine of economics that came along with Adam Smith and all those people."
+     },
+     {
+      "t0": 260.34,
+      "t1": 268.08,
+      "speaker": "Charlie Munger",
+      "text": "And of course, I could see the integration, and so could this Lon Fuller, who was a damn contract teacher."
+     },
+     {
+      "t0": 268.48,
+      "t1": 277.92,
+      "speaker": "Charlie Munger",
+      "text": "I had been the leading contract teacher in some other law school as well, got him to Harvard by transfer, which was rare in those days."
+     },
+     {
+      "t0": 280.08,
+      "t1": 285.84,
+      "speaker": "Charlie Munger",
+      "text": "And also I could see in the Harvard Law School something very interesting."
+     },
+     {
+      "t0": 286.5,
+      "t1": 302.39,
+      "speaker": "Charlie Munger",
+      "text": "When I went to the Harvard Law School in the immediate aftermath of a long, long range in which 15 professors handled 1,500 graduate students, this is unheard of."
+     },
+     {
+      "t0": 302.34,
+      "t1": 305.04,
+      "speaker": "Charlie Munger",
+      "text": "Nobody had ever done anything like that."
+     },
+     {
+      "t0": 305.22,
+      "t1": 309.54,
+      "speaker": "Charlie Munger",
+      "text": "It just morphed into that system, and it did it early."
+     },
+     {
+      "t0": 310.52,
+      "t1": 324.31,
+      "speaker": "Charlie Munger",
+      "text": "And of course, when you have a system like that, it really helps to have a few big ideas that are strewn through the system that are useful."
+     },
+     {
+      "t0": 324.95,
+      "t1": 326.87,
+      "speaker": "Charlie Munger",
+      "text": "And a summer resident sees it."
+     },
+     {
+      "t0": 327.25,
+      "t1": 329.07,
+      "speaker": "Charlie Munger",
+      "text": "And that's what Lon Walter did."
+     },
+     {
+      "t0": 329.61,
+      "t1": 332.38,
+      "speaker": "Charlie Munger",
+      "text": "He really saw the old dam."
+     },
+     {
+      "t0": 332.33,
+      "t1": 361.39,
+      "speaker": "Charlie Munger",
+      "text": "He integrated law and economics is what he did to some extent and the reason he did is he wanted to know why do we have these contracts that obviously make modern civilization work and he never he didn't explain exactly why but I can sort of explain why to myself after hearing Lon Fuller well that's an ideal teacher."
+     },
+     {
+      "t0": 364.61,
+      "t1": 368.37,
+      "speaker": "Becky Quick",
+      "text": "You had this idea of mental models before you got to him."
+     },
+     {
+      "t0": 368.39,
+      "t1": 375.59,
+      "speaker": "Charlie Munger",
+      "text": "Yes, and I just naturally came to it, but it was very much a Lon Fuller thing."
+     },
+     {
+      "t0": 376.19,
+      "t1": 380.95,
+      "speaker": "Charlie Munger",
+      "text": "I was just awestruck by Lon Fuller."
+     },
+     {
+      "t0": 381.15,
+      "t1": 392.09,
+      "speaker": "Charlie Munger",
+      "text": "I have never been awestruck by any other teacher in my whole life, including some gifted mathematicians and physicists who did some remarkable things."
+     },
+     {
+      "t0": 394.33,
+      "t1": 397.71,
+      "speaker": "Charlie Munger",
+      "text": "But Fuller really, really had him."
+     },
+     {
+      "t0": 397.71,
+      "t1": 399.51,
+      "speaker": "Charlie Munger",
+      "text": "He really changed my life."
+     },
+     {
+      "t0": 400.13,
+      "t1": 402.01,
+      "speaker": "Charlie Munger",
+      "text": "He almost made me a law professor."
+     },
+     {
+      "t0": 402.23,
+      "t1": 404.23,
+      "speaker": "Charlie Munger",
+      "text": "I considered being a law professor."
+     },
+     {
+      "t0": 405.15,
+      "t1": 408.59,
+      "speaker": "Charlie Munger",
+      "text": "And I knew I'd be pretty good at it."
+     },
+     {
+      "t0": 409.57,
+      "t1": 412.12,
+      "speaker": "Becky Quick",
+      "text": "Did you keep in touch with him for a long time after law school?"
+     },
+     {
+      "t0": 412.09,
+      "t1": 413.24,
+      "speaker": "Charlie Munger",
+      "text": "I never kept in touch with him."
+     },
+     {
+      "t0": 413.19,
+      "t1": 430.93,
+      "speaker": "Charlie Munger",
+      "text": "He was so remote a figure to me, and he was like Moses or something going down to the mountaintop, and I was pleased he was there for ordinary, and he'd put it all in a book I didn't need on board."
+     },
+     {
+      "t0": 434.53,
+      "t1": 436.93,
+      "speaker": "Charlie Munger",
+      "text": "That's the way I handled almost all my teachers."
+     },
+     {
+      "t0": 437.79,
+      "t1": 438.91,
+      "speaker": "Charlie Munger",
+      "text": "I didn't need them."
+     },
+     {
+      "t0": 445.05,
+      "t1": 447.16,
+      "speaker": "Becky Quick",
+      "text": "Let's talk about Benjamin Franklin."
+     },
+     {
+      "t0": 447.11,
+      "t1": 448.07,
+      "speaker": "Becky Quick",
+      "text": "Yeah."
+     },
+     {
+      "t0": 448.37,
+      "t1": 449.97,
+      "speaker": "Becky Quick",
+      "text": "He's one of the framers of our nation."
+     },
+     {
+      "t0": 449.97,
+      "t1": 451.57,
+      "speaker": "Becky Quick",
+      "text": "He very famously gave out."
+     },
+     {
+      "t0": 451.61,
+      "t1": 452.83,
+      "speaker": "Charlie Munger",
+      "text": "And he was a prodigy."
+     },
+     {
+      "t0": 452.93,
+      "t1": 453.83,
+      "speaker": "Becky Quick",
+      "text": "And he was a prodigy."
+     },
+     {
+      "t0": 453.93,
+      "t1": 457.27,
+      "speaker": "Becky Quick",
+      "text": "And he trained himself in lots of different disciplines."
+     },
+     {
+      "t0": 457.31,
+      "t1": 457.6,
+      "speaker": "Becky Quick",
+      "text": "Well, and he"
+     },
+     {
+      "t0": 457.55,
+      "t1": 461.03,
+      "speaker": "Charlie Munger",
+      "text": "self-trained himself with like two years of grade school education."
+     },
+     {
+      "t0": 462.05,
+      "t1": 464.27,
+      "speaker": "Charlie Munger",
+      "text": "This is a very remarkable thing."
+     },
+     {
+      "t0": 464.81,
+      "t1": 468.79,
+      "speaker": "Charlie Munger",
+      "text": "And when he found late in life, it is something like algebra."
+     },
+     {
+      "t0": 468.89,
+      "t1": 472.15,
+      "speaker": "Charlie Munger",
+      "text": "He went back and pulled down the textbook and taught himself algebra."
+     },
+     {
+      "t0": 473.55,
+      "t1": 474.64,
+      "speaker": "Becky Quick",
+      "text": "How old were you?"
+     },
+     {
+      "t0": 474.59,
+      "t1": 481.97,
+      "speaker": "Charlie Munger",
+      "text": "He was a very much a self-educated man, and that was a very much an interesting story for that reason."
+     },
+     {
+      "t0": 482.69,
+      "t1": 498.51,
+      "speaker": "Charlie Munger",
+      "text": "How could a man who taught himself everything, you know, like Latin, it was just, how could a man like that go to so many different fields and be the top guy in the whole country?"
+     },
+     {
+      "t0": 500.23,
+      "t1": 502.01,
+      "speaker": "Charlie Munger",
+      "text": "And were we lucky to have him?"
+     },
+     {
+      "t0": 502.11,
+      "t1": 502.55,
+      "speaker": "Becky Quick",
+      "text": "Yes."
+     },
+     {
+      "t0": 502.93,
+      "t1": 504.41,
+      "speaker": "Charlie Munger",
+      "text": "Yeah, no."
+     },
+     {
+      "t0": 506.15,
+      "t1": 514.03,
+      "speaker": "Charlie Munger",
+      "text": "All those five or six people whom we now consider the founding fathers have worn pretty well."
+     },
+     {
+      "t0": 515.01,
+      "t1": 517.01,
+      "speaker": "Becky Quick",
+      "text": "But you found Ben Franklin when?"
+     },
+     {
+      "t0": 517.01,
+      "t1": 520.15,
+      "speaker": "Becky Quick",
+      "text": "How young were you when you first came across what Ben Franklin had done?"
+     },
+     {
+      "t0": 520.15,
+      "t1": 522.09,
+      "speaker": "Charlie Munger",
+      "text": "Well, I think high school, yeah."
+     },
+     {
+      "t0": 523.95,
+      "t1": 526.9,
+      "speaker": "Becky Quick",
+      "text": "And that's when you started modeling yourself after some of those things?"
+     },
+     {
+      "t0": 526.87,
+      "t1": 529.83,
+      "speaker": "Charlie Munger",
+      "text": "I don't know when I started modeling myself after Franklin."
+     },
+     {
+      "t0": 529.99,
+      "t1": 533.69,
+      "speaker": "Charlie Munger",
+      "text": "But I certainly tried to model myself a little."
+     },
+     {
+      "t0": 533.87,
+      "t1": 540.75,
+      "speaker": "Charlie Munger",
+      "text": "I liked the mixture of financial life and regular life."
+     },
+     {
+      "t0": 542.13,
+      "t1": 545.19,
+      "speaker": "Charlie Munger",
+      "text": "And I couldn't copy."
+     },
+     {
+      "t0": 545.21,
+      "t1": 547.43,
+      "speaker": "Charlie Munger",
+      "text": "I didn't have any musical ability."
+     },
+     {
+      "t0": 548.55,
+      "t1": 555.81,
+      "speaker": "Charlie Munger",
+      "text": "And so Franklin was, he played four different musical instruments, one of which he invented."
+     },
+     {
+      "t0": 556.51,
+      "t1": 565.85,
+      "speaker": "Charlie Munger",
+      "text": "Well, this is a lot of musical ability that God suddenly left out of me, and so I can't do it."
+     },
+     {
+      "t0": 567.41,
+      "t1": 574.95,
+      "speaker": "Charlie Munger",
+      "text": "So I never made any ever-damnitate at Franklin's musical ability, but any other ability, of course, I tried to imitate it."
+     },
+     {
+      "t0": 575.29,
+      "t1": 578.29,
+      "speaker": "Becky Quick",
+      "text": "You started out in college at the University of Michigan."
+     },
+     {
+      "t0": 578.53,
+      "t1": 578.87,
+      "speaker": "Becky Quick",
+      "text": "Yes."
+     },
+     {
+      "t0": 578.87,
+      "t1": 584.12,
+      "speaker": "Becky Quick",
+      "text": "You were young when you went there because you would skip some time in grade school, and you went for mathematics."
+     },
+     {
+      "t0": 584.07,
+      "t1": 585.55,
+      "speaker": "Becky Quick",
+      "text": "Why'd you choose mathematics?"
+     },
+     {
+      "t0": 586.29,
+      "t1": 588.71,
+      "speaker": "Charlie Munger",
+      "text": "Because I could get an A in it without doing any work."
+     },
+     {
+      "t0": 592.43,
+      "t1": 593.95,
+      "speaker": "Charlie Munger",
+      "text": "That's why I took mathematics."
+     },
+     {
+      "t0": 595.99,
+      "t1": 597.58,
+      "speaker": "Becky Quick",
+      "text": "And then you shifted with time."
+     },
+     {
+      "t0": 597.53,
+      "t1": 598.08,
+      "speaker": "Becky Quick",
+      "text": "Yes, yes."
+     },
+     {
+      "t0": 598.07,
+      "t1": 599.49,
+      "speaker": "Becky Quick",
+      "text": "You did that for a couple of years."
+     },
+     {
+      "t0": 599.69,
+      "t1": 600.07,
+      "speaker": "Charlie Munger",
+      "text": "Yes."
+     },
+     {
+      "t0": 601.03,
+      "t1": 604.79,
+      "speaker": "Becky Quick",
+      "text": "And then World War II interrupted things."
+     },
+     {
+      "t0": 605.13,
+      "t1": 607.08,
+      "speaker": "Becky Quick",
+      "text": "You were 17 still when"
+     },
+     {
+      "t0": 607.03,
+      "t1": 607.08,
+      "speaker": "Charlie Munger",
+      "text": "the harbor happened."
+     },
+     {
+      "t0": 607.03,
+      "t1": 608.42,
+      "speaker": "Becky Quick",
+      "text": "Then I decided that"
+     },
+     {
+      "t0": 608.37,
+      "t1": 610.6,
+      "speaker": "Charlie Munger",
+      "text": "biology was not the proper science."
+     },
+     {
+      "t0": 610.55,
+      "t1": 622.97,
+      "speaker": "Charlie Munger",
+      "text": "to handle a war, or—geology was not the proper science to handle any war, and that obviously I had to start with physics."
+     },
+     {
+      "t0": 623.83,
+      "t1": 624.87,
+      "speaker": "Charlie Munger",
+      "text": "So I took physics."
+     },
+     {
+      "t0": 626.35,
+      "t1": 628.48,
+      "speaker": "Becky Quick",
+      "text": "Kelly - And then you focused on—"
+     },
+     {
+      "t0": 628.43,
+      "t1": 628.86,
+      "speaker": "Becky Quick",
+      "text": "Brien - No, I did"
+     },
+     {
+      "t0": 628.81,
+      "t1": 643.27,
+      "speaker": "Charlie Munger",
+      "text": "not take it very much, because as soon as I had mastered the first part of physics, I actually entered the airport corps as a private and marched around as some field in the middle of winter and slept in a tent."
+     },
+     {
+      "t0": 644.03,
+      "t1": 650.31,
+      "speaker": "Charlie Munger",
+      "text": "And I must say, it was pretty damn unpleasant to be outside in the winter, sleeping in a tent."
+     },
+     {
+      "t0": 650.31,
+      "t1": 653.93,
+      "speaker": "Charlie Munger",
+      "text": "Look, this is the middle of November where it's out in California."
+     },
+     {
+      "t0": 654.71,
+      "t1": 655.71,
+      "speaker": "Charlie Munger",
+      "text": "Look at it."
+     },
+     {
+      "t0": 655.71,
+      "t1": 657.03,
+      "speaker": "Becky Quick",
+      "text": "Yeah, this is pretty nice."
+     },
+     {
+      "t0": 657.07,
+      "t1": 662.19,
+      "speaker": "Charlie Munger",
+      "text": "Yes, and of course, I noticed that it was like that."
+     },
+     {
+      "t0": 662.67,
+      "t1": 664.21,
+      "speaker": "Charlie Munger",
+      "text": "And it wasn't like that at all."
+     },
+     {
+      "t0": 664.57,
+      "t1": 669.14,
+      "speaker": "Charlie Munger",
+      "text": "At the time, I was at Caltech, and it was the middle of the winter."
+     },
+     {
+      "t0": 669.09,
+      "t1": 675.43,
+      "speaker": "Charlie Munger",
+      "text": "and it was like this, and so I naturally thought this is better."
+     },
+     {
+      "t0": 677.07,
+      "t1": 679.19,
+      "speaker": "Becky Quick",
+      "text": "Yes, I understand why you moved permanently."
+     },
+     {
+      "t0": 679.41,
+      "t1": 684.09,
+      "speaker": "Charlie Munger",
+      "text": "Well, you understand why the whole nation moved."
+     },
+     {
+      "t0": 684.09,
+      "t1": 684.57,
+      "speaker": "Becky Quick",
+      "text": "Right."
+     },
+     {
+      "t0": 685.73,
+      "t1": 688.33,
+      "speaker": "Charlie Munger",
+      "text": "It moved south and west is what it moved."
+     },
+     {
+      "t0": 688.53,
+      "t1": 689.71,
+      "speaker": "Becky Quick",
+      "text": "It continues to do so."
+     },
+     {
+      "t0": 689.71,
+      "t1": 690.53,
+      "speaker": "Becky Quick",
+      "text": "Yes, yes."
+     },
+     {
+      "t0": 691.41,
+      "t1": 695.13,
+      "speaker": "Becky Quick",
+      "text": "So, Charlie, you were born on the first day of 1924."
+     },
+     {
+      "t0": 695.41,
+      "t1": 698.52,
+      "speaker": "Becky Quick",
+      "text": "You have seen a century of history."
+     },
+     {
+      "t0": 698.47,
+      "t1": 700.38,
+      "speaker": "Becky Quick",
+      "text": "And I wonder, do you ever stop?"
+     },
+     {
+      "t0": 700.37,
+      "t1": 706.63,
+      "speaker": "Charlie Munger",
+      "text": "Not only that, I lived in the aftermath of a previous century of history."
+     },
+     {
+      "t0": 707.39,
+      "t1": 718.77,
+      "speaker": "Charlie Munger",
+      "text": "In fact, you could argue that about 90 percent of the progress of man in civilization has occurred in the last two centuries."
+     },
+     {
+      "t0": 719.25,
+      "t1": 721.9,
+      "speaker": "Charlie Munger",
+      "text": "And that I lived in the immediate aftermath of one."
+     },
+     {
+      "t0": 721.85,
+      "t1": 729.01,
+      "speaker": "Charlie Munger",
+      "text": "And it was a very important cemetery, that cemetery that ended when I was born."
+     },
+     {
+      "t0": 729.76,
+      "t1": 743.0,
+      "speaker": "Charlie Munger",
+      "text": "Because in that, in that century, we figured out so very, very much that was quite important as a start."
+     },
+     {
+      "t0": 744.32,
+      "t1": 747.98,
+      "speaker": "Charlie Munger",
+      "text": "You stop to think about the technical revolution."
+     },
+     {
+      "t0": 748.42,
+      "t1": 750.29,
+      "speaker": "Charlie Munger",
+      "text": "It happened in that century."
+     },
+     {
+      "t0": 750.24,
+      "t1": 758.34,
+      "speaker": "Charlie Munger",
+      "text": "That's when they opened all these coal mines and created all these steam engines and so on."
+     },
+     {
+      "t0": 759.1,
+      "t1": 768.84,
+      "speaker": "Charlie Munger",
+      "text": "And so it was just, and of course that was what brought the economic system up, so man had enough leisure, had enough time to think when he wasn't getting enough food to eat."
+     },
+     {
+      "t0": 771.08,
+      "t1": 774.49,
+      "speaker": "Charlie Munger",
+      "text": "And so it was an amazing time to be born."
+     },
+     {
+      "t0": 774.44,
+      "t1": 780.4,
+      "speaker": "Charlie Munger",
+      "text": "And he was born in the place in that century where all the growth was going to occur."
+     },
+     {
+      "t0": 781.26,
+      "t1": 782.18,
+      "speaker": "Becky Quick",
+      "text": "The United States."
+     },
+     {
+      "t0": 782.22,
+      "t1": 793.89,
+      "speaker": "Charlie Munger",
+      "text": "The heyday of the British Empire, which was probably the most important empire that ever existed on Earth, ended about the time I was born."
+     },
+     {
+      "t0": 795.17,
+      "t1": 796.01,
+      "speaker": "Charlie Munger",
+      "text": "The heyday."
+     },
+     {
+      "t0": 796.55,
+      "t1": 798.21,
+      "speaker": "Charlie Munger",
+      "text": "You're a stamp collector."
+     },
+     {
+      "t0": 799.43,
+      "t1": 803.36,
+      "speaker": "Charlie Munger",
+      "text": "Pretty much the whole Earth was colored red or pink for the British Empire."
+     },
+     {
+      "t0": 803.31,
+      "t1": 816.07,
+      "speaker": "Charlie Munger",
+      "text": "It was a little stanky island in the North Sea, and that's what they created the most important settlements they had ever created."
+     },
+     {
+      "t0": 816.89,
+      "t1": 828.18,
+      "speaker": "Charlie Munger",
+      "text": "Now, they borrowed to help a leaf from the Greeks and the Romans and so forth to do it, but they did it nonetheless, and it was a very interesting thing."
+     },
+     {
+      "t0": 828.13,
+      "t1": 838.55,
+      "speaker": "Charlie Munger",
+      "text": "the idea that a system where 300 families owned half the land in England and when the winter"
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-munger-cnbc-final-2023.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-munger-cnbc-final-2023-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-munger-cnbc-final-2023.json",
+    "note": "2023년 11월, 멍거가 99세로 세상을 떠나기 2주 전 캘리포니아 자택에서 CNBC 베키 퀵과 한 마지막 인터뷰 앞부분 14분이에요. 멍거가 약 75%를 말해요. 0:00–0:56 베키의 소개 → 1:03 '변호사로 시작해 구루가 된 특이한 인생' → 1:38 여러 분야를 공부한 이유('I could see the power of it') → 1:50 '상위 1%였지만 천재는 아니었다' → 2:27 어릴 때부터 교과서를 머릿속으로 고쳤다 → 2:47 라틴어 선생님과 프로이트 → 3:54 인생 최고의 선생님 론 풀러(계약법) → 7:25 벤저민 프랭클린 → 9:35 미시간대에서 수학을 고른 이유 → 10:01 2차대전·육군 항공대·텐트 → 11:31 '한 세기를 살았다' → 13:02 대영제국. 자동 자막이라 틀린 곳이 있어요: horse of size=horse's ass(바보), devote=devout, Lon Walter=Lon Fuller, the harbor happened=Pearl Harbor happened, airport corps=Army Air Corps, ever-damnitate=attempt to imitate, cemetery=century(11:55, 12:01), stanky island=작은 섬. 'Kelly -', 'Brien -' 줄은 잡음이에요."
+   }
+  ],
+  "task": "이번 주 마지막 날은 찰리 멍거예요(이번 주: 애크먼→크레이머→드러켄밀러→버핏→멍거). 세상을 떠나기 2주 전, 자기 인생을 돌아보는 편안한 인터뷰예요. 출근길(8:30–9:00)에는 0:56–7:25(여러 분야를 공부한 이유 → '천재는 아니었다' → 라틴어 선생님과 프로이트 → 인생 최고의 선생님 론 풀러)를 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 7:25–14:00(벤저민 프랭클린 → 미시간대 수학 → 2차대전 텐트 생활 → 캘리포니아 → 한 세기의 역사)를 들어요. 'I could see the power of it', 'I just played the hand I was dealt', 'I was just awestruck by Lon Fuller', 'Because I could get an A in it without doing any work'가 나오는 부분을 잘 들어 보세요. 처음 56초는 베키의 소개라 건너뛰어도 돼요. 바쁘면 Part 1의 앞 5분(0:56–6:00)만 들어도 OK예요.",
+  "quiz": {
+   "q": "Why did Munger choose mathematics when he started at the University of Michigan? a) His father wanted him to be an engineer, b) He could get an A in it without doing any work, c) He wanted to become a physicist for the war",
+   "answer": "b) 'Because I could get an A in it without doing any work. That's why I took mathematics.'(9:46 근처) — 공부 안 해도 A가 나와서 골랐대요. 물리학은 전쟁이 시작된 뒤 '전쟁에는 물리학이 필요하다'며 나중에 들었어요(10:08 근처)."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Charlie Munger · CNBC, final interview with Becky Quick (Nov 2023)",
+  "sentences": [
+   {
+    "text": "It's certainly a peculiar example of one life.",
+    "ko": "제 인생은 확실히 좀 특이한 한 가지 사례예요.",
+    "t0": 65.74,
+    "t1": 69.62,
+    "track": 0
+   },
+   {
+    "text": "He went back and pulled down the textbook and taught himself algebra.",
+    "ko": "(프랭클린은) 다시 교과서를 꺼내 와서 대수학을 혼자 익혔어요.",
+    "t0": 468.89,
+    "t1": 472.15,
+    "track": 0
+   },
+   {
+    "text": "I liked the mixture of financial life and regular life.",
+    "ko": "저는 돈을 다루는 삶과 평범한 삶이 섞여 있는 게 좋았어요.",
+    "t0": 533.87,
+    "t1": 540.75,
+    "track": 0
+   },
+   {
+    "text": "Because I could get an A in it without doing any work.",
+    "ko": "공부 하나도 안 해도 A를 받을 수 있었으니까요.",
+    "t0": 586.29,
+    "t1": 588.71,
+    "track": 0
+   },
+   {
+    "text": "And so it was an amazing time to be born.",
+    "ko": "그래서 태어나기에 정말 놀라운 시대였어요.",
+    "t0": 771.08,
+    "t1": 774.49,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "How the Big Apple came to loathe Big Tech",
+  "url": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+  "source": "The Economist (text via Hindustan Times reprint)",
+  "section": "United States (Dec 16th 2026; HT reprint Dec 17th)",
+  "minutes": 5,
+  "summaryKo": "뉴욕시 의회가 12월 17일 아마존 같은 회사가 독립 배송업체를 쓰는 걸 제한하는 '배송 보호법'을 통과시킬 예정이에요(기사를 직접 고용하거나 UPS 같은 기존 업체를 쓰거나, 하청 통제를 줄여야 함). 블룸버그 시장 시절(2009–2013)엔 뉴욕이 기술 산업을 미래로 보고 인큐베이터·코넬 테크 캠퍼스를 지원했지만, 이후 관계가 틀어졌어요: 2018년 아마존 퀸스 제2본사 무산, 우버 차량 수 상한과 기사 최저임금, 2022년 에어비앤비 단기임대 규제(90% 이상 감소), 맘다니 시정부의 도어대시 1억 3,150만 달러 합의. 옹호론자들은 그래도 램프·칼시·리플렉션 AI 같은 유니콘이 나왔고 인재 때문에 기업이 떠나지 못한다고 하지만, 2025년 인구 감소, 정보 산업 일자리 3% 감소, AI가 도시 집적 효과를 약하게 할 가능성을 보면 자만하면 안 된다는 게 기사의 결론이에요. '이제 우리가 기득권(incumbent)'이라는 말이 핵심이에요.",
+  "excerpt": [
+   "AS THE CARTOON “View of the World from 9th Avenue” lampooned in 1976, New Yorkers tend to think of their city as the centre of the universe. That may help explain their uneasy relationship with Silicon Valley companies.",
+   "But city officials should not be overconfident. New York’s population shrank in 2025; economic growth has been sluggish. Since 2020 jobs in the information sector have fallen by 3%, says the Citizens Budget Commission, another think-tank. If Silicon Valley’s boldest predictions prove right, AI could weaken the benefits of clustering in cities. New York is at “an inflection point”, argues Seth Pinsky, who worked for Mr Bloomberg. “Incumbents are vulnerable, and we are now an incumbent.”"
+  ],
+  "tip": "기사 구조가 '과거(블룸버그: 기술=미래) → 전환(2018년 이후 갈등) → 반론(그래도 유니콘이 나온다) → 경고(자만하지 마라)' 순서예요. 문단 첫 문장(Not long ago… / Since Mr Bloomberg left office, however… / Defenders… observe… / But city officials should not…)만 먼저 읽으면 흐름이 잡혀요. NYT를 읽을 때도 같은 방법이 통해요."
+ },
+ "vocab": [
+  {
+   "word": "lampoon",
+   "meaning": "(풍자해서) 비웃다, 놀리다",
+   "example": "As the cartoon “View of the World from 9th Avenue” lampooned in 1976, New Yorkers tend to think of their city as the centre of the universe."
+  },
+  {
+   "word": "howl",
+   "meaning": "(강하게) 항의하다, 아우성치다",
+   "example": "Amazon has howled at the idea, arguing it will raise costs for consumers."
+  },
+  {
+   "word": "sour",
+   "meaning": "(관계가) 틀어지다, 나빠지다",
+   "example": "Since Mr Bloomberg left office, however, relations between America’s largest city and its most dynamic industry have soured."
+  },
+  {
+   "word": "ire",
+   "meaning": "분노, 노여움 (focus one's ire on ~ = ~에 화살을 돌리다)",
+   "example": "Lately, officials have focused their ire less on tech firms’ offices than on their services."
+  },
+  {
+   "word": "inflection point",
+   "meaning": "변곡점, 전환점",
+   "example": "New York is at “an inflection point”, argues Seth Pinsky."
+  },
+  {
+   "word": "incumbent",
+   "meaning": "기존 강자, 기득권자; 현직자",
+   "example": "“Incumbents are vulnerable, and we are now an incumbent.”"
+  },
+  {
+   "word": "play the hand you're dealt",
+   "meaning": "주어진 패(조건)로 최선을 다하다",
+   "example": "I just played the hand I was dealt in order to get as much advantage as I could. (Munger)"
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: New York wants Amazon and Uber to treat delivery workers better, but some people worry that strict rules will push tech companies away. Should a city protect workers even if it makes services more expensive?",
+  "question": "Do you use fast delivery (like Coupang Rocket Delivery) at home? What do you think about the workers who make it possible?",
+  "hint": "이런 표현을 써 보세요: I think the city is right to ... / On the other hand, if the rules are too strict, ... / In Korea, we use ... almost every day. / Fast delivery is convenient, but ... / A fair solution would be ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Munger says the best teacher of his life was Lon Fuller, who 'really changed my life.' Tell me about the best teacher you ever had — in school, medical school or your lab. What did he or she teach you, and how did it change you?",
+  "phrases": [
+   "The best teacher I ever had was ...",
+   "What I learned from him/her was ...",
+   "It really changed the way I ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. My best teacher was my pathology professor. He taught me to check everything twice. I still do it every day in the lab.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "chapter": "24. Dameon",
+  "pages": 1,
+  "note": "ch.24 Dameon — 데이먼은 주얼스 선생님 말을 전하러 루이스에게, 다시 선생님에게… 30층 계단을 몇 번이나 오르내려요. 정작 영화는 놓치고 연필까지 사라지죠. pupil(눈동자 / 학생) 말장난으로 시작해요. 'be right back', 'find out', 'take a deep breath', 'It just wasn't his day', 'mix-up' 같은 표현에 주목하세요. 책에서 24장(Dameon)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.24를 해요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
