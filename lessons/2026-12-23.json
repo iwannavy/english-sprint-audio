@@ -1,0 +1,1167 @@
+{
+ "date": "2026-12-23",
+ "theme": "Private credit & Fed risk · 사모대출의 '최악의 해'와 드러큰밀러가 경고하는 인플레이션·금리 리스크",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Stan Druckenmiller: Inside the mind of a legendary investor",
+    "show": "NBIM · In Good Company (Nov 6, 2024)",
+    "url": "https://www.nbim.no/en/news-and-insights/podcast/2024/stan-druckenmiller-inside-the-mind-of-a-legendary-investor/",
+    "minutes": 13,
+    "episodeUrl": "https://www.youtube.com/watch?v=AvKpoL6vub4",
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-druck-nbim-igc-20241106.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-druck-nbim-igc-20241106-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-druck-nbim-igc-20241106.json",
+    "note": "노르웨이 국부펀드(NBIM) CEO 니콜라이 탕엔(Nicolai Tangen)이 뉴욕에서 스탠 드러큰밀러를 인터뷰한 13분 핵심 구간(1:00–14:00)이에요. 드러큰밀러가 95%를 말해요. 0:00–0:44 금융여건과 연준 금리 인하의 아이러니 → 0:45–2:40 1970년대 인플레이션 재점화 우려('연준이 너무 일찍 승리를 선언했다') → 3:05–5:12 연준의 연착륙 집착과 포워드 가이던스의 함정('틀렸을 때 생각을 바꾸는 게 내 성과 비결') → 6:07–9:20 미국 재정적자·국채 경매 리스크('어떻게 파산하나? 천천히, 그러다 갑자기') → 9:20–10:07 미국채 숏 포지션 → 10:08–13:00 증시 주도주 쏠림('노란불'), AI 투자와 젊은 애널리스트들이 엔비디아를 찾아낸 이야기.",
+    "transcript": [
+     {
+      "t0": 1.09,
+      "t1": 17.73,
+      "speaker": "Stan Druckenmiller",
+      "text": "That there's an economic problem anytime in the next three to six months I would also say I'm revealing now that I'm more on the market animal than an economist that we look at financial conditions They've been Very very loose."
+     },
+     {
+      "t0": 17.73,
+      "t1": 22.27,
+      "speaker": "Stan Druckenmiller",
+      "text": "I mean there is looser looser than they were when the Fed actually started tightening."
+     },
+     {
+      "t0": 22.61,
+      "t1": 39.65,
+      "speaker": "Stan Druckenmiller",
+      "text": "They've tightened considerably in the last 4 or 5 weeks, ironically, ever since the Fed cut, because the dollar has rallied, and obviously interest rates have gone up, but they're still quite above normal."
+     },
+     {
+      "t0": 40.45,
+      "t1": 43.77,
+      "speaker": "Stan Druckenmiller",
+      "text": "So that's pretty much the data we're looking at."
+     },
+     {
+      "t0": 44.79,
+      "t1": 58.99,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'd say the other thing I'm focused on, I've been obsessed with whether we were in the 70s, really since 2021, when this whole inflationary episode started."
+     },
+     {
+      "t0": 62.43,
+      "t1": 78.95,
+      "speaker": "Stan Druckenmiller",
+      "text": "And I'd say two years ago, or a year and a half ago, I was very confident that inflation was going to come down, which I was right on, but I was worried about the economy, which I was completely wrong on."
+     },
+     {
+      "t0": 80.33,
+      "t1": 92.61,
+      "speaker": "Stan Druckenmiller",
+      "text": "More recently, and you can take this with a grain of salt, since I had one right and one wrong there, I've switched to being more worried about inflation going forward than the economy itself."
+     },
+     {
+      "t0": 92.75,
+      "t1": 93.95,
+      "speaker": "Stan Druckenmiller",
+      "text": "Why do I say that?"
+     },
+     {
+      "t0": 95.11,
+      "t1": 102.2,
+      "speaker": "Stan Druckenmiller",
+      "text": "If we go back to the 70s, there was an episode with OPEC that set off an inflation."
+     },
+     {
+      "t0": 102.15,
+      "t1": 109.51,
+      "speaker": "Stan Druckenmiller",
+      "text": "You had a recession, and inflation came down, I think, from about 8 to 3."
+     },
+     {
+      "t0": 111.01,
+      "t1": 111.58,
+      "speaker": "Stan Druckenmiller",
+      "text": "And then it went"
+     },
+     {
+      "t0": 111.53,
+      "t1": 112.19,
+      "speaker": "Nicolai Tangen",
+      "text": "back up again."
+     },
+     {
+      "t0": 112.49,
+      "t1": 112.89,
+      "speaker": "Stan Druckenmiller",
+      "text": "Yes."
+     },
+     {
+      "t0": 113.41,
+      "t1": 120.01,
+      "speaker": "Stan Druckenmiller",
+      "text": "And what bothered me and what I have wanted to see, you're exactly right, it went back up again."
+     },
+     {
+      "t0": 120.01,
+      "t1": 127.33,
+      "speaker": "Stan Druckenmiller",
+      "text": "It went back up again, and the number of months would correlate to the bottom being right about now."
+     },
+     {
+      "t0": 128.73,
+      "t1": 138.45,
+      "speaker": "Stan Druckenmiller",
+      "text": "So, this is my confidence a year, a year and a half ago was we're going to have that period where we came down again and then we'd see."
+     },
+     {
+      "t0": 139.29,
+      "t1": 144.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "And I'm a little worried that the Fed has declared victory too early."
+     },
+     {
+      "t0": 144.89,
+      "t1": 150.05,
+      "speaker": "Stan Druckenmiller",
+      "text": "I don't have conviction like I had in 21 that inflation was going to go up."
+     },
+     {
+      "t0": 150.05,
+      "t1": 154.34,
+      "speaker": "Stan Druckenmiller",
+      "text": "That's when the money supply was growing 40% and all sorts of things were happening."
+     },
+     {
+      "t0": 154.29,
+      "t1": 160.29,
+      "speaker": "Stan Druckenmiller",
+      "text": "But I also don't have conviction that they've snuffed this thing out and won the battle."
+     },
+     {
+      "t0": 160.69,
+      "t1": 176.23,
+      "speaker": "Stan Druckenmiller",
+      "text": "And they cut 50 basis points with credit spreads tight, gold at new highs, equities roaring, no sign of weakness, material weakness in the economy."
+     },
+     {
+      "t0": 176.23,
+      "t1": 177.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "Of course, there are some spots."
+     },
+     {
+      "t0": 179.47,
+      "t1": 183.36,
+      "speaker": "Stan Druckenmiller",
+      "text": "That just makes me nervous that this thing could turn up again."
+     },
+     {
+      "t0": 183.31,
+      "t1": 184.61,
+      "speaker": "Stan Druckenmiller",
+      "text": "What would make you turn up again?"
+     },
+     {
+      "t0": 184.61,
+      "t1": 185.49,
+      "speaker": "Stan Druckenmiller",
+      "text": "What would be the factors?"
+     },
+     {
+      "t0": 186.43,
+      "t1": 192.99,
+      "speaker": "Stan Druckenmiller",
+      "text": "I think what I just said, easing into financial conditions, let's say Trump wins."
+     },
+     {
+      "t0": 194.91,
+      "t1": 204.05,
+      "speaker": "Stan Druckenmiller",
+      "text": "If Trump wins, you could have animal spirits from the business community who are dying for deregulation."
+     },
+     {
+      "t0": 205.01,
+      "t1": 210.55,
+      "speaker": "Stan Druckenmiller",
+      "text": "You could have tariffs, which are on the margin, inflationary."
+     },
+     {
+      "t0": 211.45,
+      "t1": 223.79,
+      "speaker": "Stan Druckenmiller",
+      "text": "Immigration has been a great boon to this country, maybe not the way it was done, but it certainly enabled us to have growth without inflation and labor materially the last two or three years."
+     },
+     {
+      "t0": 224.23,
+      "t1": 233.43,
+      "speaker": "Stan Druckenmiller",
+      "text": "So the combination of animal spirits, recovery doing better than it is, I'm just open-minded to it."
+     },
+     {
+      "t0": 233.83,
+      "t1": 238.6,
+      "speaker": "Stan Druckenmiller",
+      "text": "Why is it so urgent for the central bank to cut, given this?"
+     },
+     {
+      "t0": 238.55,
+      "t1": 248.09,
+      "speaker": "Stan Druckenmiller",
+      "text": "Honestly, I don't take the nefarious view that Powell is doing it for quote-unquote political reasons."
+     },
+     {
+      "t0": 248.73,
+      "t1": 264.18,
+      "speaker": "Stan Druckenmiller",
+      "text": "I do think he's obsessed with the soft landing and I think he's obsessed with his legacy and having made the mistake he made in 21 and he's being egged on by other economists in the press."
+     },
+     {
+      "t0": 264.13,
+      "t1": 274.39,
+      "speaker": "Stan Druckenmiller",
+      "text": "Because to me, the Fed's job is to avoid the big, big mistakes, like the 70s, like the great financial crisis, like the big inflation we just had."
+     },
+     {
+      "t0": 275.13,
+      "t1": 288.26,
+      "speaker": "Stan Druckenmiller",
+      "text": "But all this fine-tuning and worrying about a soft landing, that is not the job of the Fed in my opinion, it's to maximize employment for the long term, not for the next three months or the next four months."
+     },
+     {
+      "t0": 288.21,
+      "t1": 302.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "But I think the Fed's obsession with nailing this so-called soft landing, I would remind everybody that the reason we're having a landing is because they let inflation go from two to nine percent."
+     },
+     {
+      "t0": 303.05,
+      "t1": 305.97,
+      "speaker": "Stan Druckenmiller",
+      "text": "So there was no need for a landing for 20 years."
+     },
+     {
+      "t0": 306.13,
+      "t1": 309.77,
+      "speaker": "Stan Druckenmiller",
+      "text": "But I think that's what they're obsessed with."
+     },
+     {
+      "t0": 309.77,
+      "t1": 311.91,
+      "speaker": "Stan Druckenmiller",
+      "text": "I don't know."
+     },
+     {
+      "t0": 312.27,
+      "t1": 315.49,
+      "speaker": "Stan Druckenmiller",
+      "text": "Well, how much of a problem is the forward guidance?"
+     },
+     {
+      "t0": 316.03,
+      "t1": 317.69,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's a huge problem."
+     },
+     {
+      "t0": 318.65,
+      "t1": 323.01,
+      "speaker": "Stan Druckenmiller",
+      "text": "My friend Jim Grant says they're forward guidance dependent, not data dependent."
+     },
+     {
+      "t0": 324.41,
+      "t1": 329.79,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's a problem because once you do forward guidance, you eliminate your optionality."
+     },
+     {
+      "t0": 330.03,
+      "t1": 330.23,
+      "speaker": "Stan Druckenmiller",
+      "text": "Yeah."
+     },
+     {
+      "t0": 330.71,
+      "t1": 337.21,
+      "speaker": "Stan Druckenmiller",
+      "text": "And I think Nikolai, you and I being in this business, we know we have to change our mind when we're wrong."
+     },
+     {
+      "t0": 337.41,
+      "t1": 337.87,
+      "speaker": "Stan Druckenmiller",
+      "text": "Yeah."
+     },
+     {
+      "t0": 338.29,
+      "t1": 344.83,
+      "speaker": "Stan Druckenmiller",
+      "text": "This Fed has shown over and over again that they think if They change their mind, they're losing credibility."
+     },
+     {
+      "t0": 345.41,
+      "t1": 349.27,
+      "speaker": "Stan Druckenmiller",
+      "text": "So it makes them have their hands tied behind their back."
+     },
+     {
+      "t0": 349.61,
+      "t1": 350.93,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'm wrong all the time."
+     },
+     {
+      "t0": 350.93,
+      "t1": 356.33,
+      "speaker": "Stan Druckenmiller",
+      "text": "I think my record is mainly because when I'm wrong, I changed my mind."
+     },
+     {
+      "t0": 356.33,
+      "t1": 358.81,
+      "speaker": "Stan Druckenmiller",
+      "text": "Not that I'm always right, I'm certainly not."
+     },
+     {
+      "t0": 360.11,
+      "t1": 365.25,
+      "speaker": "Stan Druckenmiller",
+      "text": "Forward guidance seems to tie them into positions where, and eliminate flexibility they need."
+     },
+     {
+      "t0": 366.91,
+      "t1": 369.54,
+      "speaker": "Stan Druckenmiller",
+      "text": "How big a problem is the budget deficit?"
+     },
+     {
+      "t0": 369.49,
+      "t1": 376.13,
+      "speaker": "Stan Druckenmiller",
+      "text": "As a practitioner, it's something I can't be obsessed with on a three to six-month basis."
+     },
+     {
+      "t0": 376.65,
+      "t1": 384.99,
+      "speaker": "Stan Druckenmiller",
+      "text": "As an American, it's something I'm really obsessed with because debt to GDP can't go up forever."
+     },
+     {
+      "t0": 385.17,
+      "t1": 392.54,
+      "speaker": "Stan Druckenmiller",
+      "text": "And to me, we have a reckoning, but I don't know how to time when that's going to take place."
+     },
+     {
+      "t0": 392.49,
+      "t1": 403.19,
+      "speaker": "Stan Druckenmiller",
+      "text": "I will say that because of the reserve currency, we've been permitted to engage in behavior that say the Brits couldn't have behaved in."
+     },
+     {
+      "t0": 403.63,
+      "t1": 405.93,
+      "speaker": "Stan Druckenmiller",
+      "text": "There's a new term I have, getting Liz trust."
+     },
+     {
+      "t0": 406.47,
+      "t1": 414.11,
+      "speaker": "Stan Druckenmiller",
+      "text": "We haven't been Liz trust because we are the reserve currency, even though if you look at everything we're doing, it's much more radical than the Brits we're doing."
+     },
+     {
+      "t0": 415.65,
+      "t1": 419.67,
+      "speaker": "Stan Druckenmiller",
+      "text": "What's that old saying, how do you go bankrupt slowly and then suddenly?"
+     },
+     {
+      "t0": 421.01,
+      "t1": 429.27,
+      "speaker": "Stan Druckenmiller",
+      "text": "Running deficits with full employment, basically it's 7% of GDP is a recipe that can't last forever."
+     },
+     {
+      "t0": 429.83,
+      "t1": 437.81,
+      "speaker": "Stan Druckenmiller",
+      "text": "One of the reasons we haven't paid for it is in COVID, the entire private sector, 80% of individuals refinance their mortgages."
+     },
+     {
+      "t0": 437.87,
+      "t1": 443.8,
+      "speaker": "Stan Druckenmiller",
+      "text": "So the average mortgage rate is still under 4%, even though at the margin it got to 8%."
+     },
+     {
+      "t0": 443.75,
+      "t1": 445.8,
+      "speaker": "Stan Druckenmiller",
+      "text": "Corporations termed out their debt."
+     },
+     {
+      "t0": 445.75,
+      "t1": 450.27,
+      "speaker": "Stan Druckenmiller",
+      "text": "But that stuff rolls over in 25 and 26."
+     },
+     {
+      "t0": 450.93,
+      "t1": 459.31,
+      "speaker": "Stan Druckenmiller",
+      "text": "If we're going to have a problem, it's probably more like late 25, early 26, but you just don't know."
+     },
+     {
+      "t0": 459.55,
+      "t1": 468.55,
+      "speaker": "Nicolai Tangen",
+      "text": "And what is it that can create this kind of trust moment where people suddenly change their mind in terms of the price they want to have to lend money to the US?"
+     },
+     {
+      "t0": 468.63,
+      "t1": 470.29,
+      "speaker": "Stan Druckenmiller",
+      "text": "It could be a failed auction."
+     },
+     {
+      "t0": 470.53,
+      "t1": 478.67,
+      "speaker": "Stan Druckenmiller",
+      "text": "It could be if the Fed is wrong about inflation and it turns back up again because there are easing financial conditions into a melt up."
+     },
+     {
+      "t0": 480.03,
+      "t1": 494.71,
+      "speaker": "Stan Druckenmiller",
+      "text": "If they were to have to start increasing interest rates again, which is why I think they should be so cautious about their optionality, now that they've forward guided to a series of cuts, that could cause it."
+     },
+     {
+      "t0": 495.75,
+      "t1": 501.51,
+      "speaker": "Stan Druckenmiller",
+      "text": "My best guess would be a failed auction, but honestly, it could be six months, it could be six years."
+     },
+     {
+      "t0": 501.91,
+      "t1": 503.36,
+      "speaker": "Stan Druckenmiller",
+      "text": "I just don't know."
+     },
+     {
+      "t0": 503.31,
+      "t1": 505.63,
+      "speaker": "Stan Druckenmiller",
+      "text": "So if rates start to go up, how high can they go?"
+     },
+     {
+      "t0": 506.49,
+      "t1": 516.79,
+      "speaker": "Stan Druckenmiller",
+      "text": "Well that's a great question because right now the 10-year, I guess it's around 4.5, it can go to nominal GDP."
+     },
+     {
+      "t0": 517.01,
+      "t1": 530.92,
+      "speaker": "Stan Druckenmiller",
+      "text": "So let's say inflation went to 4, 4.5 and real growth was 2.5 or 3, 10-year could go to 6 or 7, I'm not predicting that, but that would be consistent if things, if inflation The pollution"
+     },
+     {
+      "t0": 530.87,
+      "t1": 535.87,
+      "speaker": "Stan Druckenmiller",
+      "text": "did turn back up again and the economy wasn't weakening, I think you could get there."
+     },
+     {
+      "t0": 536.17,
+      "t1": 536.63,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's interesting."
+     },
+     {
+      "t0": 536.63,
+      "t1": 538.11,
+      "speaker": "Stan Druckenmiller",
+      "text": "That's what happened in the 70s."
+     },
+     {
+      "t0": 538.11,
+      "t1": 546.05,
+      "speaker": "Stan Druckenmiller",
+      "text": "The bond market didn't really respond until we went back up from like 3 to 12 and then it responded in spades."
+     },
+     {
+      "t0": 546.69,
+      "t1": 553.87,
+      "speaker": "Stan Druckenmiller",
+      "text": "Again, I'm not predicting this, but as a practitioner, I'm very open-minded to it and I've got a cycle on my radar."
+     },
+     {
+      "t0": 554.17,
+      "t1": 556.02,
+      "speaker": "Stan Druckenmiller",
+      "text": "Well, you say you make the most money from"
+     },
+     {
+      "t0": 555.97,
+      "t1": 557.27,
+      "speaker": "Nicolai Tangen",
+      "text": "Fed mistakes."
+     },
+     {
+      "t0": 557.51,
+      "t1": 559.33,
+      "speaker": "Nicolai Tangen",
+      "text": "So is this the way you opposition now?"
+     },
+     {
+      "t0": 560.31,
+      "t1": 562.81,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'm short pawns."
+     },
+     {
+      "t0": 565.23,
+      "t1": 568.51,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'm not like mega short."
+     },
+     {
+      "t0": 569.39,
+      "t1": 571.59,
+      "speaker": "Stan Druckenmiller",
+      "text": "I actually had good timing for once."
+     },
+     {
+      "t0": 571.59,
+      "t1": 573.77,
+      "speaker": "Stan Druckenmiller",
+      "text": "I shorted them literally the day the Fed cut."
+     },
+     {
+      "t0": 575.25,
+      "t1": 577.31,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's been an easy ride."
+     },
+     {
+      "t0": 577.77,
+      "t1": 579.73,
+      "speaker": "Stan Druckenmiller",
+      "text": "Since then, I should have been much bigger."
+     },
+     {
+      "t0": 580.21,
+      "t1": 586.69,
+      "speaker": "Stan Druckenmiller",
+      "text": "Now that they move so much, I'm a little worried about if anything being too big."
+     },
+     {
+      "t0": 586.71,
+      "t1": 588.24,
+      "speaker": "Stan Druckenmiller",
+      "text": "But yeah, no, that's the way I'm positioned."
+     },
+     {
+      "t0": 588.19,
+      "t1": 596.79,
+      "speaker": "Stan Druckenmiller",
+      "text": "And if I thought what we are talking about was happening and I don't see a sign of it yet, I'm just open-minded to it, I would be much bigger."
+     },
+     {
+      "t0": 596.79,
+      "t1": 602.63,
+      "speaker": "Stan Druckenmiller",
+      "text": "I'm like 25% NAV short 10-year equivalent."
+     },
+     {
+      "t0": 607.9,
+      "t1": 609.1,
+      "speaker": "Nicolai Tangen",
+      "text": "Stan, moving on to the stock market."
+     },
+     {
+      "t0": 609.54,
+      "t1": 613.18,
+      "speaker": "Nicolai Tangen",
+      "text": "The leadership is very narrow, it's led by not so many stocks."
+     },
+     {
+      "t0": 613.6,
+      "t1": 615.5,
+      "speaker": "Nicolai Tangen",
+      "text": "Just how do you read this narrow leadership?"
+     },
+     {
+      "t0": 618.37,
+      "t1": 623.78,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's never been great, but the leadership's not as narrow as it was last April."
+     },
+     {
+      "t0": 623.73,
+      "t1": 628.93,
+      "speaker": "Stan Druckenmiller",
+      "text": "So you're starting to get some broadening out, the financials are doing better."
+     },
+     {
+      "t0": 631.42,
+      "t1": 632.86,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's not great."
+     },
+     {
+      "t0": 633.36,
+      "t1": 646.12,
+      "speaker": "Stan Druckenmiller",
+      "text": "We've never had a bear market start without the leadership narrowing and it's narrowing enough that you're starting to get toward a necessary condition being satisfied."
+     },
+     {
+      "t0": 646.86,
+      "t1": 653.29,
+      "speaker": "Stan Druckenmiller",
+      "text": "But it's early, but it's a yellow light, it's not a red light."
+     },
+     {
+      "t0": 653.24,
+      "t1": 655.04,
+      "speaker": "Stan Druckenmiller",
+      "text": "That's how I read it."
+     },
+     {
+      "t0": 655.7,
+      "t1": 656.85,
+      "speaker": "Stan Druckenmiller",
+      "text": "So how do you think the"
+     },
+     {
+      "t0": 656.8,
+      "t1": 659.3,
+      "speaker": "Nicolai Tangen",
+      "text": "tech sector will develop?"
+     },
+     {
+      "t0": 661.43,
+      "t1": 663.31,
+      "speaker": "Nicolai Tangen",
+      "text": "What kind of science are you seeing there?"
+     },
+     {
+      "t0": 666.04,
+      "t1": 669.93,
+      "speaker": "Stan Druckenmiller",
+      "text": "The AI boom is going unabated, Nicole."
+     },
+     {
+      "t0": 669.93,
+      "t1": 690.26,
+      "speaker": "Stan Druckenmiller",
+      "text": "I think the private sector just sees it as an existential threat to their business if they don't spend money on it because if they don't spend money on it and their competitors do and their competitors are right, they're going to have a big,"
+     },
+     {
+      "t0": 690.21,
+      "t1": 698.8,
+      "speaker": "Stan Druckenmiller",
+      "text": "big competitive problem and of course the hyperscalers, they're all in and their demand is just continuing."
+     },
+     {
+      "t0": 698.75,
+      "t1": 710.85,
+      "speaker": "Stan Druckenmiller",
+      "text": "So, look, you've got very rich prices in the tech sector, stuff like Apple selling 25 or 30 times earnings."
+     },
+     {
+      "t0": 710.89,
+      "t1": 714.05,
+      "speaker": "Stan Druckenmiller",
+      "text": "It's certainly not growing at 25% or 30%."
+     },
+     {
+      "t0": 717.59,
+      "t1": 722.31,
+      "speaker": "Stan Druckenmiller",
+      "text": "But we don't have that much exposure to the tech sector, and we're not shorted."
+     },
+     {
+      "t0": 722.33,
+      "t1": 724.83,
+      "speaker": "Stan Druckenmiller",
+      "text": "So I'm not really involved because..."
+     },
+     {
+      "t0": 724.89,
+      "t1": 726.36,
+      "speaker": "Stan Druckenmiller",
+      "text": "But you were very early"
+     },
+     {
+      "t0": 726.31,
+      "t1": 727.36,
+      "speaker": "Nicolai Tangen",
+      "text": "into it."
+     },
+     {
+      "t0": 727.31,
+      "t1": 730.63,
+      "speaker": "Nicolai Tangen",
+      "text": "How do you spot these early trends?"
+     },
+     {
+      "t0": 731.15,
+      "t1": 732.29,
+      "speaker": "Nicolai Tangen",
+      "text": "What is it that you look at?"
+     },
+     {
+      "t0": 734.75,
+      "t1": 740.51,
+      "speaker": "Stan Druckenmiller",
+      "text": "Honestly, I've got young, really good analysts here."
+     },
+     {
+      "t0": 740.61,
+      "t1": 741.09,
+      "speaker": "Stan Druckenmiller",
+      "text": "Yeah."
+     },
+     {
+      "t0": 741.11,
+      "t1": 743.19,
+      "speaker": "Stan Druckenmiller",
+      "text": "A lot of people have a lot of young analysts."
+     },
+     {
+      "t0": 743.37,
+      "t1": 746.09,
+      "speaker": "Stan Druckenmiller",
+      "text": "Who are on top of things and they started."
+     },
+     {
+      "t0": 747.73,
+      "t1": 753.45,
+      "speaker": "Stan Druckenmiller",
+      "text": "We noticed about three or four years ago that the kids go to Stanford and MIT."
+     },
+     {
+      "t0": 754.25,
+      "t1": 757.03,
+      "speaker": "Stan Druckenmiller",
+      "text": "The engineers were shifting from crypto to AI."
+     },
+     {
+      "t0": 757.75,
+      "t1": 759.49,
+      "speaker": "Stan Druckenmiller",
+      "text": "that was the first sign."
+     },
+     {
+      "t0": 760.37,
+      "t1": 766.57,
+      "speaker": "Stan Druckenmiller",
+      "text": "Then my young partners started talking more and more about AI."
+     },
+     {
+      "t0": 767.19,
+      "t1": 769.07,
+      "speaker": "Stan Druckenmiller",
+      "text": "I asked them how to play it."
+     },
+     {
+      "t0": 769.99,
+      "t1": 777.15,
+      "speaker": "Stan Druckenmiller",
+      "text": "They mentioned a company called NVIDIA, which I thought was a gaming company I hadn't done work on in a long time."
+     },
+     {
+      "t0": 778.85,
+      "t1": 780,
+      "speaker": "Stan Druckenmiller",
+      "text": "I bought a pretty good"
+     }
+    ]
+   }
+  ],
+  "task": "수요일은 스탠 드러큰밀러의 NBIM In Good Company 인터뷰(13분)예요! 오늘 이코노미스트 사모대출 기사(고금리·끈적한 인플레이션·AI)와 주제가 완벽하게 이어져요. 출근길(8:30–9:00)에는 Part 1(0:00–6:06: 1970년대 인플레이션 재점화 우려 → 연준의 연착륙 집착 → 포워드 가이던스의 함정)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 Part 2(6:07–13:00: 미국 재정적자와 국채 경매 리스크 → 미국채 숏 → 증시 쏠림과 엔비디아 발굴 일화)를 들어요. 'declared victory too early', 'eliminate your optionality', 'slowly and then suddenly', 'a yellow light, not a red light'가 나오는 부분을 잘 들어 보세요. 바쁘면 앞 6분(0:00–6:06, Part 1)만 들어도 OK예요.",
+  "quiz": {
+   "q": "In Part 1, why does Stan Druckenmiller say the Fed's 'forward guidance' is a huge problem? a) It makes bond yields fall too fast, b) It eliminates their optionality and makes them afraid to change their mind, c) It confuses retail investors in the stock market",
+   "answer": "b) 'Once you do forward guidance, you eliminate your optionality... This Fed has shown over and over again that they think if they change their mind, they're losing credibility.'(5:24–5:45 근처) — 포워드 가이던스 때문에 유연성(optionality)을 잃고, 틀렸을 때도 신뢰를 잃을까 봐 입장을 못 바꾸게 된다고 지적해요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Stan Druckenmiller · NBIM In Good Company (Nov 6, 2024)",
+  "sentences": [
+   {
+    "text": "And I'm a little worried that the Fed has declared victory too early.",
+    "ko": "그리고 저는 연준이 너무 일찍 승리를 선언한 건 아닌지 조금 걱정돼요.",
+    "t0": 139.29,
+    "t1": 144.59,
+    "track": 0
+   },
+   {
+    "text": "It's a problem because once you do forward guidance, you eliminate your optionality.",
+    "ko": "포워드 가이던스를 제시하는 순간 선택의 여지(유연성)를 스스로 없애 버리기 때문에 문제예요.",
+    "t0": 324.41,
+    "t1": 329.79,
+    "track": 0
+   },
+   {
+    "text": "I think my record is mainly because when I'm wrong, I changed my mind.",
+    "ko": "제 투자 성과는 주로 제가 틀렸을 때 생각을 바꿨기 때문이라고 봐요.",
+    "t0": 350.93,
+    "t1": 356.33,
+    "track": 0
+   },
+   {
+    "text": "What's that old saying, how do you go bankrupt slowly and then suddenly?",
+    "ko": "그 옛말 있잖아요. 어떻게 파산하느냐고? 천천히, 그러다 갑자기.",
+    "t0": 415.65,
+    "t1": 419.67,
+    "track": 0
+   },
+   {
+    "text": "The engineers were shifting from crypto to AI.",
+    "ko": "엔지니어들이 암호화폐에서 AI로 옮겨 가고 있었어요.",
+    "t0": 754.25,
+    "t1": 757.03,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "How private credit toughed out its annus horribilis",
+  "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+  "source": "The Economist",
+  "section": "Finance & economics",
+  "minutes": 15,
+  "summaryKo": "2025년 말부터 기업 파산과 AI에 대한 우려가 겹치면서 2조 4천억 달러 규모의 private credit(사모대출) 시장에 위기감이 퍼졌어요. 하지만 개인투자자의 환매 요구가 집중된 BDCs(기업개발회사)는 환매 한도와 대출금 상환 구조 덕분에 위기를 비교적 잘 견뎌냈어요. 기관투자자들의 자금 유입도 계속됐지만, 금리 상승으로 여러 산업에서 default rate(채무불이행률)가 높아지고 있어요. 운용사들은 과거의 낮은 realised loss rate(실현손실률)를 근거로 자신감을 보이지만, 앞으로 소프트웨어 기업들의 대출 만기가 돌아오면서 다시 위기가 불거질 가능성도 남아 있어요.",
+  "excerpt": [
+   "There are few offices in the world where a quick whip-round can raise $150m. Blackstone’s building on New York’s Park Avenue is one of them. Around 25 senior employees at the alternative-asset titan coughed up that sum in early 2026 to invest in a private-credit fund run by the firm. They hoped that putting their own money into the product, which makes loans to privately held companies, would stop retail investors pulling theirs, amid a brewing crisis of confidence.",
+   "Whether that impressive record holds in an era of costlier borrowing is another matter. Even the most bullish private-credit managers admit software companies are not out of the woods as AI keeps improving. PitchBook, a data firm, recently calculated from June data that $117bn of loans held by BDCs would fall due by the end of 2028, 21% of it owed by software borrowers. If those firms’ private-equity owners are not prepared to inject cash into the businesses, then private-credit default rates could keep ticking higher. That could give jittery retail holders fresh cause to seek the exit."
+  ],
+  "tip": "두 번째 문단 마지막의 ‘So where are things now?’를 기준으로 위기의 발단과 그 이후의 분석을 나눠 읽어 보세요. 중반부에서는 In the event가 예상과 실제 결과의 차이를, 후반부에서는 Yet과 Whether가 필자의 유보적인 판단을 어떻게 드러내는지 살펴보세요. 특히 환매에 대응할 능력과 대출에서 실제 손실이 발생할 가능성을 구분하면 논리가 훨씬 선명해져요.",
+  "argumentFlow": [
+   "1. 위기의 발단 — 기업 파산과 AI의 소프트웨어 산업 위협으로 불안이 커지고, 개인투자자들이 환매를 요구하자 블랙스톤 임원들까지 사재를 투입해요.",
+   "2. 위기를 견딘 이유 — BDCs가 전체 시장에서 차지하는 비중이 제한적이고, 환매 한도와 대출금 상환 일정이 대체로 맞물려 대규모 자금 유출을 감당할 수 있었어요.",
+   "3. 안도감 속의 경고 신호 — 기관투자자의 자금 유입은 계속되지만, 고금리의 영향으로 여러 산업에서 채무불이행률이 상승해요. 운용사들은 과거의 낮은 실현손실률을 들어 우려를 달래요.",
+   "4. 앞으로의 시험대 — 차입 비용이 높아진 환경에서도 과거의 실적이 유지될지는 불확실해요. 특히 소프트웨어 기업의 대출 만기와 사모펀드 소유주의 자금 지원 여부가 중요한 변수예요."
+  ],
+  "intensiveSentences": [
+   {
+    "en": "They hoped that putting their own money into the product, which makes loans to privately held companies, would stop retail investors pulling theirs, amid a brewing crisis of confidence.",
+    "chunks": [
+     {
+      "en": "They hoped that",
+      "ko": "그들은 ~하기를 바랐어요"
+     },
+     {
+      "en": "putting their own money into the product,",
+      "ko": "자신들의 돈을 그 금융상품에 넣는 것이"
+     },
+     {
+      "en": "which makes loans to privately held companies,",
+      "ko": "그 상품은 비상장기업에 대출을 해 주는데요"
+     },
+     {
+      "en": "would stop retail investors pulling theirs,",
+      "ko": "개인투자자들이 자기 돈을 빼는 것을 막아 주기를요"
+     },
+     {
+      "en": "amid a brewing crisis of confidence.",
+      "ko": "신뢰의 위기가 서서히 고조되는 가운데요"
+     }
+    ],
+    "grammarPoint": "that절 안에서 동명사구 putting their own money into the product가 주어이고 would stop이 동사예요. 중간의 which절은 the product에 부가 설명을 붙여요. stop A (from) -ing에서 영국 영어에서는 from을 생략할 수 있고, theirs는 their money를 대신해요.",
+    "nuance": "putting their own money와 pulling theirs가 서로 반대 방향의 자금 이동을 간결하게 보여 줘요. brewing은 문제가 수면 아래에서 점차 커지고 있다는 느낌을 줘요.",
+    "ko": "신뢰의 위기가 고조되자 이들은 비상장기업에 대출해 주는 이 펀드에 자신들이 직접 돈을 넣으면 개인투자자들이 돈을 빼는 것을 막을 수 있으리라 기대했어요."
+   },
+   {
+    "en": "With $325bn of investor cash at the end of 2025, or 13% of total private-credit assets according to Preqin, a data provider, BDCs were never likely to topple the whole industry.",
+    "chunks": [
+     {
+      "en": "With $325bn of investor cash at the end of 2025,",
+      "ko": "2025년 말 기준 투자자 자금이 3,250억 달러로"
+     },
+     {
+      "en": "or 13% of total private-credit assets",
+      "ko": "즉 전체 사모대출 자산의 13%에 해당하는 규모로"
+     },
+     {
+      "en": "according to Preqin, a data provider,",
+      "ko": "데이터 제공업체 프레킨에 따르면 말이에요"
+     },
+     {
+      "en": "BDCs were never likely",
+      "ko": "BDCs는 애초부터 가능성이 낮았어요"
+     },
+     {
+      "en": "to topple the whole industry.",
+      "ko": "업계 전체를 무너뜨릴 가능성이요"
+     }
+    ],
+    "grammarPoint": "문두의 With + 명사구가 주절의 판단에 배경과 근거를 제공해요. or는 앞의 금액을 비율로 다시 설명하는 동격의 의미예요. 긴 수식어를 걷어 내면 BDCs were never likely to topple the whole industry라는 뼈대가 남아요.",
+    "nuance": "never likely는 가능성이 처음부터 낮았다는 사후적 평가를 담고 있어요. topple은 건물이나 정권이 무너지는 모습을 연상시키며 앞 문단의 edifice와 연결돼요.",
+    "ko": "데이터 제공업체 프레킨에 따르면 2025년 말 BDCs에 들어온 투자자 자금은 3,250억 달러로 전체 사모대출 자산의 13%에 그쳤기 때문에, BDCs가 업계 전체를 무너뜨릴 가능성은 애초부터 낮았어요."
+   },
+   {
+    "en": "So long as the borrowers are paying what they owe, fund managers can use those debt repayments to meet the outflows.",
+    "chunks": [
+     {
+      "en": "So long as",
+      "ko": "~하는 한"
+     },
+     {
+      "en": "the borrowers are paying",
+      "ko": "차입자들이 갚고 있는 한"
+     },
+     {
+      "en": "what they owe,",
+      "ko": "자신들이 갚아야 할 돈을요"
+     },
+     {
+      "en": "fund managers can use those debt repayments",
+      "ko": "펀드 운용사들은 그 상환금을 사용할 수 있어요"
+     },
+     {
+      "en": "to meet the outflows.",
+      "ko": "자금 유출에 대응하기 위해서요"
+     }
+    ],
+    "grammarPoint": "So long as는 조건을 나타내는 접속사로 as long as와 같은 의미예요. what they owe는 선행사를 포함하는 관계대명사 what이 이끄는 명사절로 paying의 목적어예요. 마지막 to부정사는 상환금을 사용하는 목적을 나타내요.",
+    "nuance": "문장의 핵심은 첫 세 단어에 있어요. 차입자가 정상적으로 돈을 갚아야 환매에 대응할 수 있다는 조건이 붙어 있어 후반부의 채무불이행 문제를 미리 암시해요.",
+    "ko": "차입자들이 갚아야 할 돈을 정상적으로 상환하는 한, 펀드 운용사들은 그 상환금으로 투자자들의 자금 인출에 대응할 수 있어요."
+   },
+   {
+    "en": "BDC managers prefer their own narrower measure of bad debt, which they euphemistically call “non-accruals”, but a similar deterioration shows up there, too.",
+    "chunks": [
+     {
+      "en": "BDC managers prefer",
+      "ko": "BDC 운용사들은 선호해요"
+     },
+     {
+      "en": "their own narrower measure of bad debt,",
+      "ko": "범위를 더 좁게 잡은 자체 부실채권 지표를요"
+     },
+     {
+      "en": "which they euphemistically call “non-accruals”,",
+      "ko": "그들이 완곡하게 ‘이자 미계상 대출’이라고 부르는 지표인데요"
+     },
+     {
+      "en": "but a similar deterioration",
+      "ko": "하지만 비슷한 악화 양상이"
+     },
+     {
+      "en": "shows up there, too.",
+      "ko": "그 지표에서도 나타나요"
+     }
+    ],
+    "grammarPoint": "which는 앞의 measure를 가리키며 call A B 구조에서 목적어 A의 역할을 해요. but 뒤에는 새로운 주어 a similar deterioration과 동사 shows up이 나와요. there는 앞서 언급한 운용사들의 자체 지표를 가리켜요.",
+    "nuance": "euphemistically는 필자의 비판적 시선을 드러내는 부사예요. non-accruals라는 회계 용어가 부실의 심각성을 부드럽게 들리게 한다는 점을 꼬집으면서, 그 지표조차 악화되고 있다고 지적해요.",
+    "ko": "BDC 운용사들은 부실채권의 범위를 더 좁게 잡아 완곡하게 ‘이자 미계상 대출’이라고 부르는 자체 지표를 선호하지만, 그 지표에서도 비슷한 악화 추세가 나타나요."
+   },
+   {
+    "en": "Whether that impressive record holds in an era of costlier borrowing is another matter.",
+    "chunks": [
+     {
+      "en": "Whether that impressive record holds",
+      "ko": "그 인상적인 실적이 유지될지는"
+     },
+     {
+      "en": "in an era of costlier borrowing",
+      "ko": "차입 비용이 더 높아진 시대에도요"
+     },
+     {
+      "en": "is another matter.",
+      "ko": "별개의 문제예요"
+     }
+    ],
+    "grammarPoint": "Whether로 시작하는 명사절 전체가 문장의 주어예요. holds는 주어절 안의 동사이고, is가 문장 전체의 본동사예요. Whether A is another matter라는 구조를 통째로 익혀 두면 긴 논설문에서도 필자의 판단을 빠르게 찾을 수 있어요.",
+    "nuance": "that impressive record는 앞에서 언급한 장기 연간 실현손실률 1%라는 실적을 가리켜요. impressive로 성과를 인정한 뒤 another matter로 미래에 대한 의구심을 절제해서 표현해요.",
+    "ko": "차입 비용이 더 높아진 시대에도 그 인상적인 실적을 유지할 수 있을지는 별개의 문제예요."
+   },
+   {
+    "en": "PitchBook, a data firm, recently calculated from June data that $117bn of loans held by BDCs would fall due by the end of 2028, 21% of it owed by software borrowers.",
+    "chunks": [
+     {
+      "en": "PitchBook, a data firm,",
+      "ko": "데이터 업체 피치북은"
+     },
+     {
+      "en": "recently calculated from June data",
+      "ko": "최근 6월 자료를 토대로 계산했어요"
+     },
+     {
+      "en": "that $117bn of loans held by BDCs",
+      "ko": "BDCs가 보유한 대출 중 1,170억 달러어치가"
+     },
+     {
+      "en": "would fall due by the end of 2028,",
+      "ko": "2028년 말까지 만기가 돌아올 것이라고요"
+     },
+     {
+      "en": "21% of it owed by software borrowers.",
+      "ko": "그 금액의 21%는 소프트웨어 기업들이 갚아야 하는 돈이에요"
+     }
+    ],
+    "grammarPoint": "held by BDCs는 loans를 뒤에서 꾸미는 과거분사구예요. would는 과거 시점인 calculated에서 바라본 미래를 나타내요. 마지막의 21% of it owed by software borrowers는 명사구와 과거분사로 이루어진 독립분사구문으로, 앞의 금액에 관한 추가 정보를 제공해요.",
+    "nuance": "it은 대출 건수가 아니라 1,170억 달러라는 총액을 받아요. 기사에서 금액 뒤에 이런 압축 구문이 나오면 전체 중 특정 집단이 차지하는 비중에 주목해 보세요.",
+    "ko": "데이터 업체 피치북이 최근 6월 자료를 토대로 계산한 결과, BDCs가 보유한 대출 중 1,170억 달러어치가 2028년 말까지 만기를 맞으며, 이 가운데 21%는 소프트웨어 기업들이 갚아야 하는 대출이에요."
+   }
+  ],
+  "keyExpressions": [
+   {
+    "term": "cough up",
+    "meaningKo": "마지못해 돈을 내놓다, 큰돈을 선뜻 내놓다",
+    "contextEn": "Around 25 senior employees at the alternative-asset titan coughed up that sum in early 2026 to invest in a private-credit fund run by the firm.",
+    "usageTip": "돈을 내는 부담이나 금액의 크기를 익살스럽게 강조할 때 써요. 이 기사에서는 임원들이 실제로 마지못해 냈다고 단정할 필요는 없어요. 예문은 The airline finally coughed up the compensation.이에요."
+   },
+   {
+    "term": "in the event",
+    "meaningKo": "막상 일이 벌어지고 보니, 실제로는",
+    "contextEn": "In the event, few funds buckled.",
+    "usageTip": "앞에서 우려나 예상을 설명한 뒤 실제 결과를 소개할 때 유용한 영국식 표현이에요. 예문은 We expected a lengthy debate. In the event, everyone agreed.예요."
+   },
+   {
+    "term": "tap bond markets",
+    "meaningKo": "채권시장에서 자금을 조달하다",
+    "contextEn": "They can tap bond markets and bank credit lines for extra cash at a pinch.",
+    "usageTip": "tap 뒤에 자금이나 자원의 원천을 놓으면 이를 활용한다는 뜻이 돼요. 예문은 The company may tap bond markets to finance its expansion.이에요."
+   },
+   {
+    "term": "at a pinch",
+    "meaningKo": "급한 경우에는, 필요하다면 어떻게든",
+    "contextEn": "They can tap bond markets and bank credit lines for extra cash at a pinch.",
+    "usageTip": "평소에는 쓰지 않더라도 급할 때 활용할 수 있는 대안을 말할 때 써요. 미국 영어에서는 in a pinch도 자주 써요. 예문은 We could use the meeting room as an office at a pinch.예요."
+   },
+   {
+    "term": "meet outflows",
+    "meaningKo": "자금 유출에 대응하다, 인출에 필요한 자금을 충당하다",
+    "contextEn": "So long as the borrowers are paying what they owe, fund managers can use those debt repayments to meet the outflows.",
+    "usageTip": "금융 기사에서 meet는 필요한 돈이나 의무를 충당한다는 뜻으로 자주 쓰여요. 예문은 The fund sold liquid assets to meet outflows.예요."
+   },
+   {
+    "term": "give someone breathing room",
+    "meaningKo": "누군가에게 숨 돌릴 여유를 주다",
+    "contextEn": "To fund managers, it is just an innocent way of giving companies breathing room.",
+    "usageTip": "재정적 압박이나 촉박한 일정에서 벗어날 시간을 벌어 준다고 말할 때 자연스러워요. 예문은 The extension gave the team some breathing room.이에요."
+   },
+   {
+    "term": "be out of the woods",
+    "meaningKo": "위험한 고비를 넘기다, 안심할 수 있는 상태가 되다",
+    "contextEn": "Even the most bullish private-credit managers admit software companies are not out of the woods as AI keeps improving.",
+    "usageTip": "상황이 나아졌어도 여전히 위험이 남아 있다는 뜻으로 부정형과 yet을 함께 자주 써요. 예문은 Sales have recovered, but we are not out of the woods yet.이에요."
+   },
+   {
+    "term": "fall due",
+    "meaningKo": "상환 기한이 되다, 만기가 돌아오다",
+    "contextEn": "PitchBook, a data firm, recently calculated from June data that $117bn of loans held by BDCs would fall due by the end of 2028, 21% of it owed by software borrowers.",
+    "usageTip": "대출금이나 채권, 청구서 등을 주어로 두고 지급 기한을 설명할 때 쓰는 격식 있는 표현이에요. 예문은 Several large loans fall due next March.예요."
+   }
+  ],
+  "toneAndRhetoric": "제목의 toughed out은 힘든 시기를 악착같이 버텼다는 구어적 표현이고, annus horribilis는 ‘끔찍한 한 해’를 뜻하는 라틴어예요. 두 표현을 나란히 놓아 격식과 구어체가 어우러지는 이코노미스트 특유의 유머를 만들어요. 첫 문단에서는 1억 5천만 달러를 동료들끼리 돈을 걷는 whip-round로 묘사해 월가의 엄청난 부를 익살스럽게 보여 줘요. 후반부의 Yet some cockroaches may still be lurking은 앞서 제이미 다이먼이 언급한 바퀴벌레 비유를 다시 불러와 아직 드러나지 않은 부실을 경고해요. 마지막에는 may와 could 같은 표현으로 위험의 가능성을 열어 두면서도 위기의 재발을 단정하지 않는 신중한 어조를 유지해요.",
+  "comprehensionQuiz": [
+   {
+    "question": "Which development would most directly undermine the mechanism that helped private BDCs cope with redemption requests?",
+    "choices": [
+     "A growing number of borrowers fail to repay their loans on schedule.",
+     "Institutional investors increase their allocations to private credit.",
+     "More BDCs gain access to bank credit lines.",
+     "Investors submit fewer new redemption requests each quarter."
+    ],
+    "answer": "A growing number of borrowers fail to repay their loans on schedule.",
+    "explanationKo": "BDCs는 연간 환매 가능 규모와 매년 만기가 돌아오는 대출 규모가 각각 약 20%라는 점을 활용해요. 하지만 이 구조가 작동하려면 실제로 상환금이 들어와야 해요. 차입자들의 상환이 지연되면 환매에 필요한 현금이 부족해질 수 있어요."
+   },
+   {
+    "question": "Why does the author discuss both rising default rates and historically low realised losses?",
+    "choices": [
+     "To demonstrate that credit-rating agencies have consistently miscalculated defaults.",
+     "To establish that higher interest rates have no effect on private lenders.",
+     "To explain why managers remain confident while questioning whether past experience will hold under new conditions.",
+     "To argue that payment in kind always leads to a permanent loss of capital."
+    ],
+    "answer": "To explain why managers remain confident while questioning whether past experience will hold under new conditions.",
+    "explanationKo": "이자를 원금에 더해 나중에 갚는 방식도 신용평가사 기준으로는 채무불이행에 해당할 수 있어요. 운용사들이 낮은 과거 실현손실률을 근거로 자신감을 보이는 이유예요. 필자는 차입 비용이 높아진 환경에서도 같은 성과가 이어질지 의문을 제기해요."
+   },
+   {
+    "question": "What is the rhetorical purpose of returning to software companies in the final paragraph after noting their relatively low default rate?",
+    "choices": [
+     "To suggest that the recovery in software share prices guarantees debt repayment.",
+     "To show that current indicators may understate risks that could emerge when loans mature.",
+     "To imply that software companies have already caused most private-credit losses.",
+     "To establish that private-equity owners are legally obliged to rescue their companies."
+    ],
+    "answer": "To show that current indicators may understate risks that could emerge when loans mature.",
+    "explanationKo": "현재 소프트웨어 업종의 채무불이행률은 상대적으로 낮지만, AI의 발전에 따른 사업 위험은 남아 있어요. 앞으로 만기가 돌아오는 대출에서 소프트웨어 기업의 비중도 상당해요. 필자는 현재의 안정과 미래의 상환 능력 사이에 시차가 있을 수 있음을 보여 줘요."
+   }
+  ],
+  "outputDrill": {
+   "task": "사모대출 시장이 이번 위기를 견딜 수 있었던 이유와 아직 남아 있는 위험을 아래 표현 3개를 활용해 영어 2~3문장으로 요약해 보세요. 시간이 부족한 날에는 be out of the woods를 사용해 아직 안심하기 이르다는 뜻의 영어 한 문장만 소리 내어 말해 보세요.",
+   "targetExpressions": [
+    "meet outflows",
+    "be out of the woods",
+    "fall due"
+   ],
+   "modelAnswer": "Redemption limits and regular loan repayments helped private-credit funds meet outflows during the panic. But the industry is not out of the woods yet. As more loans fall due, struggling software companies may need fresh capital to repay their debts.",
+   "minimum": "시간이 부족한 날에는 ‘The private-credit industry is not out of the woods yet.’ 한 문장만 두 번 소리 내어 읽어 보세요."
+  },
+  "intensiveMeta": {
+   "model": "gpt-6.3-astra",
+   "generatedAt": "2026-12-23T06:44:23+0900",
+   "validation": "ok"
+  }
+ },
+ "vocab": [
+  {
+   "word": "tough out",
+   "meaning": "(어려운 시기를) 끝까지 버텨 내다, 견뎌 내다",
+   "example": "How private credit toughed out its annus horribilis. (The Economist)"
+  },
+  {
+   "word": "cough up",
+   "meaning": "(마지못해·큰돈을) 척 내놓다, 토해 내다",
+   "example": "Around 25 senior employees coughed up $150m to invest in a private-credit fund."
+  },
+  {
+   "word": "declare victory too early",
+   "meaning": "너무 일찍 승리를 선언하다 (방심하다)",
+   "example": "I'm a little worried that the Fed has declared victory too early. (Druckenmiller)"
+  },
+  {
+   "word": "optionality",
+   "meaning": "선택권, 상황에 따라 방향을 바꿀 수 있는 유연성",
+   "example": "Once you do forward guidance, you eliminate your optionality. (Druckenmiller)"
+  },
+  {
+   "word": "take ~ with a grain of salt",
+   "meaning": "~을 액면 그대로 믿지 않고 감안해서(에누리해서) 듣다",
+   "example": "You can take this with a grain of salt, since I had one right and one wrong there."
+  },
+  {
+   "word": "out of the woods",
+   "meaning": "위험·난국에서 완전히 벗어난",
+   "example": "Even the most bullish managers admit software companies are not out of the woods."
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: Stan Druckenmiller says his investing record comes mainly from changing his mind when he is wrong, not from always being right. Describe a time—in investing, hospital lab work, or daily life—when you changed your mind after seeing new evidence, or explain why changing your mind is hard.",
+  "question": "What helps you notice quickly when an earlier assumption is wrong?",
+  "hint": "이런 표현을 써 보세요: I used to think that ... / When new evidence came in, I realized ... / It's hard to change your mind because ... / Keeping optionality matters because ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Both today's Economist article and Stan Druckenmiller warn about stubborn inflation and higher interest rates testing borrowers and markets. If you were explaining to a friend why rising rates can expose hidden risks ('cockroaches'), what would you say?",
+  "phrases": [
+   "When interest rates stay higher for longer, ...",
+   "What looks safe in a boom can turn shaky when ...",
+   "That's why I prefer to stay open-minded and ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. When interest rates rise, borrowing becomes much more expensive. Some companies that looked fine suddenly struggle to pay their debts. As investors, we need to stay flexible and change our mind when facts change.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "pages": 1,
+  "note": "ch.27 Joy — 도시락을 깜빡한 조이가 데이먼의 점심을 몰래 먹고, 봉지와 포장지와 사과 심을 다른 아이들 책상에 올려놔요. 아무도 눈치채지 못하지만… 마지막 문단이 진짜 벌이에요. 'forget(두고 오다)', 'ruin(망치다)', 'not waste any time(지체 없이 바로 하다)', 'gobble up(게걸스럽게 먹다)' 같은 표현에 주목하세요. 책에서 27장(Joy)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.27을 해요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
