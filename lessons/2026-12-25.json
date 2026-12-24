@@ -1,0 +1,736 @@
+{
+ "date": "2026-12-25",
+ "theme": "0°C Superconductors & Li Lu's Buffett 'Buffet' Story · 0°C 초전도체 돌파구, 그리고 버핏을 뷔페로 착각한 리루",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Li Lu: Homecoming at Columbia & Lessons from 37 Years (F.K. Tang Series)",
+    "show": "Columbia University · F.K. Tang Speaker Series",
+    "url": "https://www.youtube.com/watch?v=hRTg9Lqgxmo&t=978s",
+    "minutes": 14,
+    "episodeUrl": "https://www.youtube.com/watch?v=hRTg9Lqgxmo",
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-lilu-columbia-tang.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-lilu-columbia-tang-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-lilu-columbia-tang.json",
+    "note": "히말라야 캐피털(Himalaya Capital) 창업자 리루(Li Lu)가 모교 컬럼비아 대학 F.K. 탕 강연 시리즈에서 한 기조연설 14분 구간(원본 16:18–30:00)이에요. 리루가 97% 이상 직접 말해요. 0:00–2:40 1989년 영어 한마디 못 하고 돈 한 푼 없이 125번가에 섰던 기억과 컬럼비아 대학 → 2:40–5:55 미국 건국 250주년, 이민과 통합의 힘, '난민(refugee)'에서 '이민자(immigrant)'로 마인드셋 전환 → 5:55–8:40 학자금 대출을 갚으려 포스터의 'Buffett'을 공짜 뷔페(buffet)로 착각해 들어갔다가 워런 버핏을 만나 가치투자자가 된 일화 → 8:40–10:00 찰리 멍거와의 운명적 만남과 20년 우정 → 10:00–13:42 미국적 가치의 성공과 인종 통합의 과제.",
+    "transcript": [
+     {
+      "t0": 0.67,
+      "t1": 2.05,
+      "speaker": "Li Lu",
+      "text": "Thank you, Professor."
+     },
+     {
+      "t0": 4.71,
+      "t1": 9.81,
+      "speaker": "Li Lu",
+      "text": "So this is a really wonderful homecoming in a sense."
+     },
+     {
+      "t0": 10.83,
+      "t1": 14.19,
+      "speaker": "Li Lu",
+      "text": "In this particular, I was walking in earlier today."
+     },
+     {
+      "t0": 14.73,
+      "t1": 31.85,
+      "speaker": "Li Lu",
+      "text": "I was struck by the location of this, and I remember that clearly at 125th Street, not far from where I lived at the time, exactly now, 37 years ago."
+     },
+     {
+      "t0": 32.19,
+      "t1": 49.39,
+      "speaker": "Li Lu",
+      "text": "Right in that corner is when I was wondering, all the questions, some of you might be wondering at the time, it is in the fall of 1989, I just really arrived, transported from China, and I have no idea what I'm gonna do."
+     },
+     {
+      "t0": 50.35,
+      "t1": 64.51,
+      "speaker": "Li Lu",
+      "text": "And I was standing in that crossroad, literally lost, everybody is a rushing by, walking very fast, speak a strange language called English, which I knew nothing about."
+     },
+     {
+      "t0": 65.73,
+      "t1": 69.79,
+      "speaker": "Li Lu",
+      "text": "And I was lost in my own thoughts and also in my way."
+     },
+     {
+      "t0": 70.37,
+      "t1": 74.13,
+      "speaker": "Li Lu",
+      "text": "And I was wandering to myself, where the hell I am?"
+     },
+     {
+      "t0": 74.71,
+      "t1": 76.89,
+      "speaker": "Li Lu",
+      "text": "Where I came from, where I'm going?"
+     },
+     {
+      "t0": 77.93,
+      "t1": 80.43,
+      "speaker": "Li Lu",
+      "text": "Now understand that those are the three questions."
+     },
+     {
+      "t0": 80.59,
+      "t1": 83.36,
+      "speaker": "Li Lu",
+      "text": "Who you are, where do we come from, where do we go?"
+     },
+     {
+      "t0": 83.31,
+      "t1": 90.69,
+      "speaker": "Li Lu",
+      "text": "The questions humanity has asked ourselves for a couple hundred thousand years ever since Homo Sapien."
+     },
+     {
+      "t0": 91.31,
+      "t1": 101.11,
+      "speaker": "Li Lu",
+      "text": "To me, 37 years ago, in that corner around here, it was literally my survival question."
+     },
+     {
+      "t0": 101.83,
+      "t1": 102.91,
+      "speaker": "Li Lu",
+      "text": "I have no idea."
+     },
+     {
+      "t0": 102.95,
+      "t1": 104.93,
+      "speaker": "Li Lu",
+      "text": "I wasn't here voluntarily."
+     },
+     {
+      "t0": 105.43,
+      "t1": 107.84,
+      "speaker": "Li Lu",
+      "text": "I recently lost home."
+     },
+     {
+      "t0": 107.79,
+      "t1": 116.09,
+      "speaker": "Li Lu",
+      "text": "I was on the National Most Wanted List for my role as a student protest leader in Tiananmen Square."
+     },
+     {
+      "t0": 117.17,
+      "t1": 124.75,
+      "speaker": "Li Lu",
+      "text": "And I was transported here, didn't speak the language, didn't understand what's going on and didn't know anybody."
+     },
+     {
+      "t0": 124.79,
+      "t1": 126.09,
+      "speaker": "Li Lu",
+      "text": "Of course, I don't have a penny."
+     },
+     {
+      "t0": 127.19,
+      "t1": 132.42,
+      "speaker": "Li Lu",
+      "text": "And so, but I was wondering those questions exactly in the right place."
+     },
+     {
+      "t0": 132.37,
+      "t1": 138.57,
+      "speaker": "Li Lu",
+      "text": "that is the edge of a Columbia University, which literally saved me."
+     },
+     {
+      "t0": 139.83,
+      "t1": 158.23,
+      "speaker": "Li Lu",
+      "text": "I was enrolled through Jonathan Cole's help into American Language Program and learned the language, went to Columbia College, law school and business school, which led to a series of things to why I am today."
+     },
+     {
+      "t0": 158.89,
+      "t1": 166.85,
+      "speaker": "Li Lu",
+      "text": "And it is really no accident that this should happen here, Colombia and in America."
+     },
+     {
+      "t0": 166.87,
+      "t1": 171.01,
+      "speaker": "Li Lu",
+      "text": "Now, this year, obviously, is the 250 years anniversary of this country."
+     },
+     {
+      "t0": 171.73,
+      "t1": 195.65,
+      "speaker": "Li Lu",
+      "text": "Imagine 250 years ago, a group of colonists, two and a half million people, 20 percent of them are African slaves, but really take on the mightiest power and rising British to declare independence, to build a new nation of people coming from different ethnicities,"
+     },
+     {
+      "t0": 195.67,
+      "t1": 198.41,
+      "speaker": "Li Lu",
+      "text": "different backgrounds, different religious persuasions."
+     },
+     {
+      "t0": 198.91,
+      "t1": 211.01,
+      "speaker": "Li Lu",
+      "text": "United in one simple idea is enshrined in our founding documentation that our man created equal endowed by the unalienable right."
+     },
+     {
+      "t0": 211.33,
+      "t1": 218.43,
+      "speaker": "Li Lu",
+      "text": "Nobody can take it away including the government, and among them life, liberty, and pursuit of happiness."
+     },
+     {
+      "t0": 220.25,
+      "t1": 240.79,
+      "speaker": "Li Lu",
+      "text": "And on the basis of that set of ideas came 250 years of unbelievable transformation and led to this country into the most powerful country and the richest country and populous country in the world, in history, 250 years later."
+     },
+     {
+      "t0": 241.77,
+      "t1": 246.79,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "Now, what really accounted to then a dramatic, meteoric rise?"
+     },
+     {
+      "t0": 248.61,
+      "t1": 255.05,
+      "speaker": "Li Lu",
+      "text": "Immigration and integration has to account for a big part of that reason."
+     },
+     {
+      "t0": 255.73,
+      "t1": 262.53,
+      "speaker": "Li Lu",
+      "text": "Almost all of the 340 million people are descendants of immigrants, or immigrants themselves."
+     },
+     {
+      "t0": 262.71,
+      "t1": 264.71,
+      "speaker": "Li Lu",
+      "text": "I'm sure many of them in this room are."
+     },
+     {
+      "t0": 265.75,
+      "t1": 284.67,
+      "speaker": "Li Lu",
+      "text": "Somehow, we are able to integrate all of that into a common country, into a combination with a common set of ideas that if you leave pleasure or allegiance to it, then you could become American."
+     },
+     {
+      "t0": 285.87,
+      "t1": 289.57,
+      "speaker": "Li Lu",
+      "text": "Now that realization is so powerful."
+     },
+     {
+      "t0": 289.79,
+      "t1": 294.68,
+      "speaker": "Li Lu",
+      "text": "That was the single most important transforming power or in my personal life, at the"
+     },
+     {
+      "t0": 294.63,
+      "t1": 295.15,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "time."
+     },
+     {
+      "t0": 296.77,
+      "t1": 297.56,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "The minute I"
+     },
+     {
+      "t0": 297.51,
+      "t1": 308.25,
+      "speaker": "Li Lu",
+      "text": "realize that I'm not here as a political refugee and have no home to go, my official status is called stateless alien."
+     },
+     {
+      "t0": 308.97,
+      "t1": 310.11,
+      "speaker": "Li Lu",
+      "text": "Whatever that means."
+     },
+     {
+      "t0": 310.71,
+      "t1": 313.33,
+      "speaker": "Li Lu",
+      "text": "It didn't reply for anything pleasant or optimistic."
+     },
+     {
+      "t0": 314.61,
+      "t1": 335.45,
+      "speaker": "Li Lu",
+      "text": "But the minute I transform my own mentality from a refugee has no home to go back, into a immigrant and a following on the first step of hundreds of millions people in pursuing this broadly defined idea of American dream."
+     },
+     {
+      "t0": 335.79,
+      "t1": 352.71,
+      "speaker": "Li Lu",
+      "text": "It is enormously enormously empowering and of course the country really build institutions and the cultures they're able to successfully integrate not an immigrant to all those people to integrate into a past was success."
+     },
+     {
+      "t0": 353.81,
+      "t1": 359.77,
+      "speaker": "Li Lu",
+      "text": "In my own cases, it really started right here at Columbia and also at business school."
+     },
+     {
+      "t0": 360.39,
+      "t1": 379.59,
+      "speaker": "Li Lu",
+      "text": "Two years into my Columbia journey, and I was still now that I'm really immigrant, I need to think about how to make a living and pay off all the mounting student loans, And so, which is really enormous for somebody who grew up in a communist country,"
+     },
+     {
+      "t0": 380.49,
+      "t1": 382.25,
+      "speaker": "Li Lu",
+      "text": "never know much about capitalism."
+     },
+     {
+      "t0": 383.13,
+      "t1": 387.21,
+      "speaker": "Li Lu",
+      "text": "And so I ask everybody that, how do you make money?"
+     },
+     {
+      "t0": 387.23,
+      "t1": 388.93,
+      "speaker": "Li Lu",
+      "text": "How do you make a living in this country?"
+     },
+     {
+      "t0": 389.67,
+      "t1": 401.9,
+      "speaker": "Li Lu",
+      "text": "And one day there was one person, I think it was from a business school, that gave me a poster and said, look, here is a lecture about making money."
+     },
+     {
+      "t0": 401.85,
+      "t1": 407.11,
+      "speaker": "Li Lu",
+      "text": "and I look at it, I said, okay, something talking about making money over buffet."
+     },
+     {
+      "t0": 408.21,
+      "t1": 409.33,
+      "speaker": "Li Lu",
+      "text": "Free lunch is good."
+     },
+     {
+      "t0": 409.81,
+      "t1": 411.67,
+      "speaker": "Li Lu",
+      "text": "So I said, I have nothing to lose."
+     },
+     {
+      "t0": 412.27,
+      "t1": 414.95,
+      "speaker": "Li Lu",
+      "text": "If nothing else, I'll take the box of angel leaf."
+     },
+     {
+      "t0": 415.75,
+      "t1": 420.89,
+      "speaker": "Li Lu",
+      "text": "So I went into a room just like this at a business school at the time."
+     },
+     {
+      "t0": 421.81,
+      "t1": 430.71,
+      "speaker": "Li Lu",
+      "text": "But as I enter into the room, I was standing in the back, as you are standing, and I look around, and there's no lunch."
+     },
+     {
+      "t0": 432.7,
+      "t1": 433.92,
+      "speaker": "Li Lu",
+      "text": "No lunch to serve."
+     },
+     {
+      "t0": 434.52,
+      "t1": 436.64,
+      "speaker": "Li Lu",
+      "text": "So I asked around, I said, where is the buffet?"
+     },
+     {
+      "t0": 437.36,
+      "t1": 444.42,
+      "speaker": "Li Lu",
+      "text": "To somebody pointing to someone standing at the podium, he said, he is Mr. Buffett."
+     },
+     {
+      "t0": 445.94,
+      "t1": 446.56,
+      "speaker": "Li Lu",
+      "text": "Okay."
+     },
+     {
+      "t0": 447.16,
+      "t1": 450.88,
+      "speaker": "Li Lu",
+      "text": "Why somebody would be boaty enough to call himself free lunch?"
+     },
+     {
+      "t0": 453.07,
+      "t1": 460.31,
+      "speaker": "Li Lu",
+      "text": "So I figure that there has to have something that he to say that it's better than lunch."
+     },
+     {
+      "t0": 461.91,
+      "t1": 462.59,
+      "speaker": "Li Lu",
+      "text": "So I stayed."
+     },
+     {
+      "t0": 463.57,
+      "t1": 475.46,
+      "speaker": "Li Lu",
+      "text": "Now that lecture at Columbia Business School, by the way it was the first time Warren came back to speak since he graduated, utterly transformed"
+     },
+     {
+      "t0": 475.41,
+      "t1": 476.59,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "my life."
+     },
+     {
+      "t0": 478.05,
+      "t1": 479.92,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "And it turned me into a"
+     },
+     {
+      "t0": 479.87,
+      "t1": 486.31,
+      "speaker": "Li Lu",
+      "text": "devoted value investor as I am today, 34-35 years later."
+     },
+     {
+      "t0": 487.75,
+      "t1": 514.35,
+      "speaker": "Li Lu",
+      "text": "I started investing when I was a student a year after I studied thoroughly about to verify now what he said is true and doable and use some of the loans with free cash flow and I don't have to pay back until I graduate and that's the float right for those business school student so that's the beginning."
+     },
+     {
+      "t0": 514.99,
+      "t1": 518.67,
+      "speaker": "Li Lu",
+      "text": "And 34 years later, I've not done anything else."
+     },
+     {
+      "t0": 520.66,
+      "t1": 522.7,
+      "speaker": "Li Lu",
+      "text": "But that's the power of this country."
+     },
+     {
+      "t0": 522.72,
+      "t1": 528.16,
+      "speaker": "Li Lu",
+      "text": "It takes you into it, and the institutions that really reward meritocracy."
+     },
+     {
+      "t0": 528.32,
+      "t1": 549.63,
+      "speaker": "Li Lu",
+      "text": "And seven years after I started my firm, which I started almost a year after I graduated, I got a fatal encounter with Charlie Munger, who was four or five hours of a conversation that Charlie decided to take me"
+     },
+     {
+      "t0": 549.58,
+      "t1": 551.91,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "as a partner"
+     },
+     {
+      "t0": 551.86,
+      "t1": 560.32,
+      "speaker": "Li Lu",
+      "text": "and the investing in the fund have become the largest investor and has forced become a mentor, partner, and lifelong friend."
+     },
+     {
+      "t0": 561.56,
+      "t1": 573.72,
+      "speaker": "Li Lu",
+      "text": "Now that, if you dream up a script like this, 37 years ago when I was a city standing in the crossroad of 125th Street Broadway."
+     },
+     {
+      "t0": 574.7,
+      "t1": 576.99,
+      "speaker": "Li Lu",
+      "text": "I cannot really have accepted"
+     },
+     {
+      "t0": 576.94,
+      "t1": 577.5,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "that."
+     },
+     {
+      "t0": 577.68,
+      "t1": 582.3,
+      "speaker": "Columbia Asian American Initiative",
+      "text": "I would have flatly rejected it as a baseless fiction,"
+     },
+     {
+      "t0": 583.92,
+      "t1": 585.9,
+      "speaker": "Li Lu",
+      "text": "except that it actually happened in my life."
+     },
+     {
+      "t0": 586.72,
+      "t1": 592.7,
+      "speaker": "Li Lu",
+      "text": "We've been friends for 20 years until two, three days before he passed away."
+     },
+     {
+      "t0": 593.24,
+      "t1": 595.32,
+      "speaker": "Li Lu",
+      "text": "We had our last conversation."
+     },
+     {
+      "t0": 598.65,
+      "t1": 601.02,
+      "speaker": "Li Lu",
+      "text": "Now, why that happens in this country?"
+     },
+     {
+      "t0": 600.97,
+      "t1": 632.53,
+      "speaker": "Li Lu",
+      "text": "what it is a special that we have done as I said to this group of people now 340 million strong come from all kinds of a different background but somehow we're able to congregate together build a nation on a set of a common ideas as I said among them life liberty pursuit of happiness unlinnable rights of individuals consent of the governments,"
+     },
+     {
+      "t0": 633.51,
+      "t1": 644.92,
+      "speaker": "Li Lu",
+      "text": "governance by consent, governance of the people, by the people, for the people, and the bill of rights."
+     },
+     {
+      "t0": 646.42,
+      "t1": 667.96,
+      "speaker": "Li Lu",
+      "text": "And so those ideas are simple common ideas that no matter who you are, where you come from, what is ancestry, and cultures, and heritage, you can sign on and become Americans and help each other forge this common identity that reward meritocracy, reward hard work,"
+     },
+     {
+      "t0": 668.12,
+      "t1": 671.3,
+      "speaker": "Li Lu",
+      "text": "and give everybody an equal chance of opportunities."
+     },
+     {
+      "t0": 672.8,
+      "t1": 677.26,
+      "speaker": "Li Lu",
+      "text": "And this country was remarkably successful because of that."
+     },
+     {
+      "t0": 678.28,
+      "t1": 706.14,
+      "speaker": "Li Lu",
+      "text": "On the other hand, that path is not as smooth as we would like to believe, particularly our effort of integration based on ancestry and religious beliefs are more successful than, for example, integration for people that are visibly different because of the skin color."
+     },
+     {
+      "t0": 707,
+      "t1": 709.98,
+      "speaker": "Li Lu",
+      "text": "That has not been as successful."
+     },
+     {
+      "t0": 711.46,
+      "t1": 746.06,
+      "speaker": "Li Lu",
+      "text": "If you are Christian, Catholic, Jewish, or any other religions or non-atheists of the same skin color, whether you're from England, Ireland, Scotland, German, Italy, Greek, Eastern Europe, Russia, couple generations later you slip into common identity and we have been remarkably successful based on the idea of individual freedom,"
+     },
+     {
+      "t0": 746.3,
+      "t1": 748,
+      "speaker": "Li Lu",
+      "text": "freedom of conscience."
+     },
+     {
+      "t0": 751.25,
+      "t1": 761.95,
+      "speaker": "Li Lu",
+      "text": "However, when it comes to more visible differences that would not disappear in one generation, two generations, you look black, a few generations down."
+     },
+     {
+      "t0": 762.07,
+      "t1": 765.59,
+      "speaker": "Li Lu",
+      "text": "You look Asian, a few generations down."
+     },
+     {
+      "t0": 766.47,
+      "t1": 769.75,
+      "speaker": "Li Lu",
+      "text": "You look wrong a few generations down."
+     },
+     {
+      "t0": 769.87,
+      "t1": 773.81,
+      "speaker": "Li Lu",
+      "text": "This country has had a more struggling path."
+     },
+     {
+      "t0": 775.31,
+      "t1": 779.05,
+      "speaker": "Li Lu",
+      "text": "Think about the way we deal with the indigenous Indians."
+     },
+     {
+      "t0": 779.73,
+      "t1": 790.38,
+      "speaker": "Li Lu",
+      "text": "Think about the African-American slaves that made up 20% of the population and the funding of this country exactly 250 years ago."
+     },
+     {
+      "t0": 790.33,
+      "t1": 800.53,
+      "speaker": "Li Lu",
+      "text": "Even a hundred years later after the Civil War, that institution ended, it goes another hundred years of institutionalized segregation."
+     },
+     {
+      "t0": 802.15,
+      "t1": 805.93,
+      "speaker": "Li Lu",
+      "text": "And then think about the Asian American experiences."
+     },
+     {
+      "t0": 807.35,
+      "t1": 814.44,
+      "speaker": "Li Lu",
+      "text": "Asian Americans are not considered illegible to ever become Americans."
+     },
+     {
+      "t0": 814.39,
+      "t1": 820.53,
+      "speaker": "Li Lu",
+      "text": "It was excluded specifically for becoming Americans."
+     }
+    ]
+   }
+  ],
+  "task": "출근길(0:00–7:00)에는 1989년 뉴욕 도착과 '난민→이민자' 마인드셋 전환을, 퇴근길(7:00–13:42)에는 워런 버핏 강연 '뷔페' 해프닝과 찰리 멍거와의 만남을 들으세요. 귀에 걸어 둘 표현: account for(~을 차지하다), nothing to lose(밑져야 본전), utterly transformed my life(내 인생을 완전히 바꿨다), flatly rejected(단호히 일축하다). Part 1(앞 절반 7분)만 들어도 OK!",
+  "quiz": {
+   "q": "In the first half, what mindset shift does Li Lu say was the most empowering transformation in his personal life? a) Realizing he should focus on politics rather than finance, b) Shifting from seeing himself as a stateless refugee with no home to go back to, into seeing himself as an immigrant pursuing the American dream, c) Deciding to leave Columbia early to start his investment fund right away",
+   "answer": "b) 'the minute I transform my own mentality from a refugee [who] has no home to go back, into a[n] immigrant... It is enormously empowering.'(5:14–5:36 근처) — 돌아갈 집이 없는 난민이 아니라 아메리칸 드림을 좇는 이민자로 스스로를 바라보기 시작한 순간이 인생에서 가장 큰 힘이었다고 말해요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Li Lu · Columbia University F.K. Tang Speaker Series",
+  "sentences": [
+   {
+    "text": "So this is a really wonderful homecoming in a sense.",
+    "ko": "어느 면에서는 정말 멋진 귀향이에요.",
+    "t0": 4.7,
+    "t1": 9.8,
+    "track": 0
+   },
+   {
+    "text": "Immigration and integration has to account for a big part of that reason.",
+    "ko": "이민과 통합이 그 이유의 큰 부분을 차지할 수밖에 없어요.",
+    "t0": 248.6,
+    "t1": 255.1,
+    "track": 0
+   },
+   {
+    "text": "So I asked around, I said, where is the buffet?",
+    "ko": "그래서 주변에 물어봤어요. '뷔페는 어디 있나요?'라고요.",
+    "t0": 434.5,
+    "t1": 436.6,
+    "track": 0
+   },
+   {
+    "text": "And 34 years later, I've not done anything else.",
+    "ko": "그리고 34년이 지난 지금까지 다른 일은 아무것도 하지 않았어요.",
+    "t0": 515,
+    "t1": 518.7,
+    "track": 0
+   },
+   {
+    "text": "We've been friends for 20 years until two, three days before he passed away.",
+    "ko": "그가 세상을 떠나기 이삼일 전까지 20년 동안 우리는 친구로 지냈어요.",
+    "t0": 586.7,
+    "t1": 592.7,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "A newly discovered material superconducts at a record-breaking 0°C",
+  "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+  "source": "The Economist",
+  "section": "Science & technology (Dec 16th 2026)",
+  "minutes": 4,
+  "summaryKo": "네이처(Nature)에 동시에 실린 세 편의 논문이 초고압 조건에서 0°C 안팎(최고 14°C)에서 초전도 현상을 보이는 신물질(란타넘-스칸듐 수소화물, La-Sc-H)을 보고했어요. 2023년 재현 실패 스캔들로 불신이 컸던 분야인 만큼, 중국 연구진과 독일 막스플랑크 연구소가 완전 자동화 실험으로 결과를 교차 검증하며 '돌다리도 두드려 보는(belt-and-braces)' 신중함을 보였지만, 실용적인 압력에서 작동하는 초전도체를 찾는 과제는 여전히 남아 있어요.",
+  "excerpt": [
+   "For over a century scientists have been fascinated by superconductors: materials that are, under the right conditions, capable of carrying electricity without any resistance. For all superconductors found so far, however, the right conditions have involved temperatures well below freezing and, in some cases, pressures comparable to those found in Earth’s core, limiting their potential applications.",
+   "Three papers published in Nature this week represent a symbolic breakthrough. In them, researchers describe a new material which, when pressurised, superconducts at temperatures “close to”, “about” or “above” 0°C, respectively. “I think all of our results are consistent,” says Mark Guo of the Max Planck Institute for the Structure and Dynamics of Matter in Hamburg, the lead author of the first of those papers."
+  ],
+  "tip": "이코노미스트 특유의 비유 표현('belt-and-braces approach', 'one researcher's magic touch')과 과학 기사의 양보·전환 구조('For all ~, however, ...', 'Whereas ...')를 눈여겨보세요. (오늘 GPT-6.3-Astra 인텐시브·전문 팩은 Mac Codex 사용량 한도 초과로 기본 읽기 형식으로 대체됐어요 — 12/27 오전 7:17 리셋)"
+ },
+ "vocab": [
+  {
+   "word": "in unison",
+   "meaning": "일제히, 한목소리로, 조화를 이루어 동시에",
+   "example": "Superconductivity arises when the electrons in a given material can be persuaded to flow in unison. (The Economist)"
+  },
+  {
+   "word": "set about",
+   "meaning": "(일·과제를) 본격적으로 착수하다, 시작하다",
+   "example": "Two of those authors, based at Jilin University in Changchun, China, then set about trying to synthesise and test it in the lab. (The Economist)"
+  },
+  {
+   "word": "replicate",
+   "meaning": "(실험·결과를) 재현하다, 복제하다",
+   "example": "In 2023 superconductivity research was rocked by two unrelated controversies concerning high-profile discoveries that could not be replicated. (The Economist)"
+  },
+  {
+   "word": "belt-and-braces",
+   "meaning": "이중삼중으로 대비하는, 만전을 기하는 (영국식 관용 표현)",
+   "example": "The publication of both papers in the same scientific journal reflects a belt-and-braces approach to accuracy. (The Economist)"
+  },
+  {
+   "word": "account for",
+   "meaning": "(비율·이유의) ~을 차지하다, ~을 설명하다",
+   "example": "Immigration and integration has to account for a big part of that reason. (Li Lu)"
+  },
+  {
+   "word": "flatly reject",
+   "meaning": "단호히 거절하다, 일언지하에 일축하다",
+   "example": "I would have flatly rejected it as a baseless fiction, except that it actually happened in my life. (Li Lu)"
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: In The Economist article, Dr Guo automated the entire lab experiment so that results wouldn't depend on 'one researcher's magic touch' and could be replicated reliably. In your hospital clinical lab (or daily work), where does automation or a 'belt-and-braces' double-check make the biggest difference?",
+  "question": "How do you balance speed and double-checking when accuracy really matters?",
+  "hint": "이런 표현을 써 보세요: In my clinical lab, ... / Relying on a single person's touch makes it hard to ... / Taking a belt-and-braces approach helps us ... / Automation pays off most when ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Li Lu walked into Warren Buffett's lecture by accident—thinking 'Buffett' meant a free lunch buffet—and it changed his life. Tell a short story about an unplanned detour, lucky coincidence, or funny misunderstanding (while traveling or in everyday life) that turned out well.",
+  "phrases": [
+   "I walked in expecting ..., but it turned out to be ...",
+   "At first I thought I had nothing to lose, so I stayed.",
+   "Looking back, that small misunderstanding actually ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. I once went to the wrong restaurant while traveling. I decided to stay because I had nothing to lose. It turned out to be the best meal of the trip.)."
+ },
+ "evening": {
+  "book": "Sideways Stories from Wayside School",
+  "pages": 1,
+  "note": "ch.29 Stephen — 스티븐은 할로윈 파티 날이라며 고블린 분장을 하고 등교했는데, 할로윈은 이틀 뒤 일요일이에요. 반 아이들이 모두 비웃어 바보가 된 기분이던 그때… 갑자기 칠판에서 옛 선생님의 유령이 나타나며 반전이 벌어져요! 'be dressed up as(~로 분장하다)', 'feel like a fool(바보가 된 기분이다)', 'no matter how(아무리 ~해도)', 'get even with(~에게 앙갚음하다)', 'change out of(갈아입다)' 표현에 주목하세요. 책에서 29장(Stephen)을 읽고, 앱의 Wayside 탭(또는 Wayside School 학습 Page: https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 ch.29를 해요. 다음 평일(월) ch.30 Louis가 마지막 장이에요! 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
