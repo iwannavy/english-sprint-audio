@@ -1,1425 +1,724 @@
 {
  "date": "2026-12-29",
- "theme": "Cruise Holidays Boom & Cramer's Must-Know Rules · 커지는 크루즈 여행 산업, 그리고 크레이머가 말하는 투자의 기본 규칙",
+ "theme": "Cruise Holidays Boom & Buffett on Delayed Gratification · 커지는 크루즈 여행 산업, 그리고 버핏이 말하는 만족을 미루는 일의 균형",
  "listening": {
   "tracks": [
    {
-    "title": "Jim Cramer: must-know rules for new investors",
-    "show": "CNBC · Mad Money podcast (Dec 12, 2026)",
-    "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/255ff192-3620-417f-8792-d6e944a3fcf5/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=255ff192-3620-417f-8792-d6e944a3fcf5&feed=TkQfZXMD&t=16s",
-    "minutes": 15,
-    "episodeUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/255ff192-3620-417f-8792-d6e944a3fcf5/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=255ff192-3620-417f-8792-d6e944a3fcf5&feed=TkQfZXMD",
+    "title": "Warren Buffett & Charlie Munger: don't go overboard on delayed gratification, and succession",
+    "show": "CNBC · Berkshire Hathaway Annual Meeting, morning session Q&A (May 4, 2019)",
+    "url": "https://buffett.cnbc.com/video/2019/05/06/morning-session---2019-berkshire-hathaway-annual-meeting.html?t=6356s",
+    "minutes": 13,
+    "episodeUrl": "https://buffett.cnbc.com/video/2019/05/06/morning-session---2019-berkshire-hathaway-annual-meeting.html",
+    "speakerFocus": "Warren Buffett",
     "transcript": [
      {
-      "t0": 0.22,
-      "t1": 3.6,
-      "speaker": "Jim Cramer",
-      "text": "My mission is simple, to make you money."
+      "t0": 2.0,
+      "t1": 3.3,
+      "speaker": "Warren Buffett",
+      "text": "OK, station 5."
      },
      {
-      "t0": 4.16,
-      "t1": 6.98,
-      "speaker": "Jim Cramer",
-      "text": "I'm here to level the playing field for all investors."
+      "t0": 3.3,
+      "t1": 5.05,
+      "speaker": "Audience Member",
+      "text": "Hey, Warren and Charlie."
      },
      {
-      "t0": 7.56,
-      "t1": 11.64,
-      "speaker": "Jim Cramer",
-      "text": "There's always a homework at summer, and I promise to help you find it."
+      "t0": 5.93,
+      "t1": 8.01,
+      "speaker": "Audience Member",
+      "text": "I'm Neel Noronha."
      },
      {
-      "t0": 11.74,
-      "t1": 13.48,
-      "speaker": "Jim Cramer",
-      "text": "Mad Money starts now."
+      "t0": 8.67,
+      "t1": 11.25,
+      "speaker": "Audience Member",
+      "text": "I'm 13 years old and from San Francisco."
      },
      {
-      "t0": 16.34,
-      "t1": 17.32,
-      "speaker": "Jim Cramer",
-      "text": "Hey, I'm Kramer."
+      "t0": 13.21,
+      "t1": 16.73,
+      "speaker": "Audience Member",
+      "text": "I feel like I see you in our living room a lot."
      },
      {
-      "t0": 17.4,
-      "t1": 18.48,
-      "speaker": "Jim Cramer",
-      "text": "Welcome to Mad Money."
+      "t0": 19.03,
+      "t1": 26.23,
+      "speaker": "Audience Member",
+      "text": "My dad is constantly playing these videos of you at these meetings."
      },
      {
-      "t0": 18.62,
-      "t1": 20.12,
-      "speaker": "Jim Cramer",
-      "text": "Welcome to Cramerica."
+      "t0": 28.09,
+      "t1": 34.57,
+      "speaker": "Audience Member",
+      "text": "And he teaches me a lot of lessons about you guys."
      },
      {
-      "t0": 20.26,
-      "t1": 22.62,
-      "speaker": "Jim Cramer",
-      "text": "Other people want to make friends, I'm just trying to make you a little money."
+      "t0": 35.93,
+      "t1": 41.04,
+      "speaker": "Audience Member",
+      "text": "But many of them require the delayed gratification skill."
      },
      {
-      "t0": 23.04,
-      "t1": 29.48,
-      "speaker": "Jim Cramer",
-      "text": "My job is not just entertaining, but to put it all in context, so call me at 1-800-743-ECBC, or tweet me at Jim Cramer."
+      "t0": 41.04,
+      "t1": 56.0,
+      "speaker": "Audience Member",
+      "text": "(Laughter) I want to know, is there any way that kids can develop the delayed gratification skill?"
      },
      {
-      "t0": 29.86,
-      "t1": 34.3,
-      "speaker": "Jim Cramer",
-      "text": "I am constantly on this show of telling you that discipline always trumps conviction."
+      "t0": 56.0,
+      "t1": 57.4,
+      "speaker": "Audience Member",
+      "text": "(Laughter and applause)"
      },
      {
-      "t0": 34.36,
-      "t1": 36.82,
-      "speaker": "Jim Cramer",
-      "text": "I tell it to you over and over and over again."
+      "t0": 61.77,
+      "t1": 63.58,
+      "speaker": "Charlie Munger",
+      "text": "I'll take it, if you want me to, Warren."
      },
      {
-      "t0": 36.82,
-      "t1": 45.06,
-      "speaker": "Jim Cramer",
-      "text": "In other words, no matter how much you may love a stock, no matter how enthralled you are with the underlying story, if the rules say sell, you sell it."
+      "t0": 63.58,
+      "t1": 65.7,
+      "speaker": "Warren Buffett",
+      "text": "Go to it."
      },
      {
-      "t0": 45.14,
-      "t1": 51.6,
-      "speaker": "Jim Cramer",
-      "text": "One thing I've learned from my investing career, no matter how much you might believe in something, you violate the rules of the road at your own peril."
+      "t0": 65.7,
+      "t1": 69.59,
+      "speaker": "Charlie Munger",
+      "text": "I'll take that, because I'm a specialist in delayed gratification."
      },
      {
-      "t0": 53.12,
-      "t1": 61.09,
-      "speaker": "Jim Cramer",
-      "text": "That's why we obey them religiously with the channel of trust, and they become our core guide for the CNBC Investing Club, which I want you to be in."
+      "t0": 69.91,
+      "t1": 72.36,
+      "speaker": "Charlie Munger",
+      "text": "I've had a lot of time to delay it."
      },
      {
-      "t0": 61.04,
-      "t1": 63.04,
-      "speaker": "Jim Cramer",
-      "text": "But where the heck do these rules come from?"
+      "t0": 72.36,
+      "t1": 84.98,
+      "speaker": "Charlie Munger",
+      "text": "(Laughter) And my answer is that they sort of come out of the womb with the delayed gratification thing, or they come out of the womb where they have to have everything right now."
      },
      {
-      "t0": 63.04,
-      "t1": 66.48,
-      "speaker": "Jim Cramer",
-      "text": "It's not like they were handed down from one high and carved into stone canvas."
+      "t0": 84.98,
+      "t1": 87.29,
+      "speaker": "Charlie Munger",
+      "text": "And I've never been able to change them at all."
      },
      {
-      "t0": 66.56,
-      "t1": 69.16,
-      "speaker": "Jim Cramer",
-      "text": "Hey, they're not the lowest five commanders from the history of the world part one."
+      "t0": 87.49,
+      "t1": 89.34,
+      "speaker": "Charlie Munger",
+      "text": "So, we identify it."
      },
      {
-      "t0": 69.42,
-      "t1": 70.8,
-      "speaker": "Jim Cramer",
-      "text": "They're not like the laws of physics."
+      "t0": 89.34,
+      "t1": 90.59,
+      "speaker": "Charlie Munger",
+      "text": "We don't train it in."
      },
      {
-      "t0": 70.8,
-      "t1": 76.64,
-      "speaker": "Jim Cramer",
-      "text": "You can't just deduce them from serving the way markets works that you can do, say, gravity."
+      "t0": 91.89,
+      "t1": 97.56,
+      "speaker": "Warren Buffett",
+      "text": "Charlie's had eight children, so he's become more and more of a believer in nature versus nurture."
      },
      {
-      "t0": 77.32,
-      "t1": 79.56,
-      "speaker": "Jim Cramer",
-      "text": "No, the rules come from my experience."
+      "t0": 97.56,
+      "t1": 98.26,
+      "speaker": "Warren Buffett",
+      "text": "(Laughter)"
      },
      {
-      "t0": 80.14,
-      "t1": 81.8,
-      "speaker": "Jim Cramer",
-      "text": "That's right, from my experience."
+      "t0": 100.91,
+      "t1": 106.36,
+      "speaker": "Charlie Munger",
+      "text": "You'll probably see some nice, old woman of about 95 out there, in threadbare clothing."
      },
      {
-      "t0": 82.16,
-      "t1": 86.71,
-      "speaker": "Jim Cramer",
-      "text": "I spent over 40 years in this business, and in that time, you better believe I've learned some powerful lessons."
+      "t0": 106.36,
+      "t1": 111.26,
+      "speaker": "Charlie Munger",
+      "text": "And she's delaying gratification right to the end and probably has 4,000 A shares."
      },
      {
-      "t0": 86.66,
-      "t1": 91.48,
-      "speaker": "Jim Cramer",
-      "text": "In many cases, I did have to learn them the hard way."
+      "t0": 111.26,
+      "t1": 118.57,
+      "speaker": "Charlie Munger",
+      "text": "(Laughter) It's just these second- and third-generation types that are buying all the jewelry."
      },
      {
-      "t0": 92.12,
-      "t1": 102.5,
-      "speaker": "Jim Cramer",
-      "text": "And because I don't want you to repeat my mistakes, because I want you to have the benefit of my whole career, tonight I'm gonna lay out some of the most important rules for investing, and they are indeed timeless."
+      "t0": 121.09,
+      "t1": 122.08,
+      "speaker": "Warren Buffett",
+      "text": "It's interesting."
      },
      {
-      "t0": 103.04,
-      "t1": 107.1,
-      "speaker": "Jim Cramer",
-      "text": "Some of this stuff may seem basic, but again, you forget the rules in your own peril."
+      "t0": 122.08,
+      "t1": 126.63,
+      "speaker": "Warren Buffett",
+      "text": "If you think about — we'll take it to a broader point."
      },
      {
-      "t0": 107.44,
-      "t1": 114.39,
-      "speaker": "Jim Cramer",
-      "text": "Back on my old hedge fund, I occasionally convinced myself that it was okay to make an exception, to have a cheap day, so to speak, to ignore my discipline just this once."
+      "t0": 127.01,
+      "t1": 161.61,
+      "speaker": "Warren Buffett",
+      "text": "But if you think of a 30-year government bond paying 3 percent, and you allow for, as an individual, paying some taxes on the 3 percent you'll receive, and you'll have the Federal Reserve Board saying that their objective is to have 2 percent inflation, you'll really see that delayed gratification, if you own a long government bond, is that, you know, you get to go to Disneyland and ride the same number of rides 30 years from now that you would if you did it now."
      },
      {
-      "t0": 114.34,
-      "t1": 117.08,
-      "speaker": "Jim Cramer",
-      "text": "for some reason, it seemed compelling at the time."
+      "t0": 162.07,
+      "t1": 185.64,
+      "speaker": "Warren Buffett",
+      "text": "The low interest rates, for people who invest in fixed-dollar investments, really mean that you really aren't going to eat steak later on if you eat hamburgers now, which is what I used to preach to my wife and children and anybody else that would listen, many years ago."
      },
      {
-      "t0": 117.94,
-      "t1": 121.98,
-      "speaker": "Jim Cramer",
-      "text": "And whenever I broke my own rules, I almost always got burned."
+      "t0": 185.64,
+      "t1": 202.04,
+      "speaker": "Warren Buffett",
+      "text": "(Laughs) So, it's — I don't necessarily think that, for all families, in all circumstances, that saving money is necessarily the best thing to do in life."
      },
      {
-      "t0": 123.44,
-      "t1": 128.68,
-      "speaker": "Jim Cramer",
-      "text": "It's like that old joke about the doctor, the guy who goes to the doctor and he says, hey doc, doc, listen to me."
+      "t0": 202.04,
+      "t1": 220.69,
+      "speaker": "Warren Buffett",
+      "text": "I mean, you know, if you really tell your kids they can —whatever it may be — they never go to the movies, or we'll never go to Disneyland or something of the sort, because if I save this money, 30 years from now, you know, well, we'll be able to stay a week instead of two days."
      },
      {
-      "t0": 128.76,
-      "t1": 131.32,
-      "speaker": "Jim Cramer",
-      "text": "It hurts when I stretch out and shake my hand around."
+      "t0": 220.69,
+      "t1": 231.18,
+      "speaker": "Warren Buffett",
+      "text": "I think there's a lot to be said for doing things that bring you and your family enjoyment, rather than trying to save every dime."
      },
      {
-      "t0": 131.42,
-      "t1": 133.58,
-      "speaker": "Jim Cramer",
-      "text": "To which the doctor was, don't do that anymore."
+      "t0": 231.18,
+      "t1": 249.59,
+      "speaker": "Warren Buffett",
+      "text": "So, I — delayed gratification is not necessarily an unqualified course of action under all circumstances."
      },
      {
-      "t0": 134.3,
-      "t1": 140.76,
-      "speaker": "Jim Cramer",
-      "text": "So what, so what exactly should you be doing or not doing as the case may be?"
+      "t0": 251.07,
+      "t1": 256.89,
+      "speaker": "Warren Buffett",
+      "text": "I always believed in spending two or three cents out of every dollar I earn and saving the rest."
      },
      {
-      "t0": 140.86,
-      "t1": 154.14,
-      "speaker": "Jim Cramer",
-      "text": "All right, let's tick down my most important rules We're going to start with the first one, which is bulls make money, bears make money, pigs, well they get slaughtered."
+      "t0": 257.95,
+      "t1": 260.98,
+      "speaker": "Warren Buffett",
+      "text": "(Laughter) But I've always had everything I wanted."
      },
      {
-      "t0": 155.12,
-      "t1": 162.5,
-      "speaker": "Jim Cramer",
-      "text": "Look, I say this all the time because that's because so often in my business I've seen moments where stocks went up and up and up so much that people were intoxicated with their gains."
+      "t0": 260.98,
+      "t1": 277.56,
+      "speaker": "Warren Buffett",
+      "text": "I mean, one thing you should understand, if you aren't happy having $50,000 or a hundred-thousand dollars, you're not going to be happy if you have 50 million or a hundred million."
      },
      {
-      "t0": 162.5,
-      "t1": 163.42,
-      "speaker": "Jim Cramer",
-      "text": "They were geniuses."
+      "t0": 277.56,
+      "t1": 288.29,
+      "speaker": "Warren Buffett",
+      "text": "I mean, a certain amount of money does make you feel — and those around you — feel better, just in terms of being more secure, in some cases."
      },
      {
-      "t0": 163.88,
-      "t1": 170.44,
-      "speaker": "Jim Cramer",
-      "text": "However, it's precisely at that point of intoxication that you need to remind yourself that you don't want to act like a pig."
+      "t0": 288.73,
+      "t1": 295.23,
+      "speaker": "Warren Buffett",
+      "text": "But loads and loads of money — I probably know as many rich people as just about anybody."
      },
      {
-      "t0": 171.24,
-      "t1": 173.3,
-      "speaker": "Jim Cramer",
-      "text": "I first heard this phrase in the old trading desk."
+      "t0": 295.71,
+      "t1": 302.99,
+      "speaker": "Warren Buffett",
+      "text": "And I do not — I don't think they're happier because they get super rich."
      },
      {
-      "t0": 173.3,
-      "t1": 176.4,
-      "speaker": "Jim Cramer",
-      "text": "A legendary Steiner partner is an amazing old hedge fund."
+      "t0": 303.45,
+      "t1": 308.25,
+      "speaker": "Warren Buffett",
+      "text": "I think they are happier when they don't have to worry about money."
      },
      {
-      "t0": 176.6,
-      "t1": 182.74,
-      "speaker": "Jim Cramer",
-      "text": "I've been having a big run in some stock and the brilliant Michael Steiner would tell me that I've made a lot of money, perhaps too much money."
+      "t0": 308.25,
+      "t1": 316.71,
+      "speaker": "Warren Buffett",
+      "text": "But you don't see a correlation between happiness and money, beyond a certain place."
      },
      {
-      "t0": 183.04,
-      "t1": 184.8,
-      "speaker": "Jim Cramer",
-      "text": "And maybe I was being a pig."
+      "t0": 316.71,
+      "t1": 320.52,
+      "speaker": "Warren Buffett",
+      "text": "So, don't go overboard on delayed gratification."
      },
      {
-      "t0": 185.44,
-      "t1": 186.74,
-      "speaker": "Jim Cramer",
-      "text": "I had no idea what he was talking about."
+      "t0": 320.52,
+      "t1": 331.65,
+      "speaker": "Warren Buffett",
+      "text": "(Applause) Andrew?"
      },
      {
-      "t0": 186.74,
-      "t1": 187.82,
-      "speaker": "Jim Cramer",
-      "text": "How do you make too much money?"
+      "t0": 332.89,
+      "t1": 351.59,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "This question comes from a shareholder of yours for more than 20 years, who asked to remain anonymous, but wanted me to start by saying, \"Warren and Charlie, I want to preface this question by saying it comes from a place of love for both of you and the beautiful painting you've drawn for us in the form of Berkshire.\""
      },
      {
-      "t0": 188.04,
-      "t1": 189.72,
-      "speaker": "Jim Cramer",
-      "text": "I was just grateful I had caught a major gain."
+      "t0": 351.93,
+      "t1": 352.26,
+      "speaker": "Warren Buffett",
+      "text": "But."
      },
      {
-      "t0": 189.78,
-      "t1": 194.92,
-      "speaker": "Jim Cramer",
-      "text": "Of course, not that long ago, not that long after, we got a vicious sell-off."
+      "t0": 352.26,
+      "t1": 352.27,
+      "speaker": "Warren Buffett",
+      "text": "(Laughter)"
      },
      {
-      "t0": 195.4,
-      "t1": 198.72,
-      "speaker": "Jim Cramer",
-      "text": "And I gave back everything I made and then some."
+      "t0": 352.27,
+      "t1": 357.71,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "\"Now, please update us on succession planning."
      },
      {
-      "t0": 199.78,
-      "t1": 206.72,
-      "speaker": "Jim Cramer",
-      "text": "And that's when I enshrine the bulls make money, bears make money, pigs get slaughtered, thesis as one of my own rules."
+      "t0": 358.19,
+      "t1": 373.57,
+      "speaker": "Andrew Ross Sorkin",
+      "text": "And as you think about succession, would you ever consider having Greg (Abel) and Ajit (Jain) join you onstage at future annual meetings and allow us to ask questions of them and Ted and Todd, as well, so we can get a better sense of their thinking?\""
      },
      {
-      "t0": 207.06,
-      "t1": 212.24,
-      "speaker": "Jim Cramer",
-      "text": "And it's now so deeply ingrained that I got a barnyard full of sound effect buttons to tell the whole story."
+      "t0": 373.93,
+      "t1": 375.42,
+      "speaker": "Warren Buffett",
+      "text": "That's probably a pretty good idea."
      },
      {
-      "t0": 212.46,
-      "t1": 216.54,
-      "speaker": "Jim Cramer",
-      "text": "The bull, the bear, the pig, and of course, the geese."
+      "t0": 375.42,
+      "t1": 376.68,
+      "speaker": "Warren Buffett",
+      "text": "And we've talked about it."
      },
      {
-      "t0": 217.22,
-      "t1": 224.15,
-      "speaker": "Jim Cramer",
-      "text": "Just to be clear, bulls don't have a monopoly on pigs, just the same idea applies to investors who press their bets too short, too aggressively on the short side."
+      "t0": 376.68,
+      "t1": 383.8,
+      "speaker": "Warren Buffett",
+      "text": "(Applause) We have Greg and Ajit here."
      },
      {
-      "t0": 224.1,
-      "t1": 233.04,
-      "speaker": "Jim Cramer",
-      "text": "We've had some major declines over the years, but other than the dot-com bust in 2000 and the financial crisis in 2008-2009, most stocks bounce back pretty darn quickly."
+      "t0": 383.8,
+      "t1": 388.53,
+      "speaker": "Warren Buffett",
+      "text": "And any questions that anybody wants to direct to them, it's very easy to move them over."
      },
      {
-      "t0": 233.18,
-      "t1": 243.94,
-      "speaker": "Jim Cramer",
-      "text": "Even in the Fed-induced meltdown that started at the end of 2021, you had to turn positive by the fall of 2022 because if you pushed your luck by staying short too long, you got sent to the slaughterhouse."
+      "t0": 388.53,
+      "t1": 393.53,
+      "speaker": "Warren Buffett",
+      "text": "So, we thought about having four of us up here."
      },
      {
-      "t0": 244.92,
-      "t1": 250.09,
-      "speaker": "Jim Cramer",
-      "text": "So the question is, how do you know when you yourself are being a pig?"
+      "t0": 393.53,
+      "t1": 401.89,
+      "speaker": "Warren Buffett",
+      "text": "And this format is not set in stone at all."
      },
      {
-      "t0": 250.04,
-      "t1": 256.64,
-      "speaker": "Jim Cramer",
-      "text": "Look, I wasn't just saying stupid questions, only stupid answers, but honestly, you really don't need me to tell when you're being a pig."
+      "t0": 401.89,
+      "t1": 408.82,
+      "speaker": "Warren Buffett",
+      "text": "Because you — I can tell you that, actually, the truth is, Charlie and I are afraid of looking bad."
      },
      {
-      "t0": 257.06,
-      "t1": 260.42,
-      "speaker": "Jim Cramer",
-      "text": "The NASDAQ more than doubled from March of 2020 to November of 2021."
+      "t0": 408.82,
+      "t1": 410.49,
+      "speaker": "Warren Buffett",
+      "text": "Those guys are better than we are."
      },
      {
-      "t0": 260.74,
-      "t1": 264.02,
-      "speaker": "Jim Cramer",
-      "text": "If you didn't feel greedy up there, you didn't need an investment faster."
+      "t0": 410.49,
+      "t1": 423.75,
+      "speaker": "Warren Buffett",
+      "text": "(Laughs) You could not have two better operating managers than Greg and Ajit."
      },
      {
-      "t0": 264.08,
-      "t1": 265.72,
-      "speaker": "Jim Cramer",
-      "text": "You need a psychiatrist."
+      "t0": 423.75,
+      "t1": 427.49,
+      "speaker": "Warren Buffett",
+      "text": "I mean, they are — it is just fantastic, what they accomplished."
      },
      {
-      "t0": 266.18,
-      "t1": 268.4,
-      "speaker": "Jim Cramer",
-      "text": "If you took profits, you sidestepped a huge decline."
+      "t0": 427.49,
+      "t1": 428.83,
+      "speaker": "Warren Buffett",
+      "text": "They know the businesses better."
      },
      {
-      "t0": 268.4,
-      "t1": 273.28,
-      "speaker": "Jim Cramer",
-      "text": "If you let your winners ride, well, you gave a lot, if not all the money back."
+      "t0": 428.83,
+      "t1": 430.69,
+      "speaker": "Warren Buffett",
+      "text": "They work harder, by far."
      },
      {
-      "t0": 273.76,
-      "t1": 275.61,
-      "speaker": "Jim Cramer",
-      "text": "The financial crisis was even more stark."
+      "t0": 430.69,
+      "t1": 442.02,
+      "speaker": "Warren Buffett",
+      "text": "And you are absolutely invited to ask questions to be directed over to them at this meeting."
      },
      {
-      "t0": 275.56,
-      "t1": 284.02,
-      "speaker": "Jim Cramer",
-      "text": "If you were walking around owning a huge amount of stock in 2008 as the bank starting drop only flies, well, you were beyond kingish."
+      "t0": 443.1,
+      "t1": 449.43,
+      "speaker": "Warren Buffett",
+      "text": "I don't think — Yeah, this format will not be around forever."
      },
      {
-      "t0": 286.38,
-      "t1": 287.9,
-      "speaker": "Jim Cramer",
-      "text": "Why is this rule so important?"
+      "t0": 449.43,
+      "t1": 453.28,
+      "speaker": "Warren Buffett",
+      "text": "And if it's better to get them up on the stage, we'll be happy to do it."
      },
      {
-      "t0": 288.12,
-      "t1": 288.46,
-      "speaker": "Jim Cramer",
-      "text": "Simple."
+      "t0": 453.42,
+      "t1": 460.43,
+      "speaker": "Warren Buffett",
+      "text": "Ted (Weschler) and Todd (Combs), they're basically not going to answer investment questions."
      },
      {
-      "t0": 288.7,
-      "t1": 291.6,
-      "speaker": "Jim Cramer",
-      "text": "One of my chief goals is to help you stay in the game."
+      "t0": 460.43,
+      "t1": 464.77,
+      "speaker": "Warren Buffett",
+      "text": "We regard investment decisions as proprietary, basically."
      },
      {
-      "t0": 291.78,
-      "t1": 293.32,
-      "speaker": "Jim Cramer",
-      "text": "That's the hardest part of investing."
+      "t0": 464.77,
+      "t1": 465.89,
+      "speaker": "Warren Buffett",
+      "text": "They belong to Berkshire."
      },
      {
-      "t0": 293.44,
-      "t1": 300.74,
-      "speaker": "Jim Cramer",
-      "text": "It's holding one through the difficult periods, taking short term pains so you can have long term gains, which is what's happened to stock market for a century."
+      "t0": 465.89,
+      "t1": 469.85,
+      "speaker": "Warren Buffett",
+      "text": "And we are not an investment advisory organization."
      },
      {
-      "t0": 301.06,
-      "t1": 306.88,
-      "speaker": "Jim Cramer",
-      "text": "The people got wiped out in 2022 where the dot-com collapsed before they tended to be the ones who never took anything off the table."
+      "t0": 469.85,
+      "t1": 481.79,
+      "speaker": "Warren Buffett",
+      "text": "So, that is counter to the interests of Berkshire for them to be talking about securities they own."
      },
      {
-      "t0": 307.02,
-      "t1": 308.18,
-      "speaker": "Jim Cramer",
-      "text": "They never felt greedy."
+      "t0": 481.79,
+      "t1": 486.27,
+      "speaker": "Warren Buffett",
+      "text": "It's counter to the interests of Berkshire for Charlie or me to be doing it."
      },
      {
-      "t0": 308.34,
-      "t1": 311.06,
-      "speaker": "Jim Cramer",
-      "text": "And their piggishness, well, they never felt it."
+      "t0": 486.27,
+      "t1": 490.48,
+      "speaker": "Warren Buffett",
+      "text": "We've done better because we don't publish every day what we're buying and selling."
      },
      {
-      "t0": 311.28,
-      "t1": 312.52,
-      "speaker": "Jim Cramer",
-      "text": "And so they got slaughtered."
+      "t0": 492.94,
+      "t1": 506.17,
+      "speaker": "Warren Buffett",
+      "text": "I mean, if somebody's working on a new product at Apple, or somebody's working on a new drug or they're assembling property or something of the sort, they do not go out and tell everybody in the world exactly what they're doing every day."
      },
      {
-      "t0": 313.48,
-      "t1": 318.28,
-      "speaker": "Jim Cramer",
-      "text": "Being cautious and ringing the register near the top ended up keeping you in the dream."
+      "t0": 506.17,
+      "t1": 508.83,
+      "speaker": "Warren Buffett",
+      "text": "And we're trying to generate ideas in investment."
      },
      {
-      "t0": 318.28,
-      "t1": 321.8,
-      "speaker": "Jim Cramer",
-      "text": "Notice I said near, because catching the old at the top is just so impossible."
+      "t0": 508.83,
+      "t1": 516.41,
+      "speaker": "Warren Buffett",
+      "text": "And we do not believe in telling the world what we're doing every day, except to the extent that we're legally required."
      },
      {
-      "t0": 321.94,
-      "t1": 323.54,
-      "speaker": "Jim Cramer",
-      "text": "Just catching you at the top, that's great."
+      "t0": 516.41,
+      "t1": 517.8,
+      "speaker": "Warren Buffett",
+      "text": "But it's a good idea."
      },
      {
-      "t0": 323.7,
-      "t1": 327.44,
-      "speaker": "Jim Cramer",
-      "text": "That's why I remind people every day, have you taken any profits, have you booked anything?"
+      "t0": 517.86,
+      "t1": 518.46,
+      "speaker": "Warren Buffett",
+      "text": "Charlie?"
      },
      {
-      "t0": 327.44,
-      "t1": 328.4,
-      "speaker": "Jim Cramer",
-      "text": "Or are you being a pig?"
+      "t0": 520.68,
+      "t1": 527.22,
+      "speaker": "Charlie Munger",
+      "text": "Well, one of the reasons we have trouble with these questions is because Berkshire is so very peculiar."
      },
      {
-      "t0": 328.48,
-      "t1": 330.97,
-      "speaker": "Jim Cramer",
-      "text": "Because you never know when the stocks you own are going to crash."
+      "t0": 527.56,
+      "t1": 529.52,
+      "speaker": "Charlie Munger",
+      "text": "There's only one thing like it."
      },
      {
-      "t0": 330.92,
-      "t1": 334.54,
-      "speaker": "Jim Cramer",
-      "text": "You never know when the market could be wiped out."
+      "t0": 530.06,
+      "t1": 535.56,
+      "speaker": "Charlie Munger",
+      "text": "We have a different kind of unbureaucratic way of making decisions."
      },
      {
-      "t0": 335.0,
-      "t1": 336.72,
-      "speaker": "Jim Cramer",
-      "text": "You can't have certainty."
+      "t0": 535.98,
+      "t1": 537.88,
+      "speaker": "Charlie Munger",
+      "text": "There aren't any people in headquarters."
      },
      {
-      "t0": 337.04,
-      "t1": 338.7,
-      "speaker": "Jim Cramer",
-      "text": "Stock market doesn't let you have certainty."
+      "t0": 538.86,
+      "t1": 543.91,
+      "speaker": "Charlie Munger",
+      "text": "We don't have endless committees deliberating forever and making bad decisions."
      },
      {
-      "t0": 338.84,
-      "t1": 344.72,
-      "speaker": "Jim Cramer",
-      "text": "If you assume stocks will keep going up forever in a straight line, well, you are in for the house of pain."
+      "t0": 543.91,
+      "t1": 547.25,
+      "speaker": "Charlie Munger",
+      "text": "We just — we're radically different."
      },
      {
-      "t0": 344.88,
-      "t1": 348.8,
-      "speaker": "Jim Cramer",
-      "text": "Everyone would own stocks if that were the case, and we know they don't because it's so risky."
+      "t0": 547.25,
+      "t1": 551.13,
+      "speaker": "Charlie Munger",
+      "text": "And it's awkward being so different."
      },
      {
-      "t0": 349.16,
-      "t1": 353.42,
-      "speaker": "Jim Cramer",
-      "text": "Sure, there'll be times when stocks just going up and up and up, they just keep going."
+      "t0": 551.13,
+      "t1": 555.66,
+      "speaker": "Charlie Munger",
+      "text": "But I don't want to be like everybody else, because this has worked better."
      },
      {
-      "t0": 353.56,
-      "t1": 361.62,
-      "speaker": "Jim Cramer",
-      "text": "When I coined the term fang over a decade ago for Facebook, which became meta platforms, Amazon, Netflix, and Google, which became Alphabet, but I love them all."
+      "t0": 556.3,
+      "t1": 559.04,
+      "speaker": "Charlie Munger",
+      "text": "So, I think you're just going to have to endure us."
      },
      {
-      "t0": 362.42,
-      "t1": 365.04,
-      "speaker": "Jim Cramer",
-      "text": "But I did give up on Amazon after an incredible run."
+      "t0": 559.04,
+      "t1": 560.56,
+      "speaker": "Charlie Munger",
+      "text": "(Laughter and applause)"
      },
      {
-      "t0": 365.04,
-      "t1": 366.04,
-      "speaker": "Jim Cramer",
-      "text": "I was trying to be disciplined."
+      "t0": 567.06,
+      "t1": 583.23,
+      "speaker": "Warren Buffett",
+      "text": "We do think that it's a huge corporate asset, which may only surface very occasionally and depending very much on how the world is around us."
      },
      {
-      "t0": 366.18,
-      "t1": 368.59,
-      "speaker": "Jim Cramer",
-      "text": "Yet it did continue to move up another 50%."
+      "t0": 583.23,
+      "t1": 605.27,
+      "speaker": "Warren Buffett",
+      "text": "But to be the one place, I think, in the world, almost, where somebody can call on a Saturday morning and meet on Sunday morning and have a $10 billion commitment."
      },
      {
-      "t0": 368.54,
-      "t1": 372.02,
-      "speaker": "Jim Cramer",
-      "text": "I did feel, felt like a pig after the stocks extremely powerful run."
+      "t0": 605.27,
+      "t1": 610.65,
+      "speaker": "Warren Buffett",
+      "text": "And nobody in the world doubts whether that commitment will be upheld."
      },
      {
-      "t0": 372.44,
-      "t1": 377.38,
-      "speaker": "Jim Cramer",
-      "text": "But when I felt like, I felt like a fool after it kept galloping."
+      "t0": 610.65,
+      "t1": 619.54,
+      "speaker": "Warren Buffett",
+      "text": "And it's not subject to any kind of welching on the part of the company that's doing it."
      },
      {
-      "t0": 377.72,
-      "t1": 379.5,
-      "speaker": "Jim Cramer",
-      "text": "You've had the feeling, you know what it's like."
+      "t0": 619.72,
+      "t1": 623.25,
+      "speaker": "Warren Buffett",
+      "text": "It's got nothing involved over than Berkshire's word."
      },
      {
-      "t0": 380.58,
-      "t1": 383.9,
-      "speaker": "Jim Cramer",
-      "text": "That's just the price you have to pay for following the rules."
+      "t0": 623.25,
+      "t1": 633.57,
+      "speaker": "Warren Buffett",
+      "text": "And that's an asset that, every now and then, will be worth a lot of money to Berkshire."
      },
      {
-      "t0": 384.22,
-      "t1": 386.5,
-      "speaker": "Jim Cramer",
-      "text": "I had been a pig, but the pig kept running."
+      "t0": 633.57,
+      "t1": 638.59,
+      "speaker": "Warren Buffett",
+      "text": "And I don't really think it will be subject to competition."
      },
      {
-      "t0": 386.94,
-      "t1": 387.76,
-      "speaker": "Jim Cramer",
-      "text": "Didn't get slaughtered."
+      "t0": 638.59,
+      "t1": 665.39,
+      "speaker": "Warren Buffett",
+      "text": "So — and Ted and Todd, in particular, are an additional pipeline, and have proven to be an additional pipeline, in terms of facilitating the exercise of that ability."
      },
      {
-      "t0": 388.36,
-      "t1": 394.28,
-      "speaker": "Jim Cramer",
-      "text": "Fortunately, we got back on Amazon for the Chapel Trust when then President Trump kept bashing him for ripping off the post office."
+      "t0": 665.39,
+      "t1": 676.85,
+      "speaker": "Warren Buffett",
+      "text": "I mean they — things come in through them that, for one reason or another, I might not hear about otherwise."
      },
      {
-      "t0": 394.3,
-      "t1": 394.92,
-      "speaker": "Jim Cramer",
-      "text": "Remember that?"
+      "t0": 676.85,
+      "t1": 679.74,
+      "speaker": "Warren Buffett",
+      "text": "So, they have expanded our universe."
      },
      {
-      "t0": 395.04,
-      "t1": 399.0,
-      "speaker": "Jim Cramer",
-      "text": "Probably even don't, but it was torture to watch it go up without me, and it was terrific to get back in."
+      "t0": 680.08,
+      "t1": 683.5,
+      "speaker": "Warren Buffett",
+      "text": "In the markets we've had in recent years, that hasn't been important."
      },
      {
-      "t0": 399.34,
-      "t1": 410.48,
-      "speaker": "Jim Cramer",
-      "text": "Now, you need to recognize, though, that for every huge pile of cash that gets left on the table with a situation like Amazon, you're sidestepping gigantic losses that the kind of which you would have had if you had left everything on the table in 2000,"
+      "t0": 684.5,
+      "t1": 689.43,
+      "speaker": "Warren Buffett",
+      "text": "I can see periods where they would be enormously valuable."
      },
      {
-      "t0": 410.96,
-      "t1": 417.44,
-      "speaker": "Jim Cramer",
-      "text": "2008, or late 2021, experienced in the turn two generation of investors against stocks, and hopefully I'm trying to preserve the last one."
+      "t0": 689.43,
+      "t1": 695.95,
+      "speaker": "Warren Buffett",
+      "text": "Just take the question that was raised by the fellow from Winnipeg about weak covenants and bonds."
      },
      {
-      "t0": 417.66,
-      "t1": 421.76,
-      "speaker": "Jim Cramer",
-      "text": "So, never forget, bulls make money, pigs, bears make money, but pigs?"
+      "t0": 695.95,
+      "t1": 718.21,
+      "speaker": "Warren Buffett",
+      "text": "I mean, we could have a situation — who knows when, who knows where, or who knows whether — but we could have a situation where there could be massive defaults in the junk-bond-type market."
      },
      {
-      "t0": 422.2,
-      "t1": 426.94,
-      "speaker": "Jim Cramer",
-      "text": "No, pigs, yeah, you get it."
+      "t0": 718.21,
+      "t1": 719.39,
+      "speaker": "Warren Buffett",
+      "text": "We've had those a couple times."
      },
      {
-      "t0": 426.94,
-      "t1": 428.7,
-      "speaker": "Jim Cramer",
-      "text": "And I'm gonna keep repeating that forever."
+      "t0": 719.39,
+      "t1": 721.19,
+      "speaker": "Warren Buffett",
+      "text": "And we made a fair amount of money off of them."
      },
      {
-      "t0": 428.94,
-      "t1": 431.64,
-      "speaker": "Jim Cramer",
-      "text": "I'm gonna use the sound effects because it is just that important."
+      "t0": 721.19,
+      "t1": 732.57,
+      "speaker": "Warren Buffett",
+      "text": "But Ted and Todd would multiply our effectiveness in a big way, if such a period comes along, or some other types of periods come along."
      },
      {
-      "t0": 431.88,
-      "t1": 432.82,
-      "speaker": "Jim Cramer",
-      "text": "How about rule number two?"
+      "t0": 732.57,
+      "t1": 737.98,
+      "speaker": "Warren Buffett",
+      "text": "They are very, very, very useful to Berkshire."
      },
      {
-      "t0": 433.26,
-      "t1": 439.2,
-      "speaker": "Jim Cramer",
-      "text": "This is one that people, I see them on the street, almost everyone says this to me and I ask them if they've made some sales."
+      "t0": 739.84,
+      "t1": 749.85,
+      "speaker": "Warren Buffett",
+      "text": "The call happened to come in on Friday from Brian Moynihan, CEO of Bank of America."
      },
      {
-      "t0": 439.96,
-      "t1": 442.3,
-      "speaker": "Jim Cramer",
-      "text": "Rule number two is it's okay to pay the taxes."
+      "t0": 749.85,
+      "t1": 751.23,
+      "speaker": "Warren Buffett",
+      "text": "And he's done an incredible job."
      },
      {
-      "t0": 442.56,
-      "t1": 444.6,
-      "speaker": "Jim Cramer",
-      "text": "Look, no one ever likes paying taxes."
+      "t0": 751.23,
+      "t1": 771.93,
+      "speaker": "Warren Buffett",
+      "text": "But we have a better chance of getting more calls and having them properly filtered and everything — appropriately filtered — the next time conditions get chaotic than we did last time."
      },
      {
-      "t0": 444.64,
-      "t1": 448.16,
-      "speaker": "Jim Cramer",
-      "text": "I don't, you don't, but like death taxes are are inevitable and unavoidable."
+      "t0": 771.93,
+      "t1": 773.27,
+      "speaker": "Warren Buffett",
+      "text": "And that's important."
      },
      {
-      "t0": 448.72,
-      "t1": 453.2,
-      "speaker": "Jim Cramer",
-      "text": "Yet the aversion of paying taxes on stock market winnings often borders on the pathological."
+      "t0": 773.27,
+      "t1": 773.81,
+      "speaker": "Warren Buffett",
+      "text": "Charlie?"
      },
      {
-      "t0": 453.84,
-      "t1": 460.84,
-      "speaker": "Jim Cramer",
-      "text": "So many times people have gigantic gains but they simply refuse to take any profits because they don't want to incur taxes that cut into their winnings."
+      "t0": 773.81,
+      "t1": 787.28,
+      "speaker": "Charlie Munger",
+      "text": "Well, I do think it's true that if the world goes to hell in a hand basket, that you people will be in the right company."
      },
      {
-      "t0": 460.98,
-      "t1": 463.92,
-      "speaker": "Jim Cramer",
-      "text": "Nevermind, the capital gains rates are pretty darn low versus ordinary income."
+      "t0": 788.52,
+      "t1": 793.9,
+      "speaker": "Charlie Munger",
+      "text": "We've got a lot of cash and we know how to behave well in a panic."
      },
      {
-      "t0": 464.18,
-      "t1": 467.26,
-      "speaker": "Jim Cramer",
-      "text": "Wall Street's littered with the broken hearts of investors who made this mistake."
-     },
-     {
-      "t0": 467.72,
-      "t1": 474.33,
-      "speaker": "Jim Cramer",
-      "text": "Several years ago, for example, I went to a presentation from a prominent hedge fund manager who recommended buying Macy's because of its real estate value."
-     },
-     {
-      "t0": 474.28,
-      "t1": 479.84,
-      "speaker": "Jim Cramer",
-      "text": "The stock had already run a great deal before the presentation, and it was ripe for some profit taking, regardless."
-     },
-     {
-      "t0": 480.16,
-      "t1": 487.78,
-      "speaker": "Jim Cramer",
-      "text": "But I know people who'd owned it for years with hefty profits, and they did wanna bring the register because they would have to write a check to Uncle Sam, and of course, they were thinking about how much that real estate was worth."
-     },
-     {
-      "t0": 487.98,
-      "t1": 494.24,
-      "speaker": "Jim Cramer",
-      "text": "Next thing you know, Macy saw its stock get cut in half, and it was in a two-for-one split."
-     },
-     {
-      "t0": 495.28,
-      "t1": 501.0,
-      "speaker": "Jim Cramer",
-      "text": "The whole shopping mall space that hit a tipping point courtesy of competition from the Amazon and the darn thing got a Blu-ray."
-     },
-     {
-      "t0": 501.44,
-      "t1": 509.08,
-      "speaker": "Jim Cramer",
-      "text": "Those who didn't wanna share their profits with the IRS ended up with no profits at all instead of hoping a stock could go to a hundred because it might have a lot of real estate."
-     },
-     {
-      "t0": 509.42,
-      "t1": 511.34,
-      "speaker": "Jim Cramer",
-      "text": "So I want you to make your piece with the tax man."
-     },
-     {
-      "t0": 511.46,
-      "t1": 513.3,
-      "speaker": "Jim Cramer",
-      "text": "Some gains are simply unsustainable."
-     },
-     {
-      "t0": 513.6,
-      "t1": 516.9,
-      "speaker": "Jim Cramer",
-      "text": "A profit on paper is not the same as a profit in your bank account."
-     },
-     {
-      "t0": 517.2,
-      "t1": 518.48,
-      "speaker": "Jim Cramer",
-      "text": "Gains can be ephemeral."
-     },
-     {
-      "t0": 518.54,
-      "t1": 522.28,
-      "speaker": "Jim Cramer",
-      "text": "You haven't made any money until you ring the register."
-     },
-     {
-      "t0": 522.46,
-      "t1": 526.24,
-      "speaker": "Jim Cramer",
-      "text": "The last thing you need is to be worrying about capital gains tax and taxes."
-     },
-     {
-      "t0": 526.52,
-      "t1": 529.08,
-      "speaker": "Jim Cramer",
-      "text": "When it's time to sell, sell."
-     },
-     {
-      "t0": 529.42,
-      "t1": 533.95,
-      "speaker": "Jim Cramer",
-      "text": "In In short, stop fearing the tax man, start fearing the lost man, you won't regret it."
-     },
-     {
-      "t0": 533.9,
-      "t1": 538.72,
-      "speaker": "Jim Cramer",
-      "text": "The bottom line, remember my first two rules, bulls make money, bears make money, but pigs get slaughtered."
-     },
-     {
-      "t0": 538.82,
-      "t1": 544.48,
-      "speaker": "Jim Cramer",
-      "text": "Don't be greedy, be disciplined, and don't be afraid to pay the tax man on profits that you've earned."
-     },
-     {
-      "t0": 544.84,
-      "t1": 547.7,
-      "speaker": "Jim Cramer",
-      "text": "Let's go to Tyler in California."
-     },
-     {
-      "t0": 548.9,
-      "t1": 551.24,
-      "speaker": "Jim Cramer",
-      "text": "Hey, Big Louis, I'm from California, how you doing Jim?"
-     },
-     {
-      "t0": 551.24,
-      "t1": 552.44,
-      "speaker": "Jim Cramer",
-      "text": "I am doing well, how about you?"
-     },
-     {
-      "t0": 552.8,
-      "t1": 554.57,
-      "speaker": "Jim Cramer",
-      "text": "I am doing good, thank you sir."
-     },
-     {
-      "t0": 554.52,
-      "t1": 566.18,
-      "speaker": "Jim Cramer",
-      "text": "I don't know how many times that I've sold a position and the next day or two watched it reverse So I'd like to know is when is a good time to just reevaluate and cut my losses?"
-     },
-     {
-      "t0": 566.48,
-      "t1": 575.7,
-      "speaker": "Jim Cramer",
-      "text": "Okay, I think that this is a terrific question and don't feel bad because it's I Obsessed in the losses I for the chapel trust and I know when I bother Jeff marks endlessly."
-     },
-     {
-      "t0": 575.7,
-      "t1": 577.37,
-      "speaker": "Jim Cramer",
-      "text": "I were down on this We're down there."
-     },
-     {
-      "t0": 577.36,
-      "t1": 578.59,
-      "speaker": "Jim Cramer",
-      "text": "We got to know it."
-     },
-     {
-      "t0": 578.58,
-      "t1": 585.28,
-      "speaker": "Jim Cramer",
-      "text": "What you do is try to look at it Once a week, okay, just once, because I don't want you to get down, you're going to miss other opportunities."
-     },
-     {
-      "t0": 585.52,
-      "t1": 588.48,
-      "speaker": "Jim Cramer",
-      "text": "And what you're looking for is a change at the margin."
-     },
-     {
-      "t0": 588.48,
-      "t1": 591.38,
-      "speaker": "Jim Cramer",
-      "text": "It's something said on the quarterly conference call."
-     },
-     {
-      "t0": 591.56,
-      "t1": 595.94,
-      "speaker": "Jim Cramer",
-      "text": "You don't want to just get up in the morning and say, you know what, I don't like the way that acts, I'm taking the loss."
-     },
-     {
-      "t0": 596.02,
-      "t1": 597.64,
-      "speaker": "Jim Cramer",
-      "text": "Wait for something definitive."
-     },
-     {
-      "t0": 597.96,
-      "t1": 602.46,
-      "speaker": "Jim Cramer",
-      "text": "And if there is a bump up, don't be afraid to turn the position no matter what."
-     },
-     {
-      "t0": 602.48,
-      "t1": 604.16,
-      "speaker": "Jim Cramer",
-      "text": "How about Robert in Minnesota, Robert?"
-     },
-     {
-      "t0": 605.16,
-      "t1": 606.8,
-      "speaker": "Jim Cramer",
-      "text": "Hey Jim, thanks for taking the call."
-     },
-     {
-      "t0": 606.98,
-      "t1": 607.46,
-      "speaker": "Jim Cramer",
-      "text": "My pleasure."
-     },
-     {
-      "t0": 608.52,
-      "t1": 618.28,
-      "speaker": "Jim Cramer",
-      "text": "Yeah, when I retired, my company let me keep my 401, which is in a time-dated fund, at the corporate rate, which is very cheap, but it has limited choices."
-     },
-     {
-      "t0": 618.34,
-      "t1": 628.46,
-      "speaker": "Jim Cramer",
-      "text": "My question is, should I switch it over to a managed fund with another company, like Pidelity or et cetera, at a higher standard rate, but has more options?"
-     },
-     {
-      "t0": 629.14,
-      "t1": 632.56,
-      "speaker": "Jim Cramer",
-      "text": "Look, I'm a big in favor of the S&P 500 as an index fund."
-     },
-     {
-      "t0": 632.74,
-      "t1": 634.06,
-      "speaker": "Jim Cramer",
-      "text": "I think that'll be terrific."
-     },
-     {
-      "t0": 634.06,
-      "t1": 635.47,
-      "speaker": "Jim Cramer",
-      "text": "That's what my retirement's in."
-     },
-     {
-      "t0": 635.42,
-      "t1": 637.18,
-      "speaker": "Jim Cramer",
-      "text": "and that's what your retirement should be in."
-     },
-     {
-      "t0": 637.4,
-      "t1": 638.58,
-      "speaker": "Jim Cramer",
-      "text": "I think that'll be fine."
-     },
-     {
-      "t0": 638.58,
-      "t1": 639.74,
-      "speaker": "Jim Cramer",
-      "text": "I love diversification."
-     },
-     {
-      "t0": 640.22,
-      "t1": 641.86,
-      "speaker": "Jim Cramer",
-      "text": "Remember my first two rules."
-     },
-     {
-      "t0": 642.06,
-      "t1": 642.9,
-      "speaker": "Jim Cramer",
-      "text": "Bulls make money."
-     },
-     {
-      "t0": 643.68,
-      "t1": 644.52,
-      "speaker": "Jim Cramer",
-      "text": "Bears make money."
-     },
-     {
-      "t0": 644.62,
-      "t1": 646.82,
-      "speaker": "Jim Cramer",
-      "text": "But pigs, they get slaughtered."
-     },
-     {
-      "t0": 647.62,
-      "t1": 648.9,
-      "speaker": "Jim Cramer",
-      "text": "Don't be greedy."
-     },
-     {
-      "t0": 649.02,
-      "t1": 650.14,
-      "speaker": "Jim Cramer",
-      "text": "Be disciplined."
-     },
-     {
-      "t0": 650.28,
-      "t1": 652.94,
-      "speaker": "Jim Cramer",
-      "text": "And don't be afraid to pay the tax ban on profits you've earned."
-     },
-     {
-      "t0": 652.94,
-      "t1": 654.12,
-      "speaker": "Jim Cramer",
-      "text": "We love taking profits."
-     },
-     {
-      "t0": 654.42,
-      "t1": 662.32,
-      "speaker": "Jim Cramer",
-      "text": "Coming up, from portfolio maintenance to learning how to do your homework, I'm gonna hit my investing rules that I think are the key to mastering this market."
-     },
-     {
-      "t0": 662.34,
-      "t1": 663.43,
-      "speaker": "Jim Cramer",
-      "text": "You don't wanna miss them."
-     },
-     {
-      "t0": 663.38,
-      "t1": 668.16,
-      "speaker": "Jim Cramer",
-      "text": "So stay with"
-     },
-     {
-      "t0": 672.82,
-      "t1": 696.34,
-      "speaker": "caller",
-      "text": "Cramer."
-     },
-     {
-      "t0": 703.94,
-      "t1": 711.02,
-      "speaker": "caller",
-      "text": "these shattering boundaries, go to disruptors.cnbc.com to apply before March 5th."
-     },
-     {
-      "t0": 717.98,
-      "t1": 720.68,
-      "speaker": "Jim Cramer",
-      "text": "At the end of the day, we're only human."
-     },
-     {
-      "t0": 721.0,
-      "t1": 729.0,
-      "speaker": "Jim Cramer",
-      "text": "If you remember only one thing about being an investor, that's it, nobody's perfect, everyone's fallible, and it's inevitable that we're gonna make mistakes."
-     },
-     {
-      "t0": 729.28,
-      "t1": 730.6,
-      "speaker": "Jim Cramer",
-      "text": "Just the nature of the business."
-     },
-     {
-      "t0": 730.88,
-      "t1": 733.94,
-      "speaker": "Jim Cramer",
-      "text": "That's why if you wanna own individual stocks, you need to follow a set of rules."
-     },
-     {
-      "t0": 734.32,
-      "t1": 740.13,
-      "speaker": "Jim Cramer",
-      "text": "Rules that are designed to protect you from yourself, which brings me to my next commandment, and this is a really important one."
-     },
-     {
-      "t0": 740.08,
-      "t1": 741.74,
-      "speaker": "Jim Cramer",
-      "text": "Never buy all at once."
-     },
-     {
-      "t0": 741.82,
-      "t1": 742.94,
-      "speaker": "Jim Cramer",
-      "text": "I can't stress it enough."
-     },
-     {
-      "t0": 743.1,
-      "t1": 747.18,
-      "speaker": "Jim Cramer",
-      "text": "Do not enter any circumstances, buy your whole position at once."
-     },
-     {
-      "t0": 747.5,
-      "t1": 750.88,
-      "speaker": "Jim Cramer",
-      "text": "This is something you can see us put into practice constantly to travel trust."
-     },
-     {
-      "t0": 751.04,
-      "t1": 754.4,
-      "speaker": "Jim Cramer",
-      "text": "One more reason I think you should join the CNBC Investing Club, shameless promotion."
-     },
-     {
-      "t0": 754.8,
-      "t1": 758.42,
-      "speaker": "Jim Cramer",
-      "text": "Buy all at once is your folly, yet no broker likes to fool around with partial orders."
-     },
-     {
-      "t0": 758.8,
-      "t1": 762.48,
-      "speaker": "Jim Cramer",
-      "text": "No financial advisor has the time to buy stocks methodically over time."
-     },
-     {
-      "t0": 762.56,
-      "t1": 765.66,
-      "speaker": "Jim Cramer",
-      "text": "The game is to get the trade done at one level, in a big way."
-     },
-     {
-      "t0": 765.96,
-      "t1": 767.48,
-      "speaker": "Jim Cramer",
-      "text": "Make the statement buy."
-     },
-     {
-      "t0": 767.58,
-      "t1": 768.71,
-      "speaker": "Jim Cramer",
-      "text": "Boy, do I hate statement buys."
-     },
-     {
-      "t0": 768.66,
-      "t1": 771.6,
-      "speaker": "Jim Cramer",
-      "text": "get to position the sheets that are in the portfolio now."
-     },
-     {
-      "t0": 771.62,
-      "t1": 772.62,
-      "speaker": "Jim Cramer",
-      "text": "I don't like that either."
-     },
-     {
-      "t0": 773.0,
-      "t1": 774.84,
-      "speaker": "Jim Cramer",
-      "text": "Where I stand, it's all wrong."
-     },
-     {
-      "t0": 775.22,
-      "t1": 776.08,
-      "speaker": "Jim Cramer",
-      "text": "100% wrong."
-     },
-     {
-      "t0": 776.24,
-      "t1": 779.28,
-      "speaker": "Jim Cramer",
-      "text": "You should never buy all at once and you should never sell all at once."
-     },
-     {
-      "t0": 779.34,
-      "t1": 784.0,
-      "speaker": "Jim Cramer",
-      "text": "Instead, I need you to stage your buys, work your orders, try to get the best price over time."
-     },
-     {
-      "t0": 784.26,
-      "t1": 784.78,
-      "speaker": "Jim Cramer",
-      "text": "Why?"
-     },
-     {
-      "t0": 784.98,
-      "t1": 787.3,
-      "speaker": "Jim Cramer",
-      "text": "Okay, when I first started as a professional, I met."
-     },
-     {
-      "t0": 787.34,
-      "t1": 792.34,
-      "speaker": "Jim Cramer",
-      "text": "I really wanted to prove to everyone just how clever and smart I was and how right I would be."
-     },
-     {
-      "t0": 792.46,
-      "t1": 796.37,
-      "speaker": "Jim Cramer",
-      "text": "So if I felt like buying say Caterpillar, okay, I said, buy God, I'll buy it now."
-     },
-     {
-      "t0": 796.32,
-      "t1": 800.98,
-      "speaker": "Jim Cramer",
-      "text": "Big, all at once, make a statement, because I was so sure of how right I was."
-     },
-     {
-      "t0": 801.04,
-      "t1": 805.54,
-      "speaker": "Jim Cramer",
-      "text": "Put me up on 50,000 cat, I'd scream, as if I were the smartest guy in the universe."
-     },
-     {
-      "t0": 806.32,
-      "t1": 812.96,
-      "speaker": "Jim Cramer",
-      "text": "When I think back about that young Kramer, mostly full head of hair, by the way, all I can say is that I was one arrogant son of a gun."
-     },
-     {
-      "t0": 813.08,
-      "t1": 814.78,
-      "speaker": "Jim Cramer",
-      "text": "Arrogant and wrong."
-     },
-     {
-      "t0": 815.18,
-      "t1": 816.02,
-      "speaker": "Jim Cramer",
-      "text": "What was my mistake?"
-     },
-     {
-      "t0": 816.24,
-      "t1": 819.24,
-      "speaker": "Jim Cramer",
-      "text": "If you went up by 50,000 shares of Caterpillar, you don't pick them all at once."
-     },
-     {
-      "t0": 819.32,
-      "t1": 820.44,
-      "speaker": "Jim Cramer",
-      "text": "That's pure hubris."
-     },
-     {
-      "t0": 820.78,
-      "t1": 822.42,
-      "speaker": "Jim Cramer",
-      "text": "What happens if it goes down?"
-     },
-     {
-      "t0": 822.5,
-      "t1": 824.38,
-      "speaker": "Jim Cramer",
-      "text": "You feel like a dope, and it might go down."
-     },
-     {
-      "t0": 824.62,
-      "t1": 825.27,
-      "speaker": "Jim Cramer",
-      "text": "That's my rule."
-     },
-     {
-      "t0": 825.22,
-      "t1": 826.5,
-      "speaker": "Jim Cramer",
-      "text": "Never buy all at once."
-     },
-     {
-      "t0": 826.64,
-      "t1": 833.92,
-      "speaker": "Jim Cramer",
-      "text": "Instead, I should have bought CAT in increments of, say, 5,000 shares gradually over time during that day, trying to get the best price I could."
-     },
-     {
-      "t0": 834.06,
-      "t1": 840.52,
-      "speaker": "Jim Cramer",
-      "text": "You put it in a small position, then you cross your fingers, hope it goes down so you can buy more at a lower level to get a better cost basis."
-     },
-     {
-      "t0": 840.52,
-      "t1": 841.12,
-      "speaker": "Jim Cramer",
-      "text": "You hear what I said?"
-     },
-     {
-      "t0": 841.16,
-      "t1": 843.36,
-      "speaker": "Jim Cramer",
-      "text": "I don't mind when the stock goes down if I can buy more."
-     },
-     {
-      "t0": 843.58,
-      "t1": 845.46,
-      "speaker": "Jim Cramer",
-      "text": "Now I no longer trade institutionally as you know."
-     },
-     {
-      "t0": 845.48,
-      "t1": 852.13,
-      "speaker": "Jim Cramer",
-      "text": "I no longer, say, trade in size, as we used to call it, probably still do, but I still invest in my travel trust."
-     },
-     {
-      "t0": 852.08,
-      "t1": 861.66,
-      "speaker": "Jim Cramer",
-      "text": "And whenever we have a new name, we buy and spoil increments, say 500 shares at a time to get, say, a 2,000 share position over the course of multiple days, preferably again at lower prices."
-     },
-     {
-      "t0": 861.78,
-      "t1": 862.21,
-      "speaker": "Jim Cramer",
-      "text": "That's right."
-     },
-     {
-      "t0": 862.18,
-      "t1": 865.34,
-      "speaker": "Jim Cramer",
-      "text": "We like it if our stocks go down so we can get an even better cost basis."
-     },
-     {
-      "t0": 865.44,
-      "t1": 867.64,
-      "speaker": "Jim Cramer",
-      "text": "And we lay out this whole process to members of the club."
-     },
-     {
-      "t0": 867.84,
-      "t1": 868.56,
-      "speaker": "Jim Cramer",
-      "text": "It makes sense."
-     },
-     {
-      "t0": 868.64,
-      "t1": 872.14,
-      "speaker": "Jim Cramer",
-      "text": "When you buy all at once, you're basically declaring that the stock absolutely won't go any lower."
-     },
-     {
-      "t0": 872.14,
-      "t1": 873.1,
-      "speaker": "Jim Cramer",
-      "text": "I mean, come on, that's crazy."
-     },
-     {
-      "t0": 873.34,
-      "t1": 875.3,
-      "speaker": "Jim Cramer",
-      "text": "Nobody has that kind of insight all the time."
-     },
-     {
-      "t0": 875.58,
-      "t1": 879.93,
-      "speaker": "Jim Cramer",
-      "text": "Buying gradually in stages is about recognizing that our judgment is fallible."
-     },
-     {
-      "t0": 879.88,
-      "t1": 882.34,
-      "speaker": "Jim Cramer",
-      "text": "So, why don't more people do it my way?"
-     },
-     {
-      "t0": 882.46,
-      "t1": 887.28,
-      "speaker": "Jim Cramer",
-      "text": "Why don't investors, if they want 500 shares in ExxonMobil, decide to buy it in 100 share increments?"
-     },
-     {
-      "t0": 887.28,
-      "t1": 888.06,
-      "speaker": "Jim Cramer",
-      "text": "Why won't they?"
-     },
-     {
-      "t0": 888.12,
-      "t1": 890.6,
-      "speaker": "Jim Cramer",
-      "text": "I think it's because they want to be big too."
-     },
-     {
-      "t0": 890.96,
-      "t1": 892.48,
-      "speaker": "Jim Cramer",
-      "text": "They don't want to waste the broker's time."
-     },
-     {
-      "t0": 892.56,
-      "t1": 894.18,
-      "speaker": "Jim Cramer",
-      "text": "Your broker wants to get the trade done."
-     },
-     {
-      "t0": 894.3,
-      "t1": 902.32,
-      "speaker": "Jim Cramer",
-      "text": "I know why brokers hate it when my old hedge fund would place incremental orders, but it's just plain numerous to put a major chunk of your net worth into any stock all at once."
-     },
-     {
-      "t0": 902.38,
-      "t1": 902.86,
-      "speaker": "Jim Cramer",
-      "text": "Who knows?"
-     },
-     {
-      "t0": 902.86,
-      "t1": 903.98,
-      "speaker": "Jim Cramer",
-      "text": "Maybe it will go into free fall."
-     },
-     {
-      "t0": 903.98,
-      "t1": 907.65,
-      "speaker": "Jim Cramer",
-      "text": "Of course, it doesn't just apply to having a broker, it applies just to electronic trading too."
-     },
-     {
-      "t0": 907.6,
-      "t1": 912.6,
-      "speaker": "Jim Cramer",
-      "text": "At the same time, many others simply want to pull the trigger on the whole position and then get it over with."
-     },
-     {
-      "t0": 912.68,
-      "t1": 914.0,
-      "speaker": "Jim Cramer",
-      "text": "They don't want to agonize."
+      "t0": 795.32,
+      "t1": 799.44,
+      "speaker": "Charlie Munger",
+      "text": "And if the world doesn't go to hell, are things so bad now?"
      }
     ],
     "audioSrcs": [
-     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-cramer-mm-rules-20261212.mp3"
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-agm-2019-delayed-gratification.mp3"
     ],
     "slowSrcs": [
-     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-cramer-mm-rules-20261212-075.mp3"
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-agm-2019-delayed-gratification-075.mp3"
     ],
-    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-cramer-mm-rules-20261212.json",
-    "note": "CNBC 'Mad Money' 팟캐스트 2026년 12월 12일 방송 'Cramer's Must-Know Rules for New Investors'의 앞부분 15분(원본 0:16–15:30)이에요. 짐 크레이머(Jim Cramer)가 약 96%를 직접 말해요. 0:00–1:30 규율이 확신보다 중요하다는 도입, 규칙은 40년 경험에서 나왔다는 이야기 → 1:30–7:10 규칙 1 'Bulls make money, bears make money, pigs get slaughtered'(욕심내다 수익을 다 돌려준 경험, 아마존을 일찍 판 사례) → 7:10–9:05 규칙 2 'It's okay to pay the taxes'(세금이 아까워 이익을 실현하지 않은 메이시스 투자자 사례) → 9:05–11:10 시청자 전화 두 통(손실 난 종목을 언제 다시 볼지, 퇴직 401(k)를 옮길지)과 광고 → 11:10–15:14 규칙 3 'Never buy all at once'(젊은 시절 캐터필러를 한 번에 샀던 오만, 나눠서 사는 이유). 자동 자막(음성 인식) 오타: homework at summer=bull market somewhere 추정(0:07), channel of trust·travel trust·Chapel Trust=Charitable Trust(0:53, 12:27, 14:05), stone canvas=stone tablets 추정(1:03), lowest five commanders=Ten Commandments 추정(1:06), cheap day=cheat day(1:47), Steiner partner=Steinhardt 추정(2:51), bring the register=ring the register(8:00), tax ban=tax man(10:50), Pidelity=Fidelity(10:18), buy and spoil increments=buy in small increments(14:12), plain numerous=plain ruinous 추정(14:54). 9:05–11:10 구간에는 시청자 전화와 광고가 섞여 있어요."
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-buffett-agm-2019-delayed-gratification.json",
+    "note": "CNBC 워런 버핏 아카이브(buffett.cnbc.com)에 있는 2019년 버크셔 해서웨이 주주총회 오전 세션 질의응답 중 13분(원본 1:45:56–1:59:19)이에요. 워런 버핏(Warren Buffett)이 약 70%, 찰리 멍거(Charlie Munger)가 약 13%를 말하고, 나머지는 13세 주주의 질문과 진행자 앤드루 로스 소킨(Andrew Ross Sorkin)이 읽는 주주 질문이에요. 0:00–5:21 13세 주주 닐의 질문 '아이들도 만족을 뒤로 미루는 능력을 기를 수 있나요?' → 멍거 '타고나는 것이지 가르치는 게 아니다', 버핏의 30년 국채와 저금리 이야기, '가족에게 즐거움을 주는 일도 하라', '돈과 행복은 어느 지점 이상에서는 상관관계가 없다', 'So, don't go overboard on delayed gratification.' → 5:32–13:22 후계 구도에 관한 익명 주주 질문(그레그 에이블·아지트 제인을 무대에 올릴 생각이 있는지) → 버핏: 좋은 생각이고 형식은 정해진 게 아니다, 테드·토드가 투자 질문에 답하지 않는 이유 → 멍거: 버크셔는 아주 독특하다, 'you're just going to have to endure us' → 버핏: 토요일에 전화가 와서 일요일에 100억 달러를 약속할 수 있는 회사라는 자산, 테드 웨슬러·토드 콤스의 역할 → 멍거: 공황이 오면 우리는 잘 처신할 줄 안다. 공식 자막 기준이라 정확해요(정렬 일치율 0.94). 공식 자막의 표기: 'It's got nothing involved over than Berkshire's word.'(10:20)는 'other than'의 오기예요. 괄호 속 (Laughter), (Applause)는 웃음·박수 표시예요."
    }
   ],
-  "task": "화요일은 짐 크레이머의 CNBC 'Mad Money' 팟캐스트 '신입 투자자를 위한 필수 규칙'(15분)이에요. 크레이머가 95% 넘게 직접 말해요. 출근길(8:30–9:00)에는 앞부분(0:00–7:10: 규율이 확신보다 중요하다는 도입, 규칙 1 'Bulls make money, bears make money, pigs get slaughtered')을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 뒷부분(7:10–15:14: 규칙 2 'It's okay to pay the taxes', 시청자 전화 두 통, 규칙 3 'Never buy all at once')을 들어요. 'discipline always trumps conviction', 'bulls make money, bears make money, pigs get slaughtered', 'a profit on paper is not the same as a profit in your bank account', 'never buy all at once'가 나오는 부분을 잘 들어 보세요. 가운데 9:05–11:10에는 시청자 전화와 광고가 있으니 가볍게 넘겨도 돼요. Part 1(앞 절반, 0:00–7:10)만 들어도 OK예요.",
+  "task": "화요일은 워런 버핏과 찰리 멍거의 2019년 버크셔 해서웨이 주주총회 질의응답(13분)이에요. 버핏이 약 70%, 멍거가 약 13%를 직접 말해요. 출근길(8:30–9:00)에는 앞부분(0:00–5:21: 13세 주주의 'delayed gratification' 질문, 멍거의 대답, 버핏이 말하는 저축과 즐거움의 균형, 돈과 행복)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 뒷부분(5:32–13:22: 후계 구도와 무대 형식에 관한 질문, 투자 결정을 공개하지 않는 이유, 멍거의 'endure us', 버핏이 말하는 버크셔의 약속이라는 자산, 멍거의 마무리)을 들어요. 'we identify it, we don't train it in', 'there's a lot to be said for', 'don't go overboard on delayed gratification', 'this format is not set in stone', 'we know how to behave well in a panic'가 나오는 부분을 잘 들어 보세요. Part 1(앞부분, 0:00–5:21)만 들어도 OK예요.",
   "quiz": {
-   "q": "In the first part, what is Jim Cramer's first rule for investors? a) Bulls make money, bears make money, but pigs get slaughtered: don't get greedy, and take some profits when a stock has run up a lot, b) Never sell a winning stock, because the best companies keep rising forever, c) Buy your whole position at once, so you don't miss the lowest price",
-   "answer": "a) 'We're going to start with the first one, which is bulls make money, bears make money, pigs, well they get slaughtered.'(2:21–2:34 근처) — 주가가 계속 올라 사람들이 수익에 도취될 때 욕심(돼지)을 부리지 말고 일부 이익을 실현하라는 뜻이에요. 고점 근처에서 이익을 챙긴 사람이 어려운 시기에도 시장에 남을 수 있었다고 말해요."
+   "q": "In the first part, what does Warren Buffett say about delayed gratification? a) Don't go overboard on it: doing things that bring you and your family enjoyment also matters, and people are not happier just because they get super rich, b) Always save every dime and never spend money on fun, because saving is the best thing to do in life, c) Children can easily be trained to delay gratification if their parents are strict",
+   "answer": "a) 'So, don't go overboard on delayed gratification.'(5:17–5:21) — 버핏은 가족과 함께 즐거움을 주는 일을 하는 것도 중요하다고 말하고, 아주 큰 부자가 된다고 더 행복해지는 것은 아니며 돈과 행복의 상관관계는 어느 지점 이상에서는 보이지 않는다고 말해요. 참고로 멍거는 만족을 미루는 성향은 타고나는 것이지 가르쳐서 길러지는 게 아니라고 답했어요."
   }
  },
  "shadowing": {
   "lang": "en-US",
-  "source": "Jim Cramer · CNBC Mad Money podcast (Dec 12, 2026)",
+  "source": "Warren Buffett · Berkshire Hathaway Annual Meeting Q&A (May 4, 2019)",
   "sentences": [
    {
-    "text": "In many cases, I did have to learn them the hard way.",
-    "ko": "많은 경우, 저는 그것들을 힘들게 배워야 했어요.",
-    "t0": 86.66,
-    "t1": 91.48,
+    "text": "I think they are happier when they don't have to worry about money.",
+    "ko": "돈을 걱정하지 않아도 될 때 사람들이 더 행복하다고 생각해요.",
+    "t0": 303.45,
+    "t1": 308.25,
     "track": 0
    },
    {
-    "text": "One of my chief goals is to help you stay in the game.",
-    "ko": "저의 주요 목표 중 하나는 여러분이 게임에서 계속 살아남도록 돕는 거예요.",
-    "t0": 288.7,
-    "t1": 291.6,
+    "text": "But you don't see a correlation between happiness and money, beyond a certain place.",
+    "ko": "하지만 어느 지점을 넘어서면 행복과 돈 사이의 상관관계는 보이지 않아요.",
+    "t0": 308.25,
+    "t1": 316.71,
     "track": 0
    },
    {
-    "text": "A profit on paper is not the same as a profit in your bank account.",
-    "ko": "장부상 이익은 은행 계좌에 들어온 이익과 같지 않아요.",
-    "t0": 513.6,
-    "t1": 516.9,
+    "text": "So, don't go overboard on delayed gratification.",
+    "ko": "그러니 만족을 뒤로 미루는 것을 지나치게 하지는 마세요.",
+    "t0": 316.71,
+    "t1": 320.52,
     "track": 0
    },
    {
-    "text": "You haven't made any money until you ring the register.",
-    "ko": "이익을 실현하기 전까지는 돈을 번 게 아니에요.",
-    "t0": 518.54,
-    "t1": 522.28,
+    "text": "And this format is not set in stone at all.",
+    "ko": "그리고 이 형식은 전혀 고정된 것이 아니에요.",
+    "t0": 393.53,
+    "t1": 401.89,
     "track": 0
    },
    {
-    "text": "I don't mind when the stock goes down if I can buy more.",
-    "ko": "더 살 수 있다면 주가가 내려가도 괜찮아요.",
-    "t0": 841.16,
-    "t1": 843.36,
+    "text": "We've done better because we don't publish every day what we're buying and selling.",
+    "ko": "우리가 무엇을 사고파는지 매일 공개하지 않았기 때문에 더 좋은 성과를 냈어요.",
+    "t0": 486.27,
+    "t1": 490.48,
     "track": 0
    }
   ]
@@ -1737,14 +1036,19 @@
    "example": "For the cruise industry, it looks like plain sailing ahead. (The Economist)"
   },
   {
-   "word": "ring the register",
-   "meaning": "이익을 실현하다 (계산대를 울리다)",
-   "example": "You haven't made any money until you ring the register. (Jim Cramer)"
+   "word": "delayed gratification",
+   "meaning": "만족 지연, 당장의 만족을 뒤로 미루는 것",
+   "example": "I want to know, is there any way that kids can develop the delayed gratification skill? (2019 Berkshire annual meeting)"
   },
   {
-   "word": "stay in the game",
-   "meaning": "(시장·경쟁에서) 계속 살아남다, 판에 남아 있다",
-   "example": "One of my chief goals is to help you stay in the game. (Jim Cramer)"
+   "word": "there's a lot to be said for",
+   "meaning": "~에는 좋은 점이 많다, ~도 충분히 가치가 있다",
+   "example": "I think there's a lot to be said for doing things that bring you and your family enjoyment, rather than trying to save every dime. (Warren Buffett)"
+  },
+  {
+   "word": "not set in stone",
+   "meaning": "확정된 것이 아닌, 바뀔 수 있는",
+   "example": "And this format is not set in stone at all. (Warren Buffett)"
   }
  ],
  "writing": {
@@ -1753,14 +1057,14 @@
   "hint": "이런 표현을 써 보세요: At first, ... seemed ..., but ... / It began to attract a wider audience because ... / Larger scale helped keep down unit costs, so ... / As demand outstripped supply, ..."
  },
  "speaking": {
-  "prompt": "In one minute: Jim Cramer says 'discipline always trumps conviction' and 'bulls make money, bears make money, but pigs get slaughtered.' Think of a rule you follow to stay disciplined, at work, with money, or in daily life. Why does that rule help you?",
+  "prompt": "In one minute: Warren Buffett says 'don't go overboard on delayed gratification' and that doing things that bring you and your family enjoyment matters too. When do you choose to wait and save, and when do you choose to enjoy something now?",
   "phrases": [
-   "One rule I try to follow is ...",
-   "I learned it the hard way when ...",
-   "For me, discipline means ..."
+   "There's a lot to be said for ...",
+   "I'd rather enjoy ... now than ...",
+   "For me, the balance is ..."
   ],
   "seconds": 60,
-  "alt": "쉬운 버전: Say three short sentences (e.g. I have a simple rule. I follow it even when I feel excited. It helps me avoid mistakes.)."
+  "alt": "쉬운 버전: Say three short sentences (e.g. I like to save money. I also enjoy small treats. I try to keep a balance.)."
  },
  "evening": {
   "book": "(다음 책 미정)",
