@@ -1,0 +1,988 @@
+{
+ "date": "2026-12-30",
+ "theme": "Losing and Regaining Fitness & Cramer's Investing Framework · 쉬는 동안의 체력 변화, 그리고 크레이머의 투자 원칙",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Jim Cramer: his framework for investing",
+    "show": "CNBC · Mad Money podcast (Dec 29, 2026)",
+    "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/2e91df4f-5e26-480b-8f7a-9311b84d01e4/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=2e91df4f-5e26-480b-8f7a-9311b84d01e4&feed=TkQfZXMD",
+    "minutes": 13,
+    "episodeUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/2e91df4f-5e26-480b-8f7a-9311b84d01e4/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=2e91df4f-5e26-480b-8f7a-9311b84d01e4&feed=TkQfZXMD",
+    "speakerFocus": "Jim Cramer",
+    "transcript": [
+     {
+      "t0": 0.22,
+      "t1": 3.1,
+      "speaker": "Host",
+      "text": "Do you want to be on CNBC's Disruptor 50 list?"
+     },
+     {
+      "t0": 3.18,
+      "t1": 8.58,
+      "speaker": "Host",
+      "text": "For the 15th anniversary of D50, we're looking for the next generation of companies shattering boundaries."
+     },
+     {
+      "t0": 8.76,
+      "t1": 14.22,
+      "speaker": "Host",
+      "text": "Go to disruptors.cnbc.com to apply before March 5th."
+     },
+     {
+      "t0": 16.63,
+      "t1": 17.89,
+      "speaker": "Host",
+      "text": "My mission is simple,"
+     },
+     {
+      "t0": 18.05,
+      "t1": 19.59,
+      "speaker": "Jim Cramer",
+      "text": "to make you money."
+     },
+     {
+      "t0": 20.09,
+      "t1": 22.99,
+      "speaker": "Jim Cramer",
+      "text": "I'm here to level the playing field for all investors."
+     },
+     {
+      "t0": 23.49,
+      "t1": 27.69,
+      "speaker": "Jim Cramer",
+      "text": "There's always a homework at summer and I promise to help you find it."
+     },
+     {
+      "t0": 27.79,
+      "t1": 29.43,
+      "speaker": "Jim Cramer",
+      "text": "Mad Money starts now."
+     },
+     {
+      "t0": 32.82,
+      "t1": 34.69,
+      "speaker": "Jim Cramer",
+      "text": "Hey, I'm Kramer, welcome to Mad Money."
+     },
+     {
+      "t0": 34.64,
+      "t1": 37.04,
+      "speaker": "Jim Cramer",
+      "text": "Welcome to Cramer, our people and friends."
+     },
+     {
+      "t0": 37.42,
+      "t1": 39.2,
+      "speaker": "Jim Cramer",
+      "text": "I'm just trying to make you some money."
+     },
+     {
+      "t0": 39.48,
+      "t1": 44.14,
+      "speaker": "Jim Cramer",
+      "text": "My job is not just to entertain, but to educate and to teach you to be a better investor."
+     },
+     {
+      "t0": 44.2,
+      "t1": 48.38,
+      "speaker": "Jim Cramer",
+      "text": "So call me 1-800-743-CMC or tweet me at Jim Cramer."
+     },
+     {
+      "t0": 48.86,
+      "t1": 54.0,
+      "speaker": "Jim Cramer",
+      "text": "Tonight, I wanna share some of my accumulated wisdom and there's a lot to accumulate in this business."
+     },
+     {
+      "t0": 54.36,
+      "t1": 61.26,
+      "speaker": "Jim Cramer",
+      "text": "There are so many different things you need to balance in order to be a great investor that it can be hard to keep track of everything."
+     },
+     {
+      "t0": 61.58,
+      "t1": 68.56,
+      "speaker": "Jim Cramer",
+      "text": "Now, and a lot of this stuff is much more important and then the day-to-day action in any particular session, this stock went up, this stock went down."
+     },
+     {
+      "t0": 68.92,
+      "t1": 76.06,
+      "speaker": "Jim Cramer",
+      "text": "Without the right discipline, the right framework, the right, dare I say, philosophy, you're going to get yourself into trouble."
+     },
+     {
+      "t0": 77.4,
+      "t1": 79.04,
+      "speaker": "Jim Cramer",
+      "text": "And that's why we're all about discipline."
+     },
+     {
+      "t0": 79.04,
+      "t1": 89.16,
+      "speaker": "Jim Cramer",
+      "text": "When we manage the travel trust for the CNBC Investing Club, it's why we constantly fall back on the rules in our investing guide to guide our decision-making for every kind of market."
+     },
+     {
+      "t0": 89.38,
+      "t1": 92.39,
+      "speaker": "Jim Cramer",
+      "text": "And tonight, I'm gonna share some of them with you."
+     },
+     {
+      "t0": 92.34,
+      "t1": 96.24,
+      "speaker": "Jim Cramer",
+      "text": "But I know that the big picture financial advice can be hard to process."
+     },
+     {
+      "t0": 96.58,
+      "t1": 98.74,
+      "speaker": "Jim Cramer",
+      "text": "A lot of it is downright contradictory."
+     },
+     {
+      "t0": 99.14,
+      "t1": 100.24,
+      "speaker": "Jim Cramer",
+      "text": "That's a key word."
+     },
+     {
+      "t0": 100.44,
+      "t1": 108.58,
+      "speaker": "Jim Cramer",
+      "text": "We tell you to have conviction, to stick with the companies you believe in, and then we say you need to be ready to change your mind a point in time if the facts change."
+     },
+     {
+      "t0": 109.14,
+      "t1": 113.76,
+      "speaker": "Jim Cramer",
+      "text": "You need to be cautious, but you also need to be ready to pounce on opportunities when they present themselves."
+     },
+     {
+      "t0": 114.02,
+      "t1": 117.58,
+      "speaker": "Jim Cramer",
+      "text": "You need to be skeptical, but you also need to know when to suspend your disbelief."
+     },
+     {
+      "t0": 117.76,
+      "t1": 126.9,
+      "speaker": "Jim Cramer",
+      "text": "You need to avoid chasing stocks that have run too much, but you also shouldn't care too much where a stock is coming from, if you believe it's headed higher, believe me, I get it."
+     },
+     {
+      "t0": 126.94,
+      "t1": 131.46,
+      "speaker": "Jim Cramer",
+      "text": "If you take all my rules, literally, you're going to be running around in circles while tearing your hair out."
+     },
+     {
+      "t0": 132.14,
+      "t1": 133.2,
+      "speaker": "Jim Cramer",
+      "text": "How do you think it went wrong?"
+     },
+     {
+      "t0": 134.64,
+      "t1": 143.44,
+      "speaker": "Jim Cramer",
+      "text": "So tonight, we're going to take a step back, try to put all of this discipline stuff in perspective."
+     },
+     {
+      "t0": 143.84,
+      "t1": 151.2,
+      "speaker": "Jim Cramer",
+      "text": "Now, if you pick your own stocks, which you know I love, in addition to having a healthy the balance of index funds, which you know you need."
+     },
+     {
+      "t0": 151.54,
+      "t1": 156.06,
+      "speaker": "Jim Cramer",
+      "text": "The thing, well, let's just say what you got to have is good judgment."
+     },
+     {
+      "t0": 156.5,
+      "t1": 162.58,
+      "speaker": "Jim Cramer",
+      "text": "But obviously good investing judgment is not the kind of thing anyone can teach you in an hour of television or even a year of television."
+     },
+     {
+      "t0": 162.72,
+      "t1": 165.26,
+      "speaker": "Jim Cramer",
+      "text": "That's why I try to help you build good habits."
+     },
+     {
+      "t0": 165.38,
+      "t1": 170.52,
+      "speaker": "Jim Cramer",
+      "text": "I try to teach you the better ways to think about individual stocks and the whole market."
+     },
+     {
+      "t0": 170.58,
+      "t1": 174.12,
+      "speaker": "Jim Cramer",
+      "text": "I try to give you the tools you need to develop your own judgment."
+     },
+     {
+      "t0": 174.18,
+      "t1": 180.58,
+      "speaker": "Jim Cramer",
+      "text": "And why I focus on guiding you through the whole process more intensively in my investing club."
+     },
+     {
+      "t0": 180.8,
+      "t1": 187.42,
+      "speaker": "Jim Cramer",
+      "text": "Now, all my best professors in college focus on teaching us how to think, not teaching us what to think."
+     },
+     {
+      "t0": 187.62,
+      "t1": 190.02,
+      "speaker": "Jim Cramer",
+      "text": "I've always tried to take my cue from them."
+     },
+     {
+      "t0": 190.14,
+      "t1": 194.68,
+      "speaker": "Jim Cramer",
+      "text": "I wanna teach you how to be a better investor, not just tell you the stocks that I think are good investments."
+     },
+     {
+      "t0": 194.86,
+      "t1": 197.72,
+      "speaker": "Jim Cramer",
+      "text": "Also, I would have stopped doing this show years ago."
+     },
+     {
+      "t0": 197.92,
+      "t1": 201.16,
+      "speaker": "Jim Cramer",
+      "text": "The problem is, it's a heck of a lot to process."
+     },
+     {
+      "t0": 201.56,
+      "t1": 202.42,
+      "speaker": "Jim Cramer",
+      "text": "So what do we gotta do?"
+     },
+     {
+      "t0": 202.42,
+      "t1": 203.84,
+      "speaker": "Jim Cramer",
+      "text": "Well, we gotta try to put it in context."
+     },
+     {
+      "t0": 203.86,
+      "t1": 211.16,
+      "speaker": "Jim Cramer",
+      "text": "Now, first and foremost, When you're managing some of your own money before any other consideration, you need to know yourself."
+     },
+     {
+      "t0": 211.68,
+      "t1": 214.58,
+      "speaker": "Jim Cramer",
+      "text": "Now, I've said this before, and I'll keep saying it because it's so important."
+     },
+     {
+      "t0": 214.72,
+      "t1": 221.32,
+      "speaker": "Jim Cramer",
+      "text": "You simply can't know which stocks you should buy if you haven't taken the time to really consider what your objectives are."
+     },
+     {
+      "t0": 221.64,
+      "t1": 226.28,
+      "speaker": "Jim Cramer",
+      "text": "Do you need to build up your wealth while we make a major life-changing purchase like a home?"
+     },
+     {
+      "t0": 226.44,
+      "t1": 229.09,
+      "speaker": "Jim Cramer",
+      "text": "Are you just trying to get a decent return as you save for retirement?"
+     },
+     {
+      "t0": 229.04,
+      "t1": 233.4,
+      "speaker": "Jim Cramer",
+      "text": "Do you have enough money to burn that while you're taking a risk or more speculative positions?"
+     },
+     {
+      "t0": 233.44,
+      "t1": 234.78,
+      "speaker": "Jim Cramer",
+      "text": "It won't hurt you."
+     },
+     {
+      "t0": 235.1,
+      "t1": 237.4,
+      "speaker": "Jim Cramer",
+      "text": "So many people don't do that."
+     },
+     {
+      "t0": 237.42,
+      "t1": 240.54,
+      "speaker": "Jim Cramer",
+      "text": "They put all their money in speculative stocks hoping that they'll hit a home run."
+     },
+     {
+      "t0": 240.8,
+      "t1": 245.98,
+      "speaker": "Jim Cramer",
+      "text": "And then the truth is there's no one size fits all approach to investing."
+     },
+     {
+      "t0": 246.2,
+      "t1": 255.25,
+      "speaker": "Jim Cramer",
+      "text": "And anybody who tells you it's different is either dangerously misinformed or they're flat out lying to you, probably in order to sell you something."
+     },
+     {
+      "t0": 255.2,
+      "t1": 262.73,
+      "speaker": "Jim Cramer",
+      "text": "But far too often people will invest in the stock market with the simple poorly defined goal of making money That's right."
+     },
+     {
+      "t0": 262.72,
+      "t1": 263.8,
+      "speaker": "Jim Cramer",
+      "text": "Poorly defined goal."
+     },
+     {
+      "t0": 263.8,
+      "t1": 265.76,
+      "speaker": "Jim Cramer",
+      "text": "Yeah, we all want to make money."
+     },
+     {
+      "t0": 266.34,
+      "t1": 269.74,
+      "speaker": "Jim Cramer",
+      "text": "I Want it you want it, but how quickly do you want that return?"
+     },
+     {
+      "t0": 269.74,
+      "t1": 271.86,
+      "speaker": "Jim Cramer",
+      "text": "What are you willing to risk in order to get there?"
+     },
+     {
+      "t0": 271.86,
+      "t1": 274.48,
+      "speaker": "Jim Cramer",
+      "text": "How much can you even afford to risk in the first place?"
+     },
+     {
+      "t0": 274.48,
+      "t1": 289.24,
+      "speaker": "Jim Cramer",
+      "text": "These are all the crucial questions that you need to ask before you start picking any individual stocks Why because without a clearly defined goal you have no way to determine which stocks you should be buying In other words, your 401k or your IRA or brokerage account do not exist in a vacuum."
+     },
+     {
+      "t0": 289.52,
+      "t1": 294.94,
+      "speaker": "Jim Cramer",
+      "text": "If you're trying to save up for retirement, a stock like Tesla might not be the most appropriate place to put your capital."
+     },
+     {
+      "t0": 295.2,
+      "t1": 305.32,
+      "speaker": "Jim Cramer",
+      "text": "On the other hand, if you've already got a decent sized nest egg set aside for retirement and you just want some capital appreciation, then higher risk growth stocks all start to look a lot more attractive."
+     },
+     {
+      "t0": 305.78,
+      "t1": 311.73,
+      "speaker": "Jim Cramer",
+      "text": "In short, before you can start making judgments about individual stocks, you need to figure out what your own internal yours is going to look like."
+     },
+     {
+      "t0": 311.68,
+      "t1": 322.44,
+      "speaker": "Jim Cramer",
+      "text": "That's the foundation of good investing judgment knowing what you need so you can find stocks that suit those needs It's called suitability and it's important."
+     },
+     {
+      "t0": 322.58,
+      "t1": 329.8,
+      "speaker": "Jim Cramer",
+      "text": "Maybe one of the most important parts of investing Let's put it otherwise just in case that doesn't get could get through to you Let's say you want to fly across Pacific Ocean."
+     },
+     {
+      "t0": 329.8,
+      "t1": 330.9,
+      "speaker": "Jim Cramer",
+      "text": "You're doing an airplane."
+     },
+     {
+      "t0": 330.9,
+      "t1": 341.74,
+      "speaker": "Jim Cramer",
+      "text": "You're only seven forty seven You don't try to fly across the Pacific and on Ford Fiesta Now if you want to pick up your kids from school Taxing down Main Street to seven forty seven would be a little impractical wouldn't it in that situation you are,"
+     },
+     {
+      "t0": 341.74,
+      "t1": 344.08,
+      "speaker": "Jim Cramer",
+      "text": "indeed, better off with that Fiesta."
+     },
+     {
+      "t0": 344.98,
+      "t1": 346.44,
+      "speaker": "Jim Cramer",
+      "text": "How about if you're renovating your home?"
+     },
+     {
+      "t0": 346.44,
+      "t1": 352.14,
+      "speaker": "Jim Cramer",
+      "text": "Do you need to go to Home Depot for a metric ton of lumber and tiles and paint and maybe some power tools to get the job done?"
+     },
+     {
+      "t0": 352.26,
+      "t1": 355.46,
+      "speaker": "Jim Cramer",
+      "text": "The Ford Fiesta is probably too small and there's no way you're going to appear."
+     },
+     {
+      "t0": 355.46,
+      "t1": 357.56,
+      "speaker": "Jim Cramer",
+      "text": "I'd take a 747 to pack Home Depot."
+     },
+     {
+      "t0": 357.84,
+      "t1": 362.7,
+      "speaker": "Jim Cramer",
+      "text": "But a pickup truck, maybe a Ford Lightning, maybe that can do it."
+     },
+     {
+      "t0": 362.72,
+      "t1": 367.06,
+      "speaker": "Jim Cramer",
+      "text": "Now, this may sound simple, even downright obvious, but it's the same way with stocks."
+     },
+     {
+      "t0": 367.3,
+      "t1": 372.1,
+      "speaker": "Jim Cramer",
+      "text": "When you're saving for retirement, you want low-risk holdings that will give you a slow and steady return."
+     },
+     {
+      "t0": 372.42,
+      "t1": 383.48,
+      "speaker": "Jim Cramer",
+      "text": "For those of you who don't have time to research individual stocks, you really can't go wrong with a basic low-cost S&P 500 index fund that mimics the performance of the border market."
+     },
+     {
+      "t0": 383.5,
+      "t1": 388.68,
+      "speaker": "Jim Cramer",
+      "text": "Look, I've recommended index funds endlessly, and I'll keep doing it because they are phenomenal."
+     },
+     {
+      "t0": 389.42,
+      "t1": 395.44,
+      "speaker": "Jim Cramer",
+      "text": "At their best, they helped democratize the incredible engine of wealth creation that is the US stock market."
+     },
+     {
+      "t0": 395.64,
+      "t1": 407.11,
+      "speaker": "Jim Cramer",
+      "text": "America remains a growth country That's very business friendly compared to the rest of the developed world and when you buy an S&P 500 index fund You're basically betting on the long-term performance of the US economy historically."
+     },
+     {
+      "t0": 407.06,
+      "t1": 422.58,
+      "speaker": "Jim Cramer",
+      "text": "That's been a very good bet That's why I always say that you need to invest your first 10 grand in an index fund Don't bother trying to pick individual stocks until you have at least that much money in an index fund and preferably more It's the most important bedrock of your portfolio Now,"
+     },
+     {
+      "t0": 422.74,
+      "t1": 428.56,
+      "speaker": "Jim Cramer",
+      "text": "if you're looking to make slow and steady money over a period of decades, that's retirement investing in a nutshell."
+     },
+     {
+      "t0": 428.84,
+      "t1": 434.2,
+      "speaker": "Jim Cramer",
+      "text": "You might also consider certain kinds of individual stocks, especially consistent steady eddy companies with big dividends."
+     },
+     {
+      "t0": 434.44,
+      "t1": 444.86,
+      "speaker": "Jim Cramer",
+      "text": "A 4% dividend yield may not sound all that spectacular, but even if the underlying stock goes nowhere, that 4% annual return will double your money in 18 years, thanks to the magic of compounding."
+     },
+     {
+      "t0": 444.86,
+      "t1": 446.74,
+      "speaker": "Jim Cramer",
+      "text": "Of course, you got to reinvest that money."
+     },
+     {
+      "t0": 446.78,
+      "t1": 447.51,
+      "speaker": "Jim Cramer",
+      "text": "That is vital."
+     },
+     {
+      "t0": 447.46,
+      "t1": 455.9,
+      "speaker": "Jim Cramer",
+      "text": "You can get the same thing from treasury bonds, but stocks tend to offer the possibility of more capital appreciation than you'll ever get from a bond."
+     },
+     {
+      "t0": 456.22,
+      "t1": 462.64,
+      "speaker": "Jim Cramer",
+      "text": "Of course, not every investor is simply trying to fund the retirement, and even if you are, that may not be the only thing you want to do with your savings."
+     },
+     {
+      "t0": 462.86,
+      "t1": 464.36,
+      "speaker": "Jim Cramer",
+      "text": "This is another important point."
+     },
+     {
+      "t0": 464.44,
+      "t1": 466.18,
+      "speaker": "Jim Cramer",
+      "text": "You can have multiple objectives."
+     },
+     {
+      "t0": 466.4,
+      "t1": 468.8,
+      "speaker": "Jim Cramer",
+      "text": "You can and should have multiple pools of money."
+     },
+     {
+      "t0": 468.98,
+      "t1": 474.79,
+      "speaker": "Jim Cramer",
+      "text": "I like to break things up into your retirement portfolio where you need to be pretty cautious, and your discretionary may have money portfolio."
+     },
+     {
+      "t0": 474.74,
+      "t1": 505.36,
+      "speaker": "Jim Cramer",
+      "text": "The extra money that you're not going to need in order to support yourself after what the kids call late-stage Capitalism has ground you down and you're no longer able to work that Discretionary portfolios where you can afford to take more risks in order to generate higher profits But and this is a mighty big but for the vast majority of people your discretionary portfolio is going to be much less important than your retirement portfolio because it's not just retirement if you want to pay for a house to send your kids to college you should take a more conservative approach to managing that money."
+     },
+     {
+      "t0": 505.6,
+      "t1": 515.22,
+      "speaker": "Jim Cramer",
+      "text": "Whatever kind of account you put it in, your strategy for college tuition savings or future house savings should look more like your retirement portfolio than your mad money portfolio."
+     },
+     {
+      "t0": 515.52,
+      "t1": 524.34,
+      "speaker": "Jim Cramer",
+      "text": "So please get to know yourself before you jump down the rabbit hole of getting to know individual companies, something we always try to emphasize in the CNBC Investing Club, as you know."
+     },
+     {
+      "t0": 524.5,
+      "t1": 527.2,
+      "speaker": "Jim Cramer",
+      "text": "The bottom line, trust me, I get it."
+     },
+     {
+      "t0": 527.2,
+      "t1": 530.59,
+      "speaker": "Jim Cramer",
+      "text": "When you get excited about a particular stock, you often want to just dive right in."
+     },
+     {
+      "t0": 530.54,
+      "t1": 534.28,
+      "speaker": "Jim Cramer",
+      "text": "First, though, you need to consider what you're trying to get out of the market."
+     },
+     {
+      "t0": 534.34,
+      "t1": 535.84,
+      "speaker": "Jim Cramer",
+      "text": "You need to know yourself."
+     },
+     {
+      "t0": 536.06,
+      "t1": 541.76,
+      "speaker": "Jim Cramer",
+      "text": "The answer to that question is not going to be the same for everyone, but everything else stems from it."
+     },
+     {
+      "t0": 541.88,
+      "t1": 550.94,
+      "speaker": "Jim Cramer",
+      "text": "You can't make judgments about stocks until you know what characteristics you actually are seeking and you value."
+     },
+     {
+      "t0": 551.36,
+      "t1": 552.84,
+      "speaker": "Jim Cramer",
+      "text": "Tony in Washington, Tony."
+     },
+     {
+      "t0": 553.68,
+      "t1": 555.64,
+      "speaker": "Caller Tony",
+      "text": "Hey, Kramer, thanks for taking my call."
+     },
+     {
+      "t0": 555.7,
+      "t1": 556.82,
+      "speaker": "Jim Cramer",
+      "text": "Of course, Tony, what's up?"
+     },
+     {
+      "t0": 557.44,
+      "t1": 564.72,
+      "speaker": "Caller Tony",
+      "text": "You know, when I was working and contributing to my 401K, the only choices I had were mutual funds."
+     },
+     {
+      "t0": 565.36,
+      "t1": 569.52,
+      "speaker": "Caller Tony",
+      "text": "You know, I never made any real money until I started buying individual stocks."
+     },
+     {
+      "t0": 570.1,
+      "t1": 573.22,
+      "speaker": "Caller Tony",
+      "text": "I don't understand why mutual funds are so popular."
+     },
+     {
+      "t0": 573.84,
+      "t1": 576.32,
+      "speaker": "Jim Cramer",
+      "text": "Well, I mean, let's give mutual funds there, too."
+     },
+     {
+      "t0": 576.32,
+      "t1": 579.02,
+      "speaker": "Jim Cramer",
+      "text": "I mean, there have been some that have outperformed the market."
+     },
+     {
+      "t0": 579.44,
+      "t1": 586.5,
+      "speaker": "Jim Cramer",
+      "text": "And the 401K plans tend to have an array of mutual funds that you can pick so you to craft your own portfolio."
+     },
+     {
+      "t0": 587.02,
+      "t1": 596.14,
+      "speaker": "Jim Cramer",
+      "text": "I happen to like individual stocks and I like the S&P 500 because I like a low cost index fund that can continue to give me good returns and I'm a believer in that."
+     },
+     {
+      "t0": 596.14,
+      "t1": 598.38,
+      "speaker": "Jim Cramer",
+      "text": "So I understand, but I'm not gonna knock the mutual funders here."
+     },
+     {
+      "t0": 598.38,
+      "t1": 600.9,
+      "speaker": "Jim Cramer",
+      "text": "There's some very good companies that do a great job."
+     },
+     {
+      "t0": 601.2,
+      "t1": 604.42,
+      "speaker": "Caller Rambo",
+      "text": "Let's go to Rambo in California, Rambo."
+     },
+     {
+      "t0": 605.0,
+      "t1": 606.96,
+      "speaker": "Jim Cramer",
+      "text": "Blueya Jim, this is Rambo from San Jose."
+     },
+     {
+      "t0": 607.26,
+      "t1": 608.3,
+      "speaker": "Caller Rambo",
+      "text": "How you doing Rambo?"
+     },
+     {
+      "t0": 608.88,
+      "t1": 611.06,
+      "speaker": "Caller Rambo",
+      "text": "Awesome, Jim, I've got a question for you."
+     },
+     {
+      "t0": 611.14,
+      "t1": 615.64,
+      "speaker": "Caller Rambo",
+      "text": "One of the first metrics that I look at when evaluating an investment opportunity."
+     },
+     {
+      "t0": 615.76,
+      "t1": 617.74,
+      "speaker": "Caller Rambo",
+      "text": "Is the company's debt and enterprise value?"
+     },
+     {
+      "t0": 618.12,
+      "t1": 629.74,
+      "speaker": "Caller Rambo",
+      "text": "In many cases, I've found that although a company looks attractive on a price to earnings perspective, it becomes far less attractive on an enterprise value to earnings perspective, especially in this high interest rate environment."
+     },
+     {
+      "t0": 630.28,
+      "t1": 635.98,
+      "speaker": "Caller Rambo",
+      "text": "Can you give us a sense of how you factor in a company's debt and enterprise value when forming your investment thesis?"
+     },
+     {
+      "t0": 636.18,
+      "t1": 637.18,
+      "speaker": "Jim Cramer",
+      "text": "I think it's a great question."
+     },
+     {
+      "t0": 637.18,
+      "t1": 639.48,
+      "speaker": "Jim Cramer",
+      "text": "I'm gonna be very cut and dried and very simple."
+     },
+     {
+      "t0": 639.62,
+      "t1": 642.19,
+      "speaker": "Jim Cramer",
+      "text": "I look at how much money the company has to pay in interest."
+     },
+     {
+      "t0": 642.14,
+      "t1": 680.34,
+      "speaker": "Jim Cramer",
+      "text": "I look at how much money they make and I decide if they don't make enough money to cover that interest then it is a And every time I violate that principle I Go wrong Look before you start investing you have to find out what you're trying to get out of the market And then you set your goals in quarterly for you and once you know what you need then you can pick stocks But not before that all my money tonight from being flexible to having the right attitude I'm sharing some more investing rules that might help you become a master of this market and you want just can't miss this show So I want you to stay with framer"
+     },
+     {
+      "t0": 684.04,
+      "t1": 699.74,
+      "speaker": "Host",
+      "text": "Don't miss a second of mad money follow at Jim Cramer on X have a question tweet Cramer hashtag Mad mentions send Jim an email to mad money at CNBC calm or give us a call at 1-800-743 CNBC."
+     },
+     {
+      "t0": 700.4,
+      "t1": 701.4,
+      "speaker": "Host",
+      "text": "Miss something?"
+     },
+     {
+      "t0": 701.58,
+      "t1": 704.52,
+      "speaker": "Host",
+      "text": "Head to madmoney.cnbc.com."
+     },
+     {
+      "t0": 709.57,
+      "t1": 713.55,
+      "speaker": "Host",
+      "text": "AI is here, transforming how we work, live, and lead."
+     },
+     {
+      "t0": 713.83,
+      "t1": 717.43,
+      "speaker": "Host",
+      "text": "And the women I talk to aren't waiting for the future, they're shaping it."
+     },
+     {
+      "t0": 717.65,
+      "t1": 721.39,
+      "speaker": "Host",
+      "text": "I'm Julia Boorstin, senior media and tech correspondent at CNBC."
+     },
+     {
+      "t0": 721.75,
+      "t1": 729.0,
+      "speaker": "Host",
+      "text": "This is CNBC Changemakers, where I talk with the female leaders transforming business as AI reshapes the world."
+     },
+     {
+      "t0": 728.95,
+      "t1": 735.63,
+      "speaker": "Host",
+      "text": "Follow and listen to CNBC Changemakers Women Leading in the Age of AI, wherever you get your podcasts."
+     },
+     {
+      "t0": 744.31,
+      "t1": 746.75,
+      "speaker": "Jim Cramer",
+      "text": "Regular viewers know that I've got a lot of rules."
+     },
+     {
+      "t0": 746.95,
+      "t1": 754.53,
+      "speaker": "Jim Cramer",
+      "text": "The result of more than four decades in the money management business versus a broker, then as a hedge fund manager, then as a journalist, then as a commentator."
+     },
+     {
+      "t0": 754.91,
+      "t1": 759.03,
+      "speaker": "Jim Cramer",
+      "text": "I've got rules for investing, rules for trading, rules for what to do in a rally, or a sell-off."
+     },
+     {
+      "t0": 759.23,
+      "t1": 761.31,
+      "speaker": "Jim Cramer",
+      "text": "For rules for picking winners, avoiding losers."
+     },
+     {
+      "t0": 761.45,
+      "t1": 766.75,
+      "speaker": "Jim Cramer",
+      "text": "All of which we stress constantly when we show you how we run the charitable trust portfolio over the CMC Investing Club."
+     },
+     {
+      "t0": 767.45,
+      "t1": 775.51,
+      "speaker": "Jim Cramer",
+      "text": "It'll be a lot to think in, but as I mentioned before, the point of all these rules is to help you learn from my mistakes and develop your own judgment."
+     },
+     {
+      "t0": 775.81,
+      "t1": 779.87,
+      "speaker": "Jim Cramer",
+      "text": "I just explain why you need to have a clear understanding of your own objectives."
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-cramer-mm-framework-20261229.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-cramer-mm-framework-20261229-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-cramer-mm-framework-20261229.json",
+    "note": "CNBC Mad Money 팟캐스트 \"Cramer Shares His Framework For Investing\"(2026-12-29)의 처음 13분(원본 0:00–13:00)이에요. 짐 크레이머(Jim Cramer)가 대부분의 시간을 직접 말해요. 0:00–5:22 투자 규칙 사이의 모순, 스스로의 판단력을 기르는 습관, 투자를 시작하기 전에 자신의 목표부터 알아야 한다는 'suitability' → 5:22–9:11 목적에 맞는 교통수단 비유, 인덱스 펀드와 배당주, 노후 자금과 여유 자금의 분리 → 9:11–10:42 뮤추얼 펀드와 기업의 부채에 관한 청취자 전화 → 이후 방송 예고와 광고(약 11:24–12:24) → 12:24부터 다음 내용 시작. 자동 음성 인식(Whisper) 자막이라 오류가 있어요. 예를 들어 이름은 'Kramer'가 아니라 'Cramer', 6:12의 'border market'은 'broad market'으로 이해하면 돼요. 청취자 발언 일부도 자동으로 Jim Cramer로 표시됐을 수 있어요."
+   }
+  ],
+  "task": "수요일은 짐 크레이머가 자신의 투자 원칙을 설명하는 CNBC Mad Money 팟캐스트(13분)예요. 크레이머가 대부분을 직접 말해요. 출근길(8:30–9:00)에는 Part 1인 앞부분(0:00–5:22: 서로 모순돼 보이는 투자 조언, 좋은 판단력을 기르는 방법, 종목을 고르기 전에 자신의 투자 목표 정하기)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 퇴근길(17:30–18:10)에는 Part 2인 뒷부분(5:22–13:00: 목적에 맞는 투자, 인덱스 펀드와 복리, 자금을 목적별로 나누기, 청취자 질문)을 들어요. 광고가 나오는 11:24–12:24는 건너뛰고 12:24부터 들어도 괜찮아요. 'take a step back'(한발 물러서서 생각하다), 'how to think, not ... what to think'(무엇을 생각할지보다 생각하는 방법), 'no one size fits all approach'(모든 사람에게 맞는 단 하나의 방법은 없다), 'slow and steady return'(느리지만 꾸준한 수익)이 나오는 부분을 잘 들어 보세요. Part 1만 들어도 OK예요.",
+  "quiz": {
+   "q": "According to Cramer in the first part, what should investors do before picking individual stocks? a) Buy the stock that has risen the most recently, b) Define their own goals and decide how much risk they can afford, c) Put all their money into speculative stocks and hope for a big win",
+   "answer": "b) 'your objectives'와 'How much can you even afford to risk in the first place?'(4:31–4:49) — 크레이머는 종목을 고르기 전에 자기 자신을 알아야 하며, 얼마나 빨리 수익을 얻으려는지, 이를 위해 얼마나 큰 위험을 감수할 수 있는지 먼저 정하라고 말해요. 모든 사람에게 맞는 단 하나의 투자법은 없대요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Jim Cramer · CNBC Mad Money podcast (Dec 29, 2026)",
+  "sentences": [
+   {
+    "text": "That's why I try to help you build good habits.",
+    "ko": "그래서 저는 여러분이 좋은 습관을 기르도록 도와주려고 해요.",
+    "t0": 162.72,
+    "t1": 165.26,
+    "track": 0
+   },
+   {
+    "text": "And then the truth is there's no one size fits all approach to investing.",
+    "ko": "그리고 사실 모든 사람에게 똑같이 맞는 투자 방법은 없어요.",
+    "t0": 240.8,
+    "t1": 245.98,
+    "track": 0
+   },
+   {
+    "text": "How much can you even afford to risk in the first place?",
+    "ko": "애초에 여러분은 얼마나 많은 위험을 감수할 여유가 있나요?",
+    "t0": 271.86,
+    "t1": 274.48,
+    "track": 0
+   },
+   {
+    "text": "You can and should have multiple pools of money.",
+    "ko": "여러 목적으로 자금을 나눠 둘 수 있고, 그렇게 해야 해요.",
+    "t0": 466.4,
+    "t1": 468.8,
+    "track": 0
+   },
+   {
+    "text": "When you get excited about a particular stock, you often want to just dive right in.",
+    "ko": "특정 종목에 흥분하면 곧바로 뛰어들고 싶을 때가 많아요.",
+    "t0": 527.2,
+    "t1": 530.59,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "How fast do you lose fitness?",
+  "url": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+  "source": "The Economist",
+  "section": "Science & technology (Dec 25th 2026; HT reprint Dec 26th)",
+  "minutes": 10,
+  "summaryKo": "운동을 쉬면 심폐 체력은 비교적 빨리 떨어지지만 근력은 더 오래 유지되고, 근력은 다시 시작하는 것도 비교적 쉬워요. 2022년 메타분석에 따르면 VO2 max는 4주 쉬었을 때 약 4%, 최대 8주 쉬었을 때 최대 9.4% 감소했어요. 반면 최대 근력은 28일 정도 쉬어도 거의 변하지 않았고, 근력 운동 재개 실험에서는 5주 만에 이전 수준을 회복했어요. 적은 양의 운동만 유지해도 체력 저하를 늦출 수 있으며, 짧은 휴식이 장기적인 손실로 이어질 가능성은 낮다고 기사는 설명해요.",
+  "excerpt": [
+   "The bad news is that adaptability works both ways. Taking time off from exercise reduces cardiovascular fitness as well as strength, albeit at different rates. As far as scientists can tell, fitness begins to decline relatively quickly, whereas strength hangs around for longer. The good news is that, for strength at least, undoing losses seems to be easier than making gains in the first place.",
+   "What about getting it all back? One study published in 2024 had adults lift weights for ten weeks, stop for another ten weeks, then start again for ten more. It found that participants reached their previous high point within just five weeks of starting again. For cardiovascular fitness the picture is less clear, but many studies report it takes roughly as long to regain fitness as it does to lose it in the first place."
+  ],
+  "tip": "The bad news / The good news, whereas, as for, what about처럼 비교와 전환을 알려 주는 표현을 따라가며 심폐 체력과 근력의 차이를 구분해서 읽어 보세요. With that caveat in mind, there is some evidence of처럼 연구 결과를 단정하지 않고 신중하게 전달하는 과학 기사의 어투에도 주목하면 좋아요. (오늘 Mac이 오프라인이라 GPT-6.3-Astra 인텐시브 읽기와 전문 팩 대신 기본 읽기 형식으로 준비했어요.)"
+ },
+ "vocab": [
+  {
+   "word": "adaptable",
+   "meaning": "적응력이 있는, 상황에 맞게 변할 수 있는",
+   "example": "The human body is adaptable. (The Economist)"
+  },
+  {
+   "word": "sedentary",
+   "meaning": "앉아서 보내는, 활동량이 적은",
+   "example": "…what happens when you take the pressure off—perhaps over that liminal period between Christmas and the new year, when for many people life slows down amid a surfeit of pleasurable, sedentary activities like eating mince pies, drinking wine and lazing about in novelty jumpers? (The Economist)"
+  },
+  {
+   "word": "albeit",
+   "meaning": "비록 ~이긴 하지만",
+   "example": "Taking time off from exercise reduces cardiovascular fitness as well as strength, albeit at different rates. (The Economist)"
+  },
+  {
+   "word": "scant",
+   "meaning": "부족한, 거의 없는",
+   "example": "On endurance, the data are comparatively scant, so the numbers that follow are a little fuzzy. (The Economist)"
+  },
+  {
+   "word": "a proxy for",
+   "meaning": "~를 대신하는 지표, ~를 간접적으로 나타내는 것",
+   "example": "It found that VO2 max, a common proxy for fitness that measures your body’s ability to metabolise oxygen, fell by around 4% after four weeks off, and by as much as 9.4% after breaks lasting up to eight weeks. (The Economist)"
+  },
+  {
+   "word": "caveat",
+   "meaning": "단서, 유의할 점, 제한 사항",
+   "example": "With that caveat in mind, the study found that even a 28-day break only made a minimal difference to the maximum force you can produce. (The Economist)"
+  },
+  {
+   "word": "preserve",
+   "meaning": "유지하다, 보존하다",
+   "example": "One study published in 2011 found that cutting strength-training volume to just a ninth of its usual level was enough to preserve strength in young adults (older adults needed about a third of their usual dose). (The Economist)"
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: The Economist explains that when people stop exercising, cardiovascular fitness declines relatively quickly, whereas strength hangs around for longer. Write about a skill or habit you stopped for a while. What happened during the break, and how did it go when you started again?",
+  "question": "When you're very busy, how do you keep up with exercise or another healthy habit?",
+  "hint": "이런 표현을 써 보세요: I took a break from ... because ... / At first, it felt ..., albeit ... / With that caveat in mind, ... / Doing even small amounts helped me preserve ... / Next year, I plan to ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Jim Cramer says investors need to know themselves and define their goals before picking stocks. What are your goals for the coming year, and what small habit could help you reach one of them?",
+  "phrases": [
+   "Before I start, I need to figure out ...",
+   "There's no one-size-fits-all approach, but for me ...",
+   "A small habit that would help me is ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. I want to exercise more next year. I will walk for ten minutes a day. I think this small habit will help me.)."
+ },
+ "evening": {
+  "book": "(다음 책 미정)",
+  "pages": 1,
+  "note": "Wayside School은 12/28에 ch.30 Louis로 마지막 장까지 끝났어요. 다음 책을 고르는 동안 오늘은 읽고 싶은 영어책으로 가볍게 자유 읽기를 하거나, 좋아했던 Wayside School 장을 복습해도 좋아요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
