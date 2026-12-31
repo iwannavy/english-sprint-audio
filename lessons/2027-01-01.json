@@ -1,0 +1,982 @@
+{
+ "date": "2027-01-01",
+ "theme": "New Year, New Power & Buffett on a Life Worth Living · 개발도상국의 전력 변화와 새해에 돌아보는 버핏의 인생 조언",
+ "listening": {
+  "tracks": [
+   {
+    "title": "Warren Buffett & Charlie Munger: write your obituary and live up to it",
+    "show": "CNBC · Berkshire Hathaway Annual Meeting, afternoon session Q&A (May 6, 2023)",
+    "url": "https://buffett.cnbc.com/video/2023/05/08/afternoon-session---2023-meeting.html?t=2362s",
+    "minutes": 14,
+    "episodeUrl": "https://buffett.cnbc.com/video/2023/05/08/afternoon-session---2023-meeting.html",
+    "speakerFocus": "Warren Buffett",
+    "transcript": [
+     {
+      "t0": 2.0,
+      "t1": 6.48,
+      "speaker": "Audience Member",
+      "text": "But this is the first time that major mistakes stood out to me."
+     },
+     {
+      "t0": 6.64,
+      "t1": 15.36,
+      "speaker": "Audience Member",
+      "text": "Could you please advise us on what major mistakes we should avoid in both investing and in life?"
+     },
+     {
+      "t0": 15.8,
+      "t1": 19.48,
+      "speaker": "Audience Member",
+      "text": "I would also like to have Mr. Munger's thoughts too, please."
+     },
+     {
+      "t0": 19.48,
+      "t1": 20.68,
+      "speaker": "Audience Member",
+      "text": "Thank you very much."
+     },
+     {
+      "t0": 21.14,
+      "t1": 31.78,
+      "speaker": "Warren Buffett",
+      "text": "Well, the main, (APPLAUSE) Charlie said the major mistake you could make, you know, you're lucky if you're in the United States."
+     },
+     {
+      "t0": 32.12,
+      "t1": 35.66,
+      "speaker": "Warren Buffett",
+      "text": "If you go around the world you don't have a lot of choices in some places."
+     },
+     {
+      "t0": 36.94,
+      "t1": 42.02,
+      "speaker": "Warren Buffett",
+      "text": "But you should write your obituary and then try and figure out how to live up to it."
+     },
+     {
+      "t0": 44.14,
+      "t1": 51.23,
+      "speaker": "Warren Buffett",
+      "text": "And, you know, that's something you get wiser on as you go along."
+     },
+     {
+      "t0": 51.23,
+      "t1": 58.82,
+      "speaker": "Warren Buffett",
+      "text": "The business mistakes, you just want to make sure you don't make any mistakes that take you out of the game or come close to taking you out of your game."
+     },
+     {
+      "t0": 58.92,
+      "t1": 64.55,
+      "speaker": "Warren Buffett",
+      "text": "You should never have a night when you're worried about investing, I mean, assuming you have any money to invest at all."
+     },
+     {
+      "t0": 64.55,
+      "t1": 69.03,
+      "speaker": "Warren Buffett",
+      "text": "And you should just spend a little bit less than you earn."
+     },
+     {
+      "t0": 69.03,
+      "t1": 75.24,
+      "speaker": "Warren Buffett",
+      "text": "And you can spend a little bit more than you earn, and then you've got debt, and the chances are you'll never get out of debt."
+     },
+     {
+      "t0": 75.74,
+      "t1": 79.6,
+      "speaker": "Warren Buffett",
+      "text": "I'll make an exception in terms of a mortgage on your house."
+     },
+     {
+      "t0": 79.6,
+      "t1": 87.74,
+      "speaker": "Warren Buffett",
+      "text": "But credit card debt, and we're in the credit card business big time, and we'll stay in the credit card business, but why get behind the game?"
+     },
+     {
+      "t0": 87.94,
+      "t1": 97.93,
+      "speaker": "Warren Buffett",
+      "text": "And if you're effectively paying 12% or 14% or whatever percent you're paying on a credit card, you know, you're saying, \"I'm going to earn more than 12% or 14% of my money.\""
+     },
+     {
+      "t0": 97.93,
+      "t1": 100.16,
+      "speaker": "Warren Buffett",
+      "text": "And if you can do that, come to Berkshire Hathaway."
+     },
+     {
+      "t0": 100.24,
+      "t1": 107.99,
+      "speaker": "Warren Buffett",
+      "text": "So, it's, I hate to say this when Charlie's around me, but it's straight out of Ben Franklin."
+     },
+     {
+      "t0": 107.99,
+      "t1": 117.56,
+      "speaker": "Warren Buffett",
+      "text": "I mean, (LAUGH) and it's not that complicated."
+     },
+     {
+      "t0": 120.64,
+      "t1": 124.24,
+      "speaker": "Warren Buffett",
+      "text": "But you, well, I'll give you a couple lessons."
+     },
+     {
+      "t0": 124.3,
+      "t1": 130.01,
+      "speaker": "Warren Buffett",
+      "text": "You know, Tom Murphy, the first time I met him, said two things to me."
+     },
+     {
+      "t0": 130.01,
+      "t1": 132.46,
+      "speaker": "Warren Buffett",
+      "text": "He said, \"You can always tell someone to go to hell tomorrow.\""
+     },
+     {
+      "t0": 132.74,
+      "t1": 134.92,
+      "speaker": "Warren Buffett",
+      "text": "Well, that was great advice then."
+     },
+     {
+      "t0": 135.16,
+      "t1": 145.11,
+      "speaker": "Warren Buffett",
+      "text": "And think of what great advice it is when you can sit down at a computer and screw your life up forever by telling somebody to go to hell, or something else, in 30 seconds."
+     },
+     {
+      "t0": 145.11,
+      "t1": 146.84,
+      "speaker": "Warren Buffett",
+      "text": "And you can't erase it."
+     },
+     {
+      "t0": 147.48,
+      "t1": 149.92,
+      "speaker": "Warren Buffett",
+      "text": "And, you know, haven't lost the option."
+     },
+     {
+      "t0": 150.44,
+      "t1": 155.99,
+      "speaker": "Warren Buffett",
+      "text": "And he said, you know, \"Praise my name, criticize my category.\""
+     },
+     {
+      "t0": 155.99,
+      "t1": 157.81,
+      "speaker": "Warren Buffett",
+      "text": "Well, what makes more sense than that?"
+     },
+     {
+      "t0": 157.81,
+      "t1": 160.56,
+      "speaker": "Warren Buffett",
+      "text": "I mean, who do you like that criticizes you all the time?"
+     },
+     {
+      "t0": 161.98,
+      "t1": 170.32,
+      "speaker": "Warren Buffett",
+      "text": "And you don't need to vilify anybody to make your point on subjects of discussion."
+     },
+     {
+      "t0": 171.82,
+      "t1": 181.38,
+      "speaker": "Warren Buffett",
+      "text": "And then the other general piece of advice, I've never known anybody that was basically kind that died without friends."
+     },
+     {
+      "t0": 181.92,
+      "t1": 187.74,
+      "speaker": "Warren Buffett",
+      "text": "And I've known plenty of people with money that have died without friends, including their family."
+     },
+     {
+      "t0": 189.12,
+      "t1": 207.07,
+      "speaker": "Warren Buffett",
+      "text": "But I've never known anybody, and you know, I've seen a few people, including Tom Murphy Sr. and maybe Jr., who's here, (LAUGH) but certainly his dad, I never saw him, I watched him for 50 years, I never saw him do an unkind act."
+     },
+     {
+      "t0": 207.07,
+      "t1": 209.89,
+      "speaker": "Warren Buffett",
+      "text": "I didn't see him do very many stupid acts either."
+     },
+     {
+      "t0": 209.89,
+      "t1": 217.84,
+      "speaker": "Warren Buffett",
+      "text": "I mean, it wasn't that he was non-discriminating, he just decided that there was no reason to do it."
+     },
+     {
+      "t0": 217.84,
+      "t1": 221.05,
+      "speaker": "Warren Buffett",
+      "text": "And wow, what a difference that makes in life."
+     },
+     {
+      "t0": 221.05,
+      "t1": 221.75,
+      "speaker": "Warren Buffett",
+      "text": "Charlie?"
+     },
+     {
+      "t0": 224.22,
+      "t1": 247.0,
+      "speaker": "Charlie Munger",
+      "text": "Well, it's so simple to spend less than you earn, and invest shrewdly, and avoid toxic people and toxic activities, and try and keep learning all your life, et cetera, et cetera, and do a lot of deferred gratification because you prefer life that way."
+     },
+     {
+      "t0": 247.5,
+      "t1": 252.16,
+      "speaker": "Charlie Munger",
+      "text": "And if you do all those things, you are almost certain to succeed."
+     },
+     {
+      "t0": 252.5,
+      "t1": 256.4,
+      "speaker": "Charlie Munger",
+      "text": "And if you don't, you're going to need a lot of luck."
+     },
+     {
+      "t0": 258.36,
+      "t1": 260.67,
+      "speaker": "Charlie Munger",
+      "text": "And you don't want to need a lot of luck."
+     },
+     {
+      "t0": 260.67,
+      "t1": 266.5,
+      "speaker": "Charlie Munger",
+      "text": "You want to go into a game where you're very likely to win without having any unusual luck."
+     },
+     {
+      "t0": 266.92,
+      "t1": 276.12,
+      "speaker": "Warren Buffett",
+      "text": "I'd add one more thought too, you need to know how people can manipulate other people, and you need to resist the temptation to do it yourself."
+     },
+     {
+      "t0": 276.12,
+      "t1": 286.28,
+      "speaker": "Charlie Munger",
+      "text": "Oh yes, the toxic people who are trying to fool you or lie to you or aren't reliable in meeting their commitments."
+     },
+     {
+      "t0": 287.38,
+      "t1": 291.83,
+      "speaker": "Charlie Munger",
+      "text": "A great lesson of life is get them the hell out of your life."
+     },
+     {
+      "t0": 291.83,
+      "t1": 292.87,
+      "speaker": "Warren Buffett",
+      "text": "Yeah."
+     },
+     {
+      "t0": 292.87,
+      "t1": 293.89,
+      "speaker": "Charlie Munger",
+      "text": "And do it fast."
+     },
+     {
+      "t0": 293.89,
+      "t1": 296.3,
+      "speaker": "Charlie Munger",
+      "text": "(APPLAUSE) Do it fast."
+     },
+     {
+      "t0": 300.4,
+      "t1": 307.97,
+      "speaker": "Warren Buffett",
+      "text": "And I would add, Charlie would totally agree with me, do it tactfully, if possible, too."
+     },
+     {
+      "t0": 307.97,
+      "t1": 310.26,
+      "speaker": "Warren Buffett",
+      "text": "(LAUGH) But do get them out of your life."
+     },
+     {
+      "t0": 312.08,
+      "t1": 312.8,
+      "speaker": "Charlie Munger",
+      "text": "Yes."
+     },
+     {
+      "t0": 312.98,
+      "t1": 314.83,
+      "speaker": "Charlie Munger",
+      "text": "Yeah, I don't mind a little tact."
+     },
+     {
+      "t0": 314.83,
+      "t1": 318.49,
+      "speaker": "Charlie Munger",
+      "text": "(LAUGHTER) Or even a little financial cost."
+     },
+     {
+      "t0": 318.49,
+      "t1": 321.04,
+      "speaker": "Charlie Munger",
+      "text": "But the question is getting them the hell out of your life."
+     },
+     {
+      "t0": 321.54,
+      "t1": 323.06,
+      "speaker": "Warren Buffett",
+      "text": "OK, Becky?"
+     },
+     {
+      "t0": 324.26,
+      "t1": 329.32,
+      "speaker": "Becky Quick",
+      "text": "All right, this comes from Roger Lee Tan."
+     },
+     {
+      "t0": 330.0,
+      "t1": 337.64,
+      "speaker": "Becky Quick",
+      "text": "He says, \"My name is Roger from Hong Kong, a long-term shareholder of Berkshire, admirer and follower of Mr. Buffett's and Munger's wisdom and principle."
+     },
+     {
+      "t0": 337.88,
+      "t1": 342.67,
+      "speaker": "Becky Quick",
+      "text": "Both of you have said before that the most difficult problems in life are always people problems."
+     },
+     {
+      "t0": 342.67,
+      "t1": 348.94,
+      "speaker": "Becky Quick",
+      "text": "\"And one of the key lessons you have learned to be able to live a happy life and a successful life is to stay away from negative people."
+     },
+     {
+      "t0": 348.94,
+      "t1": 356.65,
+      "speaker": "Becky Quick",
+      "text": "My question is what to do if those negative people are your families, the people (LAUGHTER) whom you can't simply stay away from?\""
+     },
+     {
+      "t0": 356.65,
+      "t1": 357.12,
+      "speaker": "Warren Buffett",
+      "text": "Yeah."
+     },
+     {
+      "t0": 358.3,
+      "t1": 359.54,
+      "speaker": "Warren Buffett",
+      "text": "You minimize it."
+     },
+     {
+      "t0": 360.22,
+      "t1": 363.25,
+      "speaker": "Warren Buffett",
+      "text": "But you can't, no, I mean, there's no question about it."
+     },
+     {
+      "t0": 363.25,
+      "t1": 371.61,
+      "speaker": "Warren Buffett",
+      "text": "And Charlie gave an answer I thought was master of tact the other day when he says, \"You always ought to interact with people who behave well.\""
+     },
+     {
+      "t0": 371.61,
+      "t1": 374.1,
+      "speaker": "Warren Buffett",
+      "text": "He says, \"Of course, you have to make some exceptions for your family.\""
+     },
+     {
+      "t0": 375.26,
+      "t1": 379.08,
+      "speaker": "Warren Buffett",
+      "text": "But (LAUGH) it's true."
+     },
+     {
+      "t0": 380.14,
+      "t1": 399.24,
+      "speaker": "Warren Buffett",
+      "text": "And, you know, you really, I don't know what it's like to have, you know, a drunken, you know, bully-ish, probably father, but parent, just generally."
+     },
+     {
+      "t0": 399.42,
+      "t1": 402.6,
+      "speaker": "Warren Buffett",
+      "text": "I mean, you know, how do you handle it?"
+     },
+     {
+      "t0": 403.5,
+      "t1": 415.58,
+      "speaker": "Warren Buffett",
+      "text": "It's very interesting that the MacArthur family, the very famous John MacArthur, the man who set up the MacArthur Foundation, he had five kids."
+     },
+     {
+      "t0": 416.42,
+      "t1": 424.63,
+      "speaker": "Warren Buffett",
+      "text": "And four of them turned out to be superstars of one sort or another, and then they had this crazy, itinerant, drunken father."
+     },
+     {
+      "t0": 424.63,
+      "t1": 428.34,
+      "speaker": "Warren Buffett",
+      "text": "But they all decided that the thing to do was to get the hell out of the house."
+     },
+     {
+      "t0": 429.78,
+      "t1": 438.34,
+      "speaker": "Warren Buffett",
+      "text": "And so, he had this, the father of the — of the MacArthur Foundation that did that along with three of the siblings out of five."
+     },
+     {
+      "t0": 438.34,
+      "t1": 460.94,
+      "speaker": "Warren Buffett",
+      "text": "So, you know, I was lucky, I mean, and Charlie was lucky that, you know, if you have, I mean, our fathers saw plenty of shortcomings in both of us, but, you know, they would still be there for us."
+     },
+     {
+      "t0": 461.44,
+      "t1": 467.79,
+      "speaker": "Warren Buffett",
+      "text": "And if you have one that won't be there for you, you know, it's a very tough problem."
+     },
+     {
+      "t0": 467.79,
+      "t1": 480.42,
+      "speaker": "Warren Buffett",
+      "text": "And I think one way or another I probably would have gotten through with that, if I had that situation, but I think my life would've been a lot different."
+     },
+     {
+      "t0": 480.44,
+      "t1": 481.04,
+      "speaker": "Warren Buffett",
+      "text": "Charlie?"
+     },
+     {
+      "t0": 482.76,
+      "t1": 484.74,
+      "speaker": "Charlie Munger",
+      "text": "I have nothing to add."
+     },
+     {
+      "t0": 486.5,
+      "t1": 488.7,
+      "speaker": "Warren Buffett",
+      "text": "OK, station five?"
+     },
+     {
+      "t0": 492.6,
+      "t1": 496.34,
+      "speaker": "Audience Member",
+      "text": "Hey Warren and Charlie, good afternoon."
+     },
+     {
+      "t0": 496.54,
+      "t1": 498.87,
+      "speaker": "Audience Member",
+      "text": "My name is Sudakaredi Anapredi."
+     },
+     {
+      "t0": 498.87,
+      "t1": 502.2,
+      "speaker": "Audience Member",
+      "text": "I am from Bentonville, Arkansas, home of Walmart."
+     },
+     {
+      "t0": 502.68,
+      "t1": 508.54,
+      "speaker": "Audience Member",
+      "text": "I'm a shareholder since 2019, and my daughters are shareholders since 2020."
+     },
+     {
+      "t0": 509.36,
+      "t1": 531.34,
+      "speaker": "Audience Member",
+      "text": "My question is, this is my first time coming to shareholders, and my question is Walmart and Berkshire Hathaway has a very great relationship with BNSF, McLane, and consumer goods like Fruit of the Looms and Garanimals, and et cetera."
+     },
+     {
+      "t0": 531.52,
+      "t1": 539.82,
+      "speaker": "Audience Member",
+      "text": "My question is Garanimals is exclusively sold at Walmart, and Fruit of the Loom is sold at many other retailers."
+     },
+     {
+      "t0": 540.22,
+      "t1": 549.72,
+      "speaker": "Audience Member",
+      "text": "How does Berkshire Hathaway decide some items are sold at some retailers exclusively, versus others are sold at many retailers?"
+     },
+     {
+      "t0": 550.54,
+      "t1": 551.85,
+      "speaker": "Warren Buffett",
+      "text": "Well, that's a good question."
+     },
+     {
+      "t0": 551.85,
+      "t1": 559.34,
+      "speaker": "Warren Buffett",
+      "text": "But obviously you'd love to control, if you have a product, you'd love to control the distribution."
+     },
+     {
+      "t0": 559.6,
+      "t1": 563.99,
+      "speaker": "Warren Buffett",
+      "text": "And you're probably going to get better gross of margins if they ask for you by name."
+     },
+     {
+      "t0": 563.99,
+      "t1": 572.87,
+      "speaker": "Warren Buffett",
+      "text": "I mean, they just had an article about Bernard Arnault, who built LVMH, and you know, he's got a blue box at Tiffany."
+     },
+     {
+      "t0": 572.87,
+      "t1": 575.04,
+      "speaker": "Warren Buffett",
+      "text": "And the blue box itself means something."
+     },
+     {
+      "t0": 575.6,
+      "t1": 577.92,
+      "speaker": "Warren Buffett",
+      "text": "And Coca-Cola, the bottle meant something."
+     },
+     {
+      "t0": 578.0,
+      "t1": 589.57,
+      "speaker": "Warren Buffett",
+      "text": "In the 1920s, I think, there was a study that kind of (UNINTEL) bottle and blindfolded, and a very high percentage of the population could recognize it was Coca-Cola."
+     },
+     {
+      "t0": 589.57,
+      "t1": 596.76,
+      "speaker": "Warren Buffett",
+      "text": "When they can recognize not only the product, but the container, you know, you're going to have good gross margins."
+     },
+     {
+      "t0": 597.28,
+      "t1": 612.57,
+      "speaker": "Warren Buffett",
+      "text": "And if you're just another cola, and there have been hundreds of them, and even if you have distribution through something like Walmart, who has Sam's Cola, it just doesn't, it's not the same."
+     },
+     {
+      "t0": 612.57,
+      "t1": 615.27,
+      "speaker": "Warren Buffett",
+      "text": "I mean, here I am, you know?"
+     },
+     {
+      "t0": 615.27,
+      "t1": 626.65,
+      "speaker": "Warren Buffett",
+      "text": "And 1886 or so, John Pemberton in Atlanta created it, and they spent a very significant amount of money advertising."
+     },
+     {
+      "t0": 626.65,
+      "t1": 629.39,
+      "speaker": "Warren Buffett",
+      "text": "And on the other hand, Hershey's didn't spend any money on advertising."
+     },
+     {
+      "t0": 629.39,
+      "t1": 637.26,
+      "speaker": "Warren Buffett",
+      "text": "So, we have observed, Charlie and I both, have observed so many products, so many methods of retail."
+     },
+     {
+      "t0": 637.26,
+      "t1": 646.08,
+      "speaker": "Warren Buffett",
+      "text": "And we really think we know quite a bit about them, and we also know how much we don't know about it at the same time."
+     },
+     {
+      "t0": 646.32,
+      "t1": 653.9,
+      "speaker": "Warren Buffett",
+      "text": "And it doesn't mean that we want to go into retailing ourselves, but it does mean we've learned, to some extent, what to avoid."
+     },
+     {
+      "t0": 655.1,
+      "t1": 659.38,
+      "speaker": "Warren Buffett",
+      "text": "And we've learned when somebody really has something."
+     },
+     {
+      "t0": 659.82,
+      "t1": 660.89,
+      "speaker": "Warren Buffett",
+      "text": "And Garanimals has something."
+     },
+     {
+      "t0": 660.89,
+      "t1": 668.4,
+      "speaker": "Warren Buffett",
+      "text": "It's just that there's only been, you know, Walmart does a great job of distribution for us."
+     },
+     {
+      "t0": 668.48,
+      "t1": 671.88,
+      "speaker": "Warren Buffett",
+      "text": "And it's a good product for Walmart, it's a good product for us."
+     },
+     {
+      "t0": 672.9,
+      "t1": 692.64,
+      "speaker": "Warren Buffett",
+      "text": "And on Fruit of the Loom, they can sell lots of types of underwear, and they can do a big volume, but we're not going to make as much money, as well as I believe the capital employed or anything, with a product that has a whole bunch of competitors."
+     },
+     {
+      "t0": 692.7,
+      "t1": 705.31,
+      "speaker": "Warren Buffett",
+      "text": "And if the kid wants a Garanimals, well, pajamas or something, it's not the sort of product that causes people to drive 20 miles out of their way to buy it, or anything of the sort."
+     },
+     {
+      "t0": 705.31,
+      "t1": 728.27,
+      "speaker": "Warren Buffett",
+      "text": "But if you're in the Walmart and you're picking out pajamas or something for the kid, and he or she wants a particular product, and it's reasonably priced and everything, and wears well and everything, you know, we're happy to have it distributed through somebody with the distribution power of Walmart."
+     },
+     {
+      "t0": 728.27,
+      "t1": 731.14,
+      "speaker": "Warren Buffett",
+      "text": "And they're very happy to have the product."
+     },
+     {
+      "t0": 732.82,
+      "t1": 739.4,
+      "speaker": "Warren Buffett",
+      "text": "On balance it's obviously better if you own See's Candy than if you own the no-name candy company."
+     },
+     {
+      "t0": 739.9,
+      "t1": 745.15,
+      "speaker": "Warren Buffett",
+      "text": "You know, particularly when people buy it as gifts a couple times a year."
+     },
+     {
+      "t0": 745.15,
+      "t1": 764.82,
+      "speaker": "Warren Buffett",
+      "text": "I mean, they know that if they give their girlfriend, if they give somebody in the hospital, if they give a gift at Christmas or going to a dinner, they know if they hand the box of candy to somebody they don't say at the same time, \"Here, I got a wonderful deal on this candy.\""
+     },
+     {
+      "t0": 764.94,
+      "t1": 766.98,
+      "speaker": "Warren Buffett",
+      "text": "I mean, that just kills the moment, right?"
+     },
+     {
+      "t0": 767.42,
+      "t1": 772.52,
+      "speaker": "Warren Buffett",
+      "text": "What they really want to see is a smile on the other person's face that they're receiving it, and they get it."
+     },
+     {
+      "t0": 772.68,
+      "t1": 784.38,
+      "speaker": "Warren Buffett",
+      "text": "So, knowing what customers, and See's boxed chocolates, A, are not remotely the market that soft drinks are."
+     },
+     {
+      "t0": 786.56,
+      "t1": 790.34,
+      "speaker": "Warren Buffett",
+      "text": "And the product does not travel particularly."
+     },
+     {
+      "t0": 790.7,
+      "t1": 792.07,
+      "speaker": "Warren Buffett",
+      "text": "Hershey's chocolate didn't travel."
+     },
+     {
+      "t0": 792.07,
+      "t1": 798.7,
+      "speaker": "Warren Buffett",
+      "text": "I mean, if you look at candy bars, what's popular in the U.K. isn't that popular in the U.S. and all kinds of things."
+     },
+     {
+      "t0": 799.9,
+      "t1": 800.93,
+      "speaker": "Warren Buffett",
+      "text": "Coca-Cola travels."
+     },
+     {
+      "t0": 800.93,
+      "t1": 807.22,
+      "speaker": "Warren Buffett",
+      "text": "There's 200 countries, roughly, and probably 180 of them it's the dominant product."
+     },
+     {
+      "t0": 807.46,
+      "t1": 810.15,
+      "speaker": "Warren Buffett",
+      "text": "And how do you do it?"
+     },
+     {
+      "t0": 810.15,
+      "t1": 815.74,
+      "speaker": "Warren Buffett",
+      "text": "Well, it helps if you started in 1886 (LAUGH) and go from that point forward."
+     },
+     {
+      "t0": 816.7,
+      "t1": 818.33,
+      "speaker": "Warren Buffett",
+      "text": "So, we've learned a lot."
+     },
+     {
+      "t0": 818.33,
+      "t1": 819.7,
+      "speaker": "Warren Buffett",
+      "text": "We got lots to learn."
+     },
+     {
+      "t0": 820.7,
+      "t1": 824.89,
+      "speaker": "Warren Buffett",
+      "text": "But we did learn that something like Garanimals we understood."
+     },
+     {
+      "t0": 824.89,
+      "t1": 831.65,
+      "speaker": "Warren Buffett",
+      "text": "When it came around nobody had ever heard of it and we bought it for a very low price, as it turned out."
+     },
+     {
+      "t0": 831.65,
+      "t1": 837.57,
+      "speaker": "Warren Buffett",
+      "text": "And 20 years ago, and still nobody knows it, or that we own it, and that's fine."
+     },
+     {
+      "t0": 837.57,
+      "t1": 842.62,
+      "speaker": "Warren Buffett",
+      "text": "But they know what Garanimals are, and it has legs."
+     },
+     {
+      "t0": 842.82,
+      "t1": 844.95,
+      "speaker": "Warren Buffett",
+      "text": "It just keeps going year after year."
+     },
+     {
+      "t0": 844.95,
+      "t1": 847.48,
+      "speaker": "Warren Buffett",
+      "text": "And some things are like pet rocks."
+     },
+     {
+      "t0": 848.06,
+      "t1": 850.07,
+      "speaker": "Warren Buffett",
+      "text": "And we're learning all the time."
+     },
+     {
+      "t0": 850.07,
+      "t1": 850.47,
+      "speaker": "Warren Buffett",
+      "text": "Charlie?"
+     },
+     {
+      "t0": 850.47,
+      "t1": 851.12,
+      "speaker": "Warren Buffett",
+      "text": "(LAUGHTER)"
+     },
+     {
+      "t0": 855.86,
+      "t1": 857.47,
+      "speaker": "Charlie Munger",
+      "text": "I have nothing to add."
+     },
+     {
+      "t0": 857.47,
+      "t1": 858.17,
+      "speaker": "Warren Buffett",
+      "text": "OK."
+     },
+     {
+      "t0": 859.36,
+      "t1": 861.54,
+      "speaker": "Warren Buffett",
+      "text": "You probably have never bought any Garanimals."
+     },
+     {
+      "t0": 861.84,
+      "t1": 862.44,
+      "speaker": "Charlie Munger",
+      "text": "No."
+     },
+     {
+      "t0": 862.44,
+      "t1": 863.12,
+      "speaker": "Charlie Munger",
+      "text": "I never have."
+     },
+     {
+      "t0": 863.12,
+      "t1": 865.7,
+      "speaker": "Charlie Munger",
+      "text": "(LAUGH) I don't even wear them."
+     },
+     {
+      "t0": 867.12,
+      "t1": 867.52,
+      "speaker": "Charlie Munger",
+      "text": "(LAUGHTER)"
+     },
+     {
+      "t0": 867.52,
+      "t1": 868.15,
+      "speaker": "Warren Buffett",
+      "text": "You wouldn't fit."
+     },
+     {
+      "t0": 868.15,
+      "t1": 868.54,
+      "speaker": "Warren Buffett",
+      "text": "(LAUGH)"
+     }
+    ],
+    "audioSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-agm-2023-obituary.mp3"
+    ],
+    "slowSrcs": [
+     "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/a/guru-buffett-agm-2023-obituary-075.mp3"
+    ],
+    "transcriptSrc": "https://raw.githubusercontent.com/iwannavy/english-sprint-audio/main/t/guru-buffett-agm-2023-obituary.json",
+    "note": "CNBC 워런 버핏 아카이브(buffett.cnbc.com)에 있는 2023년 5월 6일 버크셔 해서웨이 주주총회 오후 세션 질의응답 중 약 14분 30초(원본 39:22–53:52)예요. 워런 버핏(Warren Buffett)이 대부분의 시간을 말하고, 찰리 멍거(Charlie Munger)가 의견을 덧붙여요. 0:02–5:23 15세 주주의 질문: 투자와 인생에서 피해야 할 큰 실수는? → 자신이 남기고 싶은 부고를 쓰고 그에 걸맞게 살기, 빚을 피하기, 친절하게 대하기, 해로운 사람들과 거리 두기 → 5:23–8:08 부정적인 사람이 가족일 때는 어떻게 해야 하는지 → 8:08–14:29 월마트 전용 상품 Garanimals와 다른 브랜드의 유통 방식, 브랜드와 유통과 광고의 차이. 공식 자막 기준이에요(정렬 일치율 0.93). 괄호 속 (LAUGH), (APPLAUSE)는 웃음·박수 표시예요."
+   }
+  ],
+  "task": "새해 첫날에는 워런 버핏과 찰리 멍거가 투자와 인생에서 피해야 할 실수를 이야기하는 2023년 버크셔 해서웨이 주주총회 질의응답(약 14분 30초)을 들어요. 버핏이 대부분을 직접 말해요. 아침(운전하는 오전 시간)에는 Part 1인 앞부분(0:00–5:23: 어떻게 기억되고 싶은지, 빚 피하기, 친절함, 해로운 사람 피하기)을 1배속(어려우면 0.75배속)으로 흐름만 듣고, 저녁(운전하는 오후·저녁 시간)에는 Part 2인 뒷부분(5:23–14:29: 가족 안의 부정적인 사람, 브랜드와 유통)을 들어요. 오늘 운전하지 않으면 쉬는 시간에 나눠 들어도 좋아요. 'live up to it'(그에 걸맞게 살다), 'spend a little bit less than you earn'(버는 것보다 조금 덜 쓰다), 'keep learning all your life'(평생 계속 배우다), 'take you out of the game'(더는 계속할 수 없게 만들다)이 나오는 부분을 잘 들어 보세요. Part 1만 들어도 OK예요.",
+  "quiz": {
+   "q": "In Part 1, what does Buffett suggest doing to decide how to live your life? a) Write your obituary and then try to live up to it, b) Borrow as much money as possible to start a business, c) Criticize other people publicly whenever you disagree",
+   "answer": "a) 'But you should write your obituary and then try and figure out how to live up to it.'(0:36–0:42) — 버핏은 자신의 부고를 미리 써 보고 그 모습에 걸맞게 살 방법을 찾으라고 조언해요. 또한 버는 것보다 조금 덜 쓰고(1:04), 사람들에게 친절하게 대하는 것이 중요하다고 말해요."
+  }
+ },
+ "shadowing": {
+  "lang": "en-US",
+  "source": "Warren Buffett · CNBC Berkshire Hathaway Annual Meeting (May 6, 2023)",
+  "sentences": [
+   {
+    "text": "And you should just spend a little bit less than you earn.",
+    "ko": "그리고 버는 것보다 조금 덜 쓰면 돼요.",
+    "t0": 64.55,
+    "t1": 69.03,
+    "track": 0
+   },
+   {
+    "text": "I mean, who do you like that criticizes you all the time?",
+    "ko": "그러니까, 항상 자신을 비판하는 사람을 누가 좋아하겠어요?",
+    "t0": 157.81,
+    "t1": 160.56,
+    "track": 0
+   },
+   {
+    "text": "And you don't need to vilify anybody to make your point on subjects of discussion.",
+    "ko": "그리고 어떤 주제에 대해 자기 주장을 펼치려고 누군가를 비방할 필요는 없어요.",
+    "t0": 161.98,
+    "t1": 170.32,
+    "track": 0
+   },
+   {
+    "text": "And wow, what a difference that makes in life.",
+    "ko": "와, 그런 차이가 인생에서 얼마나 큰 차이를 만드는지 몰라요.",
+    "t0": 217.84,
+    "t1": 221.05,
+    "track": 0
+   },
+   {
+    "text": "And it's a good product for Walmart, it's a good product for us.",
+    "ko": "그리고 월마트에도 좋은 상품이고, 우리에게도 좋은 상품이에요.",
+    "t0": 668.48,
+    "t1": 671.88,
+    "track": 0
+   }
+  ]
+ },
+ "reading": {
+  "title": "Surging electricity investment is transforming life in the global south",
+  "url": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+  "source": "The Economist",
+  "section": "Business (Dec 29th 2026; HT reprint Dec 30th)",
+  "minutes": 11,
+  "summaryKo": "이집트를 비롯한 개발도상국에서 태양광과 배터리 가격이 크게 떨어지면서 전력 투자가 급증하고, 필요한 곳에서 직접 전기를 생산하는 분산형 전력 시스템이 확산되고 있어요. 송전망 부족과 행정 지연 같은 과제는 남아 있지만, 지능형 전력망 덕분에 더 저렴하고 깨끗하며 안정적인 전기가 많은 사람들의 삶을 바꾸고 있어요.",
+  "excerpt": [
+   "Much of that is ending up off the grid. Thanks to falling equipment prices, consumers are typically able to pay off the upfront cost of installing residential solar plus a battery within two to five years, says Praveer Sinha, the boss of Tata Power, an Indian energy provider. Many are eager. “When infrastructure isn’t ready people don’t want to wait; they can’t wait to charge their cellphone,” points out Melton Chang, who runs the power-systems business of Schneider Electric, a French energy-technology company.",
+   "“Solar scales up and scales down based on what people need,” adds Patrick Walsh, co-founder of Sun King, a company based in Nairobi that sells off-grid solar systems. In Machakos, a nearby town, a grocery-store owner who also has a small farm is now able to grind his own flour and run an incubator for chicken eggs thanks to one such system. A maternity clinic about an hour away can afford to stay open late into the evening and keep its ultrasound machines running."
+  ],
+  "tip": "That comes with challenges, Another response …, The result is …처럼 각 문단의 첫 문장을 따라가며 원인 → 해결책 → 문제 → 추가 대응의 흐름을 잡아 보세요. off-grid는 기존 전력망에 연결되지 않은 상태, distributed power system은 소비지 가까이에서 전기를 생산하는 분산형 전력 시스템을 뜻해요. 케냐의 식료품점과 산부인과 진료소 사례를 통해 추상적인 변화가 일상에서 어떤 의미가 있는지 확인해 보세요. (오늘 Mac이 오프라인이라 GPT-6.3-Astra 인텐시브 읽기와 전문 팩 대신 기본 읽기 형식으로 준비했어요.)"
+ },
+ "vocab": [
+  {
+   "word": "surge",
+   "meaning": "급증하다",
+   "example": "Investment in power generation is surging in the global south. (The Economist)"
+  },
+  {
+   "word": "crop up",
+   "meaning": "(갑자기) 생겨나다, 나타나다",
+   "example": "And unlike in rich countries, where energy infrastructure was built in a highly centralised way, electricity generation is cropping up where there is demand. (The Economist)"
+  },
+  {
+   "word": "upfront cost",
+   "meaning": "초기 비용, 선불 비용",
+   "example": "Thanks to falling equipment prices, consumers are typically able to pay off the upfront cost of installing residential solar plus a battery within two to five years, says Praveer Sinha, the boss of Tata Power, an Indian energy provider. (The Economist)"
+  },
+  {
+   "word": "cash-strapped",
+   "meaning": "자금이 부족한, 재정 형편이 어려운",
+   "example": "Many emerging-market utilities are also cash-strapped. (The Economist)"
+  },
+  {
+   "word": "intermittent",
+   "meaning": "간헐적인, 불규칙하게 이어지는",
+   "example": "Already some network operators in the global south, including Tata Power, are installing digital systems that help integrate intermittent power sources with the grid. (The Economist)"
+  },
+  {
+   "word": "red tape",
+   "meaning": "번거로운 행정 절차, 관료주의적 규제",
+   "example": "Distributed generation sources typically require far less red tape to install than grid-scale ones. (The Economist)"
+  },
+  {
+   "word": "dependable",
+   "meaning": "믿을 수 있는, 안정적인",
+   "example": "The result is cheaper, cleaner and more dependable power in places where perennial shortfalls in the supply of energy have hamstrung development. (The Economist)"
+  }
+ ],
+ "writing": {
+  "prompt": "Write 3–5 sentences in English: The Economist reports that cheaper solar panels and batteries are transforming life in the global south, giving homes, businesses and clinics more reliable electricity. Imagine that your household or workplace had to manage without electricity for one day. What would change, and what would you do?",
+  "question": "Would you install solar panels and a battery at home if the upfront cost were lower? Why or why not?",
+  "hint": "이런 표현을 써 보세요: Without electricity, ... / ... would stop working / The upfront cost is ... / ... is a dependable way to ... / If ..., I would ..."
+ },
+ "speaking": {
+  "prompt": "In one minute: Warren Buffett advises people to write their obituary and then figure out how to live up to it. At the start of 2027, think about how you would like others to remember you. What kind of person do you want to be this year, and what small habit will help you become that person?",
+  "phrases": [
+   "I'd like people to remember me as ...",
+   "This year, I want to keep learning ...",
+   "One small habit I'll start with is ..."
+  ],
+  "seconds": 60,
+  "alt": "쉬운 버전: Say three short sentences (e.g. I want to be a kind person. This year, I will keep learning English. I will read a little every day.)."
+ },
+ "evening": {
+  "book": "(다음 책 미정)",
+  "pages": 1,
+  "note": "Wayside School은 12/28에 ch.30 Louis로 마지막 장까지 끝났어요. 다음 책을 고르는 동안 2027년의 첫날인 오늘은 읽고 싶은 영어책으로 가볍게 자유 읽기를 하거나, 좋아했던 Wayside School 장을 앱의 Wayside 탭이나 학습 페이지(https://cursor.com/canvas/store-d6165ab3-cc8e-4a22-b2ab-9b1026a867f9/c5c8b0f5-d367-46a3-a4e7-f868c293d5eb)에서 복습해도 좋아요. 피곤하면 Minimum = 단어 3개 + 어순 1문장만 해도 충분해요."
+ }
+}
